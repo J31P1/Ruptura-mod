@@ -1,0 +1,53 @@
+// Meter items (Common/Medidores). Tooltips come from code.
+CristalDeAlmas: {
+	DisplayName: "Soul Crystal"
+	Tooltip: ""
+}
+FrutaDeAlmas: {
+	DisplayName: "Soul Fruit"
+	Tooltip: ""
+}
+PocaoDeAlmas: {
+	DisplayName: "Soul Potion"
+	Tooltip: ""
+}
+PocaoMaiorDeAlmas: {
+	DisplayName: "Greater Soul Potion"
+	Tooltip: ""
+}
+CristalDeFeiticaria: {
+	DisplayName: "Sorcery Crystal"
+	Tooltip: ""
+}
+FrutaDeFeiticaria: {
+	DisplayName: "Sorcery Fruit"
+	Tooltip: ""
+}
+PocaoDeFeiticaria: {
+	DisplayName: "Sorcery Potion"
+	Tooltip: ""
+}
+PocaoMaiorDeFeiticaria: {
+	DisplayName: "Greater Sorcery Potion"
+	Tooltip: ""
+}
+CristalDeFe: {
+	DisplayName: "Faith Crystal"
+	Tooltip: ""
+}
+FrutaDeFe: {
+	DisplayName: "Faith Fruit"
+	Tooltip: ""
+}
+PocaoDeFe: {
+	DisplayName: "Faith Potion"
+	Tooltip: ""
+}
+PocaoMaiorDeFe: {
+	DisplayName: "Greater Faith Potion"
+	Tooltip: ""
+}
+FlorVotiva: {
+	DisplayName: "Votive Flower"
+	Tooltip: "8% reduced Souls and Faith usage\nAutomatically drinks a Souls or Faith potion when the meter runs short"
+}

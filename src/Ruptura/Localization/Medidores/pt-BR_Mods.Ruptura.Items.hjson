@@ -1,0 +1,53 @@
+// Itens dos medidores (Common/Medidores). Tooltips vêm do código.
+CristalDeAlmas: {
+	DisplayName: "Cristal de Almas"
+	Tooltip: ""
+}
+FrutaDeAlmas: {
+	DisplayName: "Fruta de Almas"
+	Tooltip: ""
+}
+PocaoDeAlmas: {
+	DisplayName: "Poção de Almas"
+	Tooltip: ""
+}
+PocaoMaiorDeAlmas: {
+	DisplayName: "Poção Maior de Almas"
+	Tooltip: ""
+}
+CristalDeFeiticaria: {
+	DisplayName: "Cristal de Feitiçaria"
+	Tooltip: ""
+}
+FrutaDeFeiticaria: {
+	DisplayName: "Fruta de Feitiçaria"
+	Tooltip: ""
+}
+PocaoDeFeiticaria: {
+	DisplayName: "Poção de Feitiçaria"
+	Tooltip: ""
+}
+PocaoMaiorDeFeiticaria: {
+	DisplayName: "Poção Maior de Feitiçaria"
+	Tooltip: ""
+}
+CristalDeFe: {
+	DisplayName: "Cristal de Fé"
+	Tooltip: ""
+}
+FrutaDeFe: {
+	DisplayName: "Fruta de Fé"
+	Tooltip: ""
+}
+PocaoDeFe: {
+	DisplayName: "Poção de Fé"
+	Tooltip: ""
+}
+PocaoMaiorDeFe: {
+	DisplayName: "Poção Maior de Fé"
+	Tooltip: ""
+}
+FlorVotiva: {
+	DisplayName: "Flor Votiva"
+	Tooltip: "8% menos Almas e Fé gastas\nToma sozinha uma Poção de Almas ou de Fé quando o medidor não basta"
+}

@@ -1,0 +1,44 @@
+D0401: {
+	DisplayName: "Cera de Vela Morta"
+	Tooltip: "[c/c8b48c:'Ainda morna. A chama que a derreteu não era deste mundo']\n[c/9a9aa8:De: Mariposa da Vela Morta]"
+}
+D0402: {
+	DisplayName: "Fio de Areia"
+	Tooltip: "[c/c8b48c:'Areia fiada tão fina que não se desfaz']\n[c/9a9aa8:De: Escaravelho das Areias Tecidas]"
+}
+D0403: {
+	DisplayName: "Presa da Geada"
+	Tooltip: "[c/c8b48c:'Fria o bastante para calar o som em volta']\n[c/9a9aa8:De: Matriarca da Geada Muda]"
+}
+D0404: {
+	DisplayName: "Corda de Titereiro"
+	Tooltip: "[c/c8b48c:'Puxa de leve, como se ainda houvesse alguém na outra ponta']\n[c/9a9aa8:De: Leviatã de Cordas]"
+}
+D0405: {
+	DisplayName: "Caco de Espelho Verdadeiro"
+	Tooltip: "[c/c8b48c:'O reflexo nele chega um instante antes de você']\n[c/9a9aa8:De: Rainha Espelho]"
+}
+D0406: {
+	DisplayName: "Elo de Luz"
+	Tooltip: "[c/c8b48c:'Um elo da corrente que prendia o Véu. Ainda fecha sozinho']\n[c/9a9aa8:De: Carcereiro do Véu]"
+}
+D0407: {
+	DisplayName: "Sutura Viva"
+	Tooltip: "[c/c8b48c:'Duas carnes que se odeiam, costuradas. O ponto continua apertando']\n[c/9a9aa8:De: A Chaga Bifronte]"
+}
+D0408: {
+	DisplayName: "Escama de Vidro"
+	Tooltip: "[c/c8b48c:'Corta a luz em sete antes de cortar o dedo']\n[c/9a9aa8:De: A Serpente de Vidro]"
+}
+D0409: {
+	DisplayName: "Dobrão Afogado"
+	Tooltip: "[c/c8b48c:'Paga da tripulação que nunca chegou ao porto']\n[c/9a9aa8:De: O Almirante Afogado]"
+}
+AgulhaPartida: {
+	DisplayName: "Agulha Partida"
+	Tooltip: "Liga ou desliga o Modo Ruptura neste mundo (não se gasta)\nModo Ruptura: chefes do mod com 3x de vida e ataques mais rápidos, inimigos e chefes do jogo mais fortes\nApanhar sem morrer enche a barra de Tensão: cheia, dá 8 s de +18% de dano e +12 de defesa\nItens míticos caem com 60% de chance\nSó em mundo Expert ou Mestre, e sem chefe vivo\n[c/c8b48c:'Partiu no último ponto. O Véu nunca foi fechado.']"
+}
+AgulhaDoJuramento: {
+	DisplayName: "Agulha do Juramento"
+	Tooltip: "Liga o Modo Impossível neste mundo. [c/ff5050:Não tem volta]\nSó funciona num mundo Expert ou Mestre em que nenhum chefe caiu\nModo Impossível: chefes do mod com 4x de vida, inimigos com muito mais vida e dano\nElites aparecem: Veloz, Explosivo, Vampírico e Blindado\nO enjoo de poção dura 25% mais; a barra de Tensão continua valendo\nItens míticos caem sempre\n[c/c8b48c:'Quem costura com ela promete terminar.']"
+}

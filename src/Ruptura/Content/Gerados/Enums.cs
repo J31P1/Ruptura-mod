@@ -1,0 +1,9 @@
+// Gerado por tools/itens_gerar.py. A ordem tem de bater com as tabelas do script.
+namespace Ruptura.Content.Gerados;
+
+public enum Origem { Ferromandibula, CoroDeQuartzo, MaeDasMaresParadas, PantanoDeFerrugem, GeodoUivante, SonhoAfogado, MariposaDaVelaMorta, EscaravelhoDasAreias, SenhorDaLuaRestaurado, CavaleiroDoLimiar, Lanterneira, MasmorraESonhoPreHardmodeTardio, SineiroAfogado, MatriarcaDaGeada, LeviataDeCordas, HidraDeFuligem, FerreiroCego, CicatrizCeleste, ForjaSemSol, RainhaEspelho, CarcereiroDoVeu, RainhaMicelia, ArautoDaCicatriz, EclipseVivo, ColossoPetrificado, FlorestaPetrificada, ChagaBifronte, SerpenteDeVidro, AlmiranteAfogado, EngrenagemPrimeva, Fiandeiros, TearVazio, TeceloaSemRosto, PrimeiroFio }
+public enum Grupo { Ladino, Necromante, Paladino, Bruxo, Guerreiro, Ioios, Arqueiro, Mago, Invocador, Gerais }
+public enum Tipo { Arma, Capacete, Peitoral, Grevas, Acessorio, Cosmetico, Mascara, Minerio, Barra, Material, Pocao, Comida, Picareta, Machado, Martelo, Broca, Gancho, Mascote, Varinha, Lore, Bolsa, Trofeu, Reliquia, Invocacao, Bloco, Movel }
+public enum Familia { Nenhuma, Faca, Shuriken, Chakram, Frasco, LancaArremesso, FoiceArremesso, Espada, EspadaPesada, Machado, Martelo, Mangual, Lanca, Foice, Escudo, Ioio, Arco, ArmaFogo, CajadoMagico, TomoMagico, Orbe, Instrumento, CajadoOsso, GrimorioOsso, TomoMaldito, Totem, Talisma, CajadoInvocacao, Chicote, Amuleto, Anel, Emblema, Botas, Asas, EscudoAcc, Berloque, Capa, Cosmetico }
+public enum Gatilho { Nenhum = -1, G0, G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12, G13, G14, G15, G16, G17, G18, G19, G20, G21, G22, G23, G24 }
+public enum Efeito { Nenhum = -1, E0, E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30, E31, E32, E33, E34, E35, E36, E37, E38, E39 }

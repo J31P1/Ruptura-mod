@@ -1,0 +1,337 @@
+// Gerado por tools/miticos_textos.py. Não editar à mão.
+M01A: {
+	DisplayName: "Mandíbula de Sucata"
+	Tooltip: "[c/ffd66e:Mítico]\nSem placas girando, o golpe gasta 20 de Fé e solta 3 placas que giram em volta de você por 10 s\nEnquanto as placas giram: +8 de defesa\n[c/c8b48c:'Ela mastiga o que o brejo devolve.']\n[c/9a9aa8:De: Ferromandíbula]"
+}
+M01B: {
+	DisplayName: "Broca do Fundo do Brejo"
+	Tooltip: "[c/ffd66e:Mítico]\nSegure para furar: acerta cerca de 6 vezes por segundo\nCada acerto enferruja o alvo: -1 de defesa, até 15, por 5 s\n[c/c8b48c:'Não fura a terra. Fura o que está embaixo dela.']\n[c/9a9aa8:De: Ferromandíbula]"
+}
+M01C: {
+	DisplayName: "Carapaça Solta"
+	Tooltip: "[c/ffd66e:Mítico]\n+3 de defesa\nAo levar dano, a carapaça solta por 5 s: +25% de velocidade e +10% de dano, mas -6 de defesa\nRecarga de 20 s\n[c/c8b48c:'Mais leve sem ela. Mais vivo com ela.']\n[c/9a9aa8:De: Ferromandíbula]"
+}
+M02A: {
+	DisplayName: "Vela que Não Apaga"
+	Tooltip: "[c/ffd66e:Mítico]\nA chama de cera gruda uma vela no inimigo por 5 s\nMariposas atraídas pela chama atacam o alvo a cada 0,5 s (40% do dano)\nA vela ilumina a área\n[c/c8b48c:'A mariposa morreu. A vela não soube.']\n[c/9a9aa8:De: Mariposa da Vela Morta]"
+}
+M02B: {
+	DisplayName: "Asa de Cera"
+	Tooltip: "[c/ffd66e:Mítico]\nChakram que volta à mão\nÀ noite ou no subsolo, lança duas asas (65% do dano cada)\nDeixa o alvo 30% mais lento por 3 s\n[c/c8b48c:'Voa melhor no escuro.']\n[c/9a9aa8:De: Mariposa da Vela Morta]"
+}
+M02C: {
+	DisplayName: "Pó de Mariposa"
+	Tooltip: "[c/ffd66e:Mítico]\nInvoca mariposas que mergulham nos inimigos\nO mergulho marca o alvo por 5 s: seus lacaios causam +10% de dano nele\n[c/c8b48c:'Onde o pó cai, elas vêm.']\n[c/9a9aa8:De: Mariposa da Vela Morta]"
+}
+M03A: {
+	DisplayName: "Diapasão Partido"
+	Tooltip: "[c/ffd66e:Mítico]\nUm metrônomo bate a seus pés\nAtirar em cima da batida dobra o dano e aumenta o tiro\nO tiro no compasso salta para outro inimigo com metade do dano\n[c/c8b48c:'Um dente só ainda segura a nota.']\n[c/9a9aa8:De: Coro de Quartzo]"
+}
+M03B: {
+	DisplayName: "Nota Única"
+	Tooltip: "[c/ffd66e:Mítico]\nCada acerto seguido no mesmo alvo dá +12% de dano, até 8 vezes\nA contagem zera ao trocar de alvo ou após 3 s sem acertar\n[c/c8b48c:'O coro inteiro cabia numa nota.']\n[c/9a9aa8:De: Coro de Quartzo]"
+}
+M03C: {
+	DisplayName: "Coral de Cristal"
+	Tooltip: "[c/ffd66e:Mítico]\nA cada 4 golpes, ou ao aparar um ataque, solta um anel de som\nO anel fere e confunde os inimigos em volta\n[c/c8b48c:'Cinco vozes de pedra, nenhuma garganta.']\n[c/9a9aa8:De: Coro de Quartzo]"
+}
+M04A: {
+	DisplayName: "Novelo de Areia"
+	Tooltip: "[c/ffd66e:Mítico]\nDeixa o alvo 40% mais lento por 2 s\nA cada 3 estalos, o primeiro inimigo atingido recebe um ovo-bomba\nO ovo estoura em 0,75 s, em área, com o dobro do dano\n[c/c8b48c:'O deserto foi tecido fio a fio.']\n[c/9a9aa8:De: Escaravelho das Areias Tecidas]"
+}
+M04B: {
+	DisplayName: "Ovo-Bomba Tecido"
+	Tooltip: "[c/ffd66e:Mítico]\nEstoura em área ao bater\nSolta 3 escaravelhos que perseguem os inimigos e explodem\n[c/c8b48c:'Não choque.']\n[c/9a9aa8:De: Escaravelho das Areias Tecidas]"
+}
+M04C: {
+	DisplayName: "Élitro Dourado"
+	Tooltip: "[c/ffd66e:Mítico]\n+4 de defesa\nParado por 1 s: +12 de defesa e imunidade a recuo\nAo voltar a andar, solta uma rajada de areia em volta\n[c/c8b48c:'O escaravelho não corre. Espera.']\n[c/9a9aa8:De: Escaravelho das Areias Tecidas]"
+}
+M05A: {
+	DisplayName: "Ampulheta de Maré"
+	Tooltip: "[c/ffd66e:Mítico]\nAs facas param no ar\nQuando a sexta para, todas disparam no inimigo mais perto do cursor\nCada faca parada dá +25% de dano à rajada (até +150%)\nFacas esquecidas disparam sozinhas depois de 8 s\n[c/c8b48c:'Ela guardava a maré num vidro.']\n[c/9a9aa8:De: Mãe das Marés Paradas]"
+}
+M05B: {
+	DisplayName: "Pérola da Maré Parada"
+	Tooltip: "[c/ffd66e:Mítico]\nCria uma bolha de maré parada no cursor por 4 s (uma por vez)\nDentro dela, inimigos comuns param e chefes ficam lentos\nProjéteis inimigos comuns ficam 70% mais lentos e os inimigos sofrem dano leve\n[c/c8b48c:'Dentro dela, a onda nunca chega.']\n[c/9a9aa8:De: Mãe das Marés Paradas]"
+}
+M05C: {
+	DisplayName: "Onda Imóvel"
+	Tooltip: "[c/ffd66e:Mítico]\nCada golpe ergue uma parede de onda à sua frente por 2 s (até 2)\nA parede fere quem encosta e barra projéteis fracos\n[c/c8b48c:'Uma onda que esqueceu de quebrar.']\n[c/9a9aa8:De: Mãe das Marés Paradas]"
+}
+M06A: {
+	DisplayName: "Pavio Eterno"
+	Tooltip: "[c/ffd66e:Mítico]\nAcende um pavio no inimigo por 6 s: ele queima sem parar\nInimigos comuns ficam confusos; chefes recebem +12% de dano\nEnquanto você o segura, enxerga no escuro\n[c/c8b48c:'Queima desde antes da primeira noite.']\n[c/9a9aa8:De: Lanterneira]"
+}
+M06B: {
+	DisplayName: "Lanterna dos Mortos"
+	Tooltip: "[c/ffd66e:Mítico]\nCada feitiço também acende uma lanterna no cursor por 10 s (até 5)\nAs lanternas atiram chamas fantasmas nos inimigos próximos\nTocar numa lanterna devolve 3 de Almas\n[c/c8b48c:'Cada luz é alguém que ela acompanhou.']\n[c/9a9aa8:De: Lanterneira]"
+}
+M06C: {
+	DisplayName: "Capuz do Breu"
+	Tooltip: "[c/ffd66e:Mítico]\nNo escuro: +15% de dano e os inimigos notam você menos\nNa luz: +4 de defesa\n[c/c8b48c:'Quem carrega a luz não precisa ser visto.']\n[c/9a9aa8:De: Lanterneira]"
+}
+M07A: {
+	DisplayName: "Badalo Invertido"
+	Tooltip: "[c/ffd66e:Mítico]\nInvoca um sino que dobra em cima dos inimigos\nO toque joga inimigos comuns para o alto\nQuem foi jogado leva um segundo golpe ao cair\n[c/c8b48c:'O sino toca para baixo, onde ele está.']\n[c/9a9aa8:De: Sineiro Afogado]"
+}
+M07B: {
+	DisplayName: "Sino do Fundo"
+	Tooltip: "[c/ffd66e:Mítico]\nCada golpe manda ondas de choque pelo chão, para os dois lados\nA cada 3 golpes, uma badalada empurra os inimigos\nA badalada dá +5 de defesa a você e a aliados próximos por 5 s\n[c/c8b48c:'Ninguém o ouviu afundar.']\n[c/9a9aa8:De: Sineiro Afogado]"
+}
+M07C: {
+	DisplayName: "Eco Submerso"
+	Tooltip: "[c/ffd66e:Mítico]\nDispara crescentes de som que atravessam paredes e inimigos\nO eco volta pelo mesmo caminho e acerta de novo\nCom você molhado, o som sai maior e mais rápido\n[c/c8b48c:'Debaixo d'água todo grito volta.']\n[c/9a9aa8:De: Sineiro Afogado]"
+}
+M08A: {
+	DisplayName: "Presa do Silêncio"
+	Tooltip: "[c/ffd66e:Mítico]\nUma vez por segundo, o golpe vira uma investida reta na horizontal\nVocê fica imune por um instante e desliza no gelo ao final\nAcertos congelam inimigos comuns e causam Queimadura de Gelo\n[c/c8b48c:'A matilha não avisa.']\n[c/9a9aa8:De: Matriarca da Geada Muda]"
+}
+M08B: {
+	DisplayName: "Uivo Mudo"
+	Tooltip: "[c/ffd66e:Mítico]\nO primeiro acerto em cada inimigo causa o triplo do dano\nEsse acerto chama 2 filhotes de loba por 5 s (recarga de 5 s)\n[c/c8b48c:'Ela uiva. Só a neve escuta.']\n[c/9a9aa8:De: Matriarca da Geada Muda]"
+}
+M08C: {
+	DisplayName: "Manto da Geada Muda"
+	Tooltip: "[c/ffd66e:Mítico]\nApós 2 s sem atacar, o próximo acerto é crítico garantido, com +50% de dano\nEsse acerto congela inimigos comuns\nImunidade a Friagem e a Congelamento\n[c/c8b48c:'O frio ensina a esperar.']\n[c/9a9aa8:De: Matriarca da Geada Muda]"
+}
+M09A: {
+	DisplayName: "Arpão do Titereiro"
+	Tooltip: "[c/ffd66e:Mítico]\nOs arpões prendem até 3 inimigos por um fio durante 5 s\nOs presos sofrem dano contínuo e são puxados para você\nCada fio ativo dá +10% de dano\n[c/c8b48c:'Todo fio tem duas pontas.']\n[c/9a9aa8:De: Leviatã de Cordas]"
+}
+M09B: {
+	DisplayName: "Cruzeta de Marionete"
+	Tooltip: "[c/ffd66e:Mítico]\nInvoca um peixe-marionete que ataca os inimigos\nInimigos mortos enquanto você a segura dançam como suas marionetes por 6 s (até 4)\n[c/c8b48c:'Quem segura a cruz decide a dança.']\n[c/9a9aa8:De: Leviatã de Cordas]"
+}
+M09C: {
+	DisplayName: "Ioiô da Enguia"
+	Tooltip: "[c/ffd66e:Mítico]\nO fio do ioiô também fere: metade do dano, 4 vezes por segundo\n[c/c8b48c:'O perigo nunca foi a ponta.']\n[c/9a9aa8:De: Leviatã de Cordas]"
+}
+M10A: {
+	DisplayName: "Juramento do Limiar"
+	Tooltip: "[c/ffd66e:Mítico]\nDepois de aparar, o próximo golpe em até 2 s causa o triplo do dano e dispara um raio dourado\nParado: +10 de defesa\n[c/c8b48c:'Daqui ninguém passa. Nem eu.']\n[c/9a9aa8:De: Cavaleiro do Limiar]"
+}
+M10B: {
+	DisplayName: "Chave da Passagem"
+	Tooltip: "[c/ffd66e:Mítico]\nCada chave fica cravada no inimigo\nCom 5 chaves ele se abre: explosão de 8% da vida máxima dele (com teto)\nAberto, o inimigo fica sem defesa por 4 s\n[c/c8b48c:'Toda porta é uma fechadura esperando.']\n[c/9a9aa8:De: Cavaleiro do Limiar]"
+}
+M10C: {
+	DisplayName: "Escudo do Último Guarda"
+	Tooltip: "[c/ffd66e:Mítico]\nEnquanto você o segura, recebe 15% menos dano\nCada golpe recebido carrega a próxima pancada em +40% (até 3 cargas)\n[c/c8b48c:'O último a sair apaga a luz. Ele não saiu.']\n[c/9a9aa8:De: Cavaleiro do Limiar]"
+}
+M11A: {
+	DisplayName: "Reflexo Verdadeiro"
+	Tooltip: "[c/ffd66e:Mítico]\nA cada 6 tiros, cria um espelho no cursor por 8 s (até 2)\nOs espelhos repetem seus tiros com 60% do dano\nProjétil inimigo comum que toca um espelho volta como um caco\n[c/c8b48c:'O espelho não mente. Só repete.']\n[c/9a9aa8:De: Rainha Espelho]"
+}
+M11B: {
+	DisplayName: "Rapieira de Dois Lados"
+	Tooltip: "[c/ffd66e:Mítico]\nCada acerto se repete do outro lado do inimigo 0,25 s depois, com 70% do dano\n[c/c8b48c:'O reflexo sempre ataca junto.']\n[c/9a9aa8:De: Rainha Espelho]"
+}
+M11C: {
+	DisplayName: "Caco que Te Imita"
+	Tooltip: "[c/ffd66e:Mítico]\nInvoca um caco de espelho que segue você\nSempre que você ataca, o caco atira também\n[c/c8b48c:'Ele aprendeu olhando.']\n[c/9a9aa8:De: Rainha Espelho]"
+}
+M12A: {
+	DisplayName: "Gaiola de Luz"
+	Tooltip: "[c/ffd66e:Mítico]\nPrende o inimigo numa gaiola por 4 s\nInimigos comuns ficam imóveis; chefes ficam 20% mais lentos\nO preso recebe +20% de dano\nNo fim, a gaiola explode com 30% do dano que ele sofreu lá dentro\n[c/c8b48c:'A grade é de luz. A sentença, não.']\n[c/9a9aa8:De: Carcereiro do Véu]"
+}
+M12B: {
+	DisplayName: "Corrente do Carcereiro"
+	Tooltip: "[c/ffd66e:Mítico]\nVolta à mão\nAcorrenta o alvo ao inimigo mais próximo por 3 s\nOs dois dividem 40% do dano que qualquer um sofrer\n[c/c8b48c:'Ninguém cumpre pena sozinho.']\n[c/9a9aa8:De: Carcereiro do Véu]"
+}
+M12C: {
+	DisplayName: "Molho de Chaves"
+	Tooltip: "[c/ffd66e:Mítico]\n+3 de defesa\nA cada 5 acertos, tranca o inimigo no lugar e guarda uma chave\nCom 5 chaves: +15% de dano e +10 de defesa por 5 s\n[c/c8b48c:'Ele sabia de cor qual abria o quê.']\n[c/9a9aa8:De: Carcereiro do Véu]"
+}
+M13A: {
+	DisplayName: "Tríplice Goela"
+	Tooltip: "[c/ffd66e:Mítico]\nAlterna entre fogo, gelo e raio\nUm inimigo atingido pelos três sofre uma explosão de fuligem (1,5x do dano)\n[c/c8b48c:'Três bocas, uma fome.']\n[c/9a9aa8:De: Hidra de Fuligem]"
+}
+M13B: {
+	DisplayName: "Pescoço Cortado"
+	Tooltip: "[c/ffd66e:Mítico]\nFoice que volta à mão\nCom 7 de Almas, cada arremesso também ergue uma cabeça de hidra no chão debaixo do cursor por 10 s (até 3)\nAs cabeças cospem fogo nos inimigos próximos\n[c/c8b48c:'Corte um. Você sabe o resto.']\n[c/9a9aa8:De: Hidra de Fuligem]"
+}
+M13C: {
+	DisplayName: "Coração de Fuligem"
+	Tooltip: "[c/ffd66e:Mítico]\nImunidade a Em Chamas\nQuem ataca você pega fogo\nInimigos em chamas que você acerta sofrem fogo negro contínuo\n[c/c8b48c:'Ainda bate. Ainda queima.']\n[c/9a9aa8:De: Hidra de Fuligem]"
+}
+M14A: {
+	DisplayName: "Bigorna Viva"
+	Tooltip: "[c/ffd66e:Mítico]\nA cada 20 acertos a lâmina é forjada um nível (até 5): +8% de dano corpo a corpo por nível\nNo nível 5, cada golpe dispara 3 agulhas fundidas\nPerde um nível após 10 s sem acertar\n[c/c8b48c:'Ele forjava pelo som.']\n[c/9a9aa8:De: O Ferreiro Cego]"
+}
+M14B: {
+	DisplayName: "Olhos Dados ao Fogo"
+	Tooltip: "[c/ffd66e:Mítico]\nVocê não causa críticos por sorte\nEm troca, todo quarto acerto é crítico garantido, com +30% de dano\n[c/c8b48c:'Quem não vê, conta.']\n[c/9a9aa8:De: O Ferreiro Cego]"
+}
+M14C: {
+	DisplayName: "Martelo da Última Agulha"
+	Tooltip: "[c/ffd66e:Mítico]\n3 acertos deixam o inimigo incandescente\nIncandescente, ele explode (2x do dano) e espalha gotas de metal fundido\n[c/c8b48c:'Foi a última coisa que ele forjou.']\n[c/9a9aa8:De: O Ferreiro Cego]"
+}
+M15A: {
+	DisplayName: "Lâmina das Duas Chagas"
+	Tooltip: "[c/ffd66e:Mítico]\nAlterna entre chama amaldiçoada e icor a cada acerto\nCom as duas no mesmo inimigo: Sutura, um estouro de 1,5x do dano que cura 2% da sua vida máxima\nRecarga da Sutura: 1 s\n[c/c8b48c:'Duas feridas que nunca fecharam.']\n[c/9a9aa8:De: Chaga Bifronte]"
+}
+M15B: {
+	DisplayName: "Cetro Bifronte"
+	Tooltip: "[c/ffd66e:Mítico]\nDispara uma bola amaldiçoada e um jato de icor\nSe os dois acertam o mesmo inimigo em 0,5 s: +50% de dano e a Feitiçaria paga volta\n[c/c8b48c:'As duas caras nunca se olharam.']\n[c/9a9aa8:De: Chaga Bifronte]"
+}
+M15C: {
+	DisplayName: "Costura Malfeita"
+	Tooltip: "[c/ffd66e:Mítico]\nQuando você leva dano, o último inimigo que você acertou sofre 300% desse dano\n[c/c8b48c:'O que dói num lado, dói no outro.']\n[c/9a9aa8:De: Chaga Bifronte]"
+}
+M16A: {
+	DisplayName: "Esporo Mãe"
+	Tooltip: "[c/ffd66e:Mítico]\nCada feitiço também planta um cogumelo no chão debaixo do cursor por 8 s (até 4)\nCada cogumelo solta um servo de esporo a cada 2 s\n[c/c8b48c:'Tudo o que cai, ela aproveita.']\n[c/9a9aa8:De: Rainha Micélia]"
+}
+M16B: {
+	DisplayName: "Sopro de Micélio"
+	Tooltip: "[c/ffd66e:Mítico]\nSopra nuvens de esporos que ficam no ar por 4 s (até 12)\nAs nuvens ferem e envenenam quem está dentro\nUm inimigo morto dentro de uma nuvem espalha outra\n[c/c8b48c:'Respire fundo. Ela agradece.']\n[c/9a9aa8:De: Rainha Micélia]"
+}
+M16C: {
+	DisplayName: "Coroa de Memórias"
+	Tooltip: "[c/ffd66e:Mítico]\n+0,5% de dano para cada 10 pontos no seu medidor mais cheio (Almas, Feitiçaria ou Fé), até +10%\n[c/c8b48c:'O micélio lembra de todos que comeu.']\n[c/9a9aa8:De: Rainha Micélia]"
+}
+M17A: {
+	DisplayName: "Pena da Cicatriz"
+	Tooltip: "[c/ffd66e:Mítico]\nToda quarta flecha leva uma pena\nOnde a pena acerta abre-se uma fenda que puxa os inimigos e desaba\n[c/c8b48c:'Caiu do céu quando o céu rachou.']\n[c/9a9aa8:De: Arauto da Cicatriz]"
+}
+M17B: {
+	DisplayName: "Canto para o Outro Lado"
+	Tooltip: "[c/ffd66e:Mítico]\nDispara notas; uma sim, uma não, a nota some no ar\nA nota que sumiu reaparece atrás do alvo\n[c/c8b48c:'Ele anunciava para os dois lados da cicatriz.']\n[c/9a9aa8:De: Arauto da Cicatriz]"
+}
+M17C: {
+	DisplayName: "Garra do Arauto"
+	Tooltip: "[c/ffd66e:Mítico]\nNo ar: +15% de dano\nAcertos feitos no ar fazem cair penas-estrela sobre o inimigo\n[c/c8b48c:'Não solta o que pegou.']\n[c/9a9aa8:De: Arauto da Cicatriz]"
+}
+M18A: {
+	DisplayName: "Coroa do Sol Negro"
+	Tooltip: "[c/ffd66e:Mítico]\nSegure para conjurar um sol negro que cresce por 2,5 s e pulsa dano\nSolte com o sol no tamanho máximo para uma supernova (12x do dano)\n[c/c8b48c:'O dia em que o sol abriu o olho.']\n[c/9a9aa8:De: O Eclipse Vivo]"
+}
+M18B: {
+	DisplayName: "Devora-Luz"
+	Tooltip: "[c/ffd66e:Mítico]\n5 acertos eclipsam o inimigo por 3 s\nEclipsado, ele recebe o dobro do dano (chefes: +50%)\nUm chefe só pode ser eclipsado de novo 8 s depois\n[c/c8b48c:'Morde a luz até sobrar o contorno.']\n[c/9a9aa8:De: O Eclipse Vivo]"
+}
+M18C: {
+	DisplayName: "Lâmina da Penumbra"
+	Tooltip: "[c/ffd66e:Mítico]\nVolta à mão\nÀ noite ou durante um eclipse: +25% de dano\nAcertos deixam anéis de brasa; matar um inimigo enche o seu Ímpeto\n[c/c8b48c:'Metade sombra, metade o que a sombra esconde.']\n[c/9a9aa8:De: O Eclipse Vivo]"
+}
+M19A: {
+	DisplayName: "Prisma Vivo"
+	Tooltip: "[c/ffd66e:Mítico]\nO raio para no primeiro inimigo ou parede e se parte em dois\nCada metade se parte mais uma vez\n[c/c8b48c:'A luz entra inteira e sai em pedaços.']\n[c/9a9aa8:De: Serpente de Vidro]"
+}
+M19B: {
+	DisplayName: "Presa Refratária"
+	Tooltip: "[c/ffd66e:Mítico]\nCada acerto solta uma serpente de vidro\nA serpente atravessa até 5 inimigos, um depois do outro\n[c/c8b48c:'Você só a vê quando a luz bate.']\n[c/9a9aa8:De: Serpente de Vidro]"
+}
+M19C: {
+	DisplayName: "Escama de Cristal"
+	Tooltip: "[c/ffd66e:Mítico]\n+5 de defesa\n20% de chance de reduzir à metade o dano de um projétil e devolver um dardo de cristal\n[c/c8b48c:'Uma só. Ela tinha milhares.']\n[c/9a9aa8:De: Serpente de Vidro]"
+}
+M20A: {
+	DisplayName: "Punho do Colosso"
+	Tooltip: "[c/ffd66e:Mítico]\nSoca na direção da mira, como uma espada curta, e cada soco puxa você junto\nAcertar sem levar dano faz o punho crescer\nTamanho 2 com 5 acertos (+15% de dano), tamanho 3 com 12 (+30%)\nNo tamanho 3, cada soco ergue 3 pilares de runa do chão\nLevar dano volta ao tamanho 1\n[c/c8b48c:'Ele cresceu parado por mil anos.']\n[c/9a9aa8:De: Colosso Petrificado]"
+}
+M20B: {
+	DisplayName: "Runa do Peso"
+	Tooltip: "[c/ffd66e:Mítico]\n+20 de defesa, -10% de velocidade\nUm golpe acima de 25% da sua vida máxima é reduzido à metade (recarga de 30 s)\n[c/c8b48c:'Pesa o que precisa pesar.']\n[c/9a9aa8:De: Colosso Petrificado]"
+}
+M20C: {
+	DisplayName: "Lasca Rúnica"
+	Tooltip: "[c/ffd66e:Mítico]\nAs lascas cravam runas nos inimigos (até 5 por alvo)\nAcertar o alvo com qualquer outra arma detona as runas: 120% do dano guardado\n[c/c8b48c:'A pedra guarda. A pedra devolve.']\n[c/9a9aa8:De: Colosso Petrificado]"
+}
+M21A: {
+	DisplayName: "Bordada Fantasma"
+	Tooltip: "[c/ffd66e:Mítico]\nDispara 5 balas fantasmas lado a lado, que explodem\nTodo quinto tiro é uma bala de corrente: dobro do dano e atravessa inimigos\n[c/c8b48c:'Fogo de todos os canhões que o mar levou.']\n[c/9a9aa8:De: Almirante Afogado]"
+}
+M21B: {
+	DisplayName: "Sabre da Abordagem"
+	Tooltip: "[c/ffd66e:Mítico]\nAcertos chamam tripulantes fantasmas por 5 s (até 4)\n[c/c8b48c:'A tripulação ainda obedece.']\n[c/9a9aa8:De: Almirante Afogado]"
+}
+M21C: {
+	DisplayName: "Diário de Bordo"
+	Tooltip: "[c/ffd66e:Mítico]\nInvoca um navio fantasma (ocupa 2 espaços de lacaio)\nO navio dispara bordadas de 3 balas\n[c/c8b48c:'A última página está molhada demais para ler.']\n[c/9a9aa8:De: Almirante Afogado]"
+}
+M22A: {
+	DisplayName: "Dente da Primeira Máquina"
+	Tooltip: "[c/ffd66e:Mítico]\nA serra rola pelo chão, sobe degraus e paredes, tritura e volta (até 2)\n[c/c8b48c:'Girava antes de haver quem a ligasse.']\n[c/9a9aa8:De: A Engrenagem Primeva]"
+}
+M22B: {
+	DisplayName: "Mola Mestra"
+	Tooltip: "[c/ffd66e:Mítico]\nAndar dá corda na mola; atacar gasta a corda\nCom corda cheia: até +30% de velocidade de ataque\n[c/c8b48c:'Nada anda sem ela.']\n[c/9a9aa8:De: A Engrenagem Primeva]"
+}
+M22C: {
+	DisplayName: "Coração que Gira Sozinho"
+	Tooltip: "[c/ffd66e:Mítico]\nMonta uma torreta de engrenagem no cursor por 20 s (até 3)\nTorretas a até 12 blocos uma da outra atiram 50% mais rápido\n[c/c8b48c:'Ninguém deu corda. Ele nunca parou.']\n[c/9a9aa8:De: A Engrenagem Primeva]"
+}
+M23A: {
+	DisplayName: "Estômago de Estrela"
+	Tooltip: "[c/ffd66e:Mítico]\nAbre um poço de gravidade no cursor por 5 s (um por vez)\nO poço puxa os inimigos e engole projéteis inimigos comuns\nCada projétil engolido volta como uma estrela teleguiada\n[c/c8b48c:'Ela comeu o céu e ainda tem fome.']\n[c/9a9aa8:De: A Estrela Devoradora]"
+}
+M23B: {
+	DisplayName: "Fragmento Orbital"
+	Tooltip: "[c/ffd66e:Mítico]\nInvoca fragmentos que orbitam você\nQuando você ataca, eles se lançam e explodem (3x do dano)\nEles se refazem depois de 3 s\n[c/c8b48c:'Sobras do que ela mastigou.']\n[c/9a9aa8:De: A Estrela Devoradora]"
+}
+M23C: {
+	DisplayName: "Cauda de Cometa"
+	Tooltip: "[c/ffd66e:Mítico]\nO dardo dá uma volta em torno do inimigo que acerta\nDepois é lançado no próximo inimigo com +50% de dano (até 3 vezes)\n[c/c8b48c:'Passa, dá a volta, e passa de novo.']\n[c/9a9aa8:De: A Estrela Devoradora]"
+}
+M24A: {
+	DisplayName: "Olho Verdadeiro"
+	Tooltip: "[c/ffd66e:Mítico]\nSegure para abrir um olho acima da sua cabeça\nO olho dispara um raio contínuo que gira devagar até o cursor\nO raio deixa o alvo queimando\n[c/c8b48c:'Agora ele olha por você.']\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+}
+M24B: {
+	DisplayName: "Mão que Agarra"
+	Tooltip: "[c/ffd66e:Mítico]\nInvoca uma mão da lua\nA mão agarra e esmaga inimigos comuns; em chefes, ela bate\n[c/c8b48c:'Já segurou a lua. Você pesa menos.']\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+}
+M24C: {
+	DisplayName: "Queda da Lua"
+	Tooltip: "[c/ffd66e:Mítico]\nA cada 12 acertos, uma lua pequena cai sobre o inimigo: 8x do dano, em área\n[c/c8b48c:'Restaurado, ele ainda lembra da queda.']\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+}
+M25A: {
+	DisplayName: "Tesoura da Irmã"
+	Tooltip: "[c/ffd66e:Mítico]\nCada golpe lança dois cortes que se cruzam\nExecuta inimigos comuns abaixo de 12% de vida e chefes abaixo de 3%\n[c/c8b48c:'Ela corta o que o irmão fia.']\n[c/9a9aa8:De: Os Fiandeiros]"
+}
+M25B: {
+	DisplayName: "Fuso do Irmão"
+	Tooltip: "[c/ffd66e:Mítico]\nLiga até 5 inimigos numa teia por 5 s\nOs ligados dividem 30% do dano que qualquer um sofrer\n[c/c8b48c:'Ele fia o que a irmã corta.']\n[c/9a9aa8:De: Os Fiandeiros]"
+}
+M25C: {
+	DisplayName: "Nó Gêmeo"
+	Tooltip: "[c/ffd66e:Mítico]\nMatar um inimigo dá +20% de dano e de velocidade de ataque por 5 s\n[c/c8b48c:'Dois fios, um nó só.']\n[c/9a9aa8:De: Os Fiandeiros]"
+}
+M26A: {
+	DisplayName: "Martelo do Veredito"
+	Tooltip: "[c/ffd66e:Mítico]\nCada golpe dá um veredito, em ordem:\nCulpado: crítico garantido\nAbsolvido: o acerto cura 3% da sua vida máxima\nSentença: uma onda de choque em volta\n[c/c8b48c:'Ele julga tudo. Menos a si mesmo.']\n[c/9a9aa8:De: O Juiz Sem Fio]"
+}
+M26B: {
+	DisplayName: "Balança Sem Fio"
+	Tooltip: "[c/ffd66e:Mítico]\nTodas as classes causam pelo menos metade do seu maior bônus de dano de classe\n[c/c8b48c:'Pesa todos igual, por dentro.']\n[c/9a9aa8:De: O Juiz Sem Fio]"
+}
+M26C: {
+	DisplayName: "Júri de Porcelana"
+	Tooltip: "[c/ffd66e:Mítico]\nCada jurado atira sozinho nos inimigos\nA cada 5 s o júri vota um elemento (fogo, gelo ou raio) e todos disparam uma rajada de 3 tiros\nCom 3 ou mais jurados, a rajada dobra\n[c/c8b48c:'Cabeças ocas. Unânimes.']\n[c/9a9aa8:De: O Juiz Sem Fio]"
+}
+M27A: {
+	DisplayName: "Agulha da Tecelã"
+	Tooltip: "[c/ffd66e:Mítico]\nUsa a classe em que o seu bônus de dano for maior\nCada estocada deixa uma linha de costura no ar por 3 s (até 6)\nA linha fere quem a cruza\n[c/c8b48c:'Ela costura o que encontra aberto.']\n[c/9a9aa8:De: A Tecelã Sem Rosto]"
+}
+M27B: {
+	DisplayName: "Máscara de Porcelana"
+	Tooltip: "[c/ffd66e:Mítico]\n+12% de dano, +6 de defesa\nUm golpe fatal deixa você com 1 de vida e 3 s de imunidade (recarga de 3 min)\n[c/c8b48c:'Não tem rosto para perder.']\n[c/9a9aa8:De: A Tecelã Sem Rosto]"
+}
+M27C: {
+	DisplayName: "Eco dos Derrotados"
+	Tooltip: "[c/ffd66e:Mítico]\nCada lacaio é o eco de um chefe já derrotado neste mundo\nO eco dispara os projéteis daquele chefe\n[c/c8b48c:'Ela guarda um fio de cada um.']\n[c/9a9aa8:De: A Tecelã Sem Rosto]"
+}
+M28A: {
+	DisplayName: "Fio da Origem"
+	Tooltip: "[c/ffd66e:Mítico]\nCada golpe risca um corte comprido no ar, que fica por 3 s (até 5)\nO corte fere quem o atravessa\n[c/c8b48c:'Antes do pano, havia um fio.']\n[c/9a9aa8:De: O Primeiro Fio]"
+}
+M28B: {
+	DisplayName: "O Nó"
+	Tooltip: "[c/ffd66e:Mítico]\nO nó explode ao acertar e salta para até 5 inimigos\nCada salto dá +15% de dano\n[c/c8b48c:'Ninguém desfez. Ninguém vai.']\n[c/9a9aa8:De: O Primeiro Fio]"
+}
+M28C: {
+	DisplayName: "A Trama"
+	Tooltip: "[c/ffd66e:Mítico]\nSeu maior bônus de dano de classe vale para todas as classes\n+8% de dano, +8 de defesa\nVocê deixa um rastro de fio dourado\n[c/c8b48c:'Tudo o que existe está preso nela.']\n[c/9a9aa8:De: O Primeiro Fio]"
+}

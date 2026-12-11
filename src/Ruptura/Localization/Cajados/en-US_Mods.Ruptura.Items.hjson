@@ -1,0 +1,113 @@
+// Gerado por tools/cajados_textos.py. Não editar à mão.
+CJ01: {
+	DisplayName: "Ironjaw Scrap Scepter"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Ironjaw\nIt backs off and charges drill-first, plowing through everything in its path\nHits inflict Ichor\n[c/9a9aa8:From: Ironjaw]"
+}
+CJ02: {
+	DisplayName: "Dead Moth Wick"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Moth of the Dead Candle\nFlutters around the target releasing homing embers\nLeaves clouds of smoldering dust that burn for 2 s\n[c/9a9aa8:From: Moth of the Dead Candle]"
+}
+CJ03: {
+	DisplayName: "Quartz Baton"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Quartz Choir\nEach chord opens a ring of sound around it and releases 3 homing notes\nConfuses enemies\n[c/9a9aa8:From: Quartz Choir]"
+}
+CJ04: {
+	DisplayName: "Woven Sands Scepter"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Scarab of Woven Sands\nLobs balls of sand in an arc\nEvery fourth attack, it burrows and erupts under the target, tossing weak enemies upward\n[c/9a9aa8:From: Scarab of Woven Sands]"
+}
+CJ05: {
+	DisplayName: "Still Tide Staff"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Mother of Still Tides\nRains droplets on the target\nEvery so often it traps the target in a bubble for 1.5 s that bursts for heavy damage\nWeak enemies are held still inside the bubble\n[c/9a9aa8:From: Mother of Still Tides]"
+}
+CJ06: {
+	DisplayName: "Lanternkeeper's Pole"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Lanternkeeper that stays near you\nLights up the area with three orbiting lanterns\nReleases homing soul flames that pierce\nInflicts Shadowflame\n[c/9a9aa8:From: Lanternkeeper]"
+}
+CJ07: {
+	DisplayName: "Drowned Bell Rope"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Drowned Bellringer\nHammers its bell above the target: the wave hits an area and slams weak enemies down\nThe toll echoes a second time right after and confuses\n[c/9a9aa8:From: Drowned Bellringer]"
+}
+CJ08: {
+	DisplayName: "Mute Frost Staff"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Mute Frost Matriarch\nPounces on the target in an arc and bursts into 5 ice spikes on landing\nInflicts Frostburn\n[c/9a9aa8:From: Mute Frost Matriarch]"
+}
+CJ09: {
+	DisplayName: "Leviathan's Crossbar"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny String Leviathan\nSwims in waves around the target and ties up to 3 enemies with strings\nThe strings hurt and pull the bound enemies toward it\n[c/9a9aa8:From: String Leviathan]"
+}
+CJ10: {
+	DisplayName: "Threshold Banner"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Threshold Knight that stands guard in front of you\nParries enemy shots that come close to you\nCharges in and cuts with a three-hit combo\nAfter a parry, the combo deals double damage\n[c/9a9aa8:From: Threshold Knight]"
+}
+CJ11: {
+	DisplayName: "True Mirror Scepter"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Mirror Queen\nOpens two reflections around the target, and all three fire shards together\nConfuses enemies\n[c/9a9aa8:From: The Mirror Queen]"
+}
+CJ12: {
+	DisplayName: "Veil Keyring"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Veil Jailer\nThree keys orbit it and hurt whatever they touch\nIts chain holds the target for almost 2 s; bosses are only slowed\n[c/9a9aa8:From: The Veil Jailer]"
+}
+CJ13: {
+	DisplayName: "Three-Maw Torch"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Soot Hydra\nSpits three fireballs in a fan\nEvery third attack, its heads breathe a cone of fire and soot\nInflicts Hellfire\n[c/9a9aa8:From: Soot Hydra]"
+}
+CJ14: {
+	DisplayName: "Blind Smith's Tongs"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Blind Smith that stays near you\nHammers away and drops a red-hot anvil from the sky onto the target\nThe impact hits an area and shakes the ground\n[c/9a9aa8:From: The Blind Smith]"
+}
+CJ15: {
+	DisplayName: "Twin Wound Rod"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Two-Faced Wound\nIts two halves split apart, flank the target and snap shut on it\nThe snap inflicts Ichor and Cursed Inferno\n[c/9a9aa8:From: The Two-Faced Wound]"
+}
+CJ16: {
+	DisplayName: "Mycelium Staff"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Mycelium Queen\nReleases slow homing spores\nLeaves a spore cloud around the target that poisons for 2.5 s\n[c/9a9aa8:From: Mycelium Queen]"
+}
+CJ17: {
+	DisplayName: "Herald's Guiding Quill"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Herald of the Scar\nClimbs above the target raining feathers\nEvery so often it dives through everything\n[c/9a9aa8:From: Herald of the Scar]"
+}
+CJ18: {
+	DisplayName: "Black Sun Scepter"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Living Eclipse that keeps its distance in the sky, on your side\nReleases three fanning heat waves toward the target\nThe waves burn enemies and push away those that are not bosses\nInflicts Hellfire\n[c/9a9aa8:From: The Living Eclipse]"
+}
+CJ19: {
+	DisplayName: "Serpent Prism"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny six-segment Glass Serpent\nIts whole body cuts whatever it touches\nIts head fires 5 prism shards in a fan\nConfuses enemies\n[c/9a9aa8:From: The Glass Serpent]"
+}
+CJ20: {
+	DisplayName: "Colossus Pillar"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Petrified Colossus\nPunches from afar with stone fists\nEvery third punch, it shakes the ground beneath the target\n[c/9a9aa8:From: Petrified Colossus]"
+}
+CJ21: {
+	DisplayName: "Admiral's Mast"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons the Drowned Admiral's ship in miniature\nFires broadsides of 4 arcing cannonballs\nLeaves ghost fire where the shots land for 2 s\n[c/9a9aa8:From: The Drowned Admiral]"
+}
+CJ22: {
+	DisplayName: "Primeval Crank"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Primeval Gear\nSpins like a saw and grinds the target up close\nBacks off throwing two gears that come back\n[c/9a9aa8:From: The Primeval Gear]"
+}
+CJ23: {
+	DisplayName: "Event Horizon Scepter"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Devouring Star\nBecomes a well that drags weak enemies in for 1 s\nThen snaps its maw shut in a huge bite\n[c/9a9aa8:From: The Devouring Star]"
+}
+CJ24: {
+	DisplayName: "True Eye Scepter"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Restored Moon Lord that hovers above you\nIts chest eye aims, charges and sweeps a laser\nBetween lasers, it releases homing phantom eyes\nInflicts severe frost burn\n[c/9a9aa8:From: Restored Moon Lord]"
+}
+CJ25: {
+	DisplayName: "Spinners' Distaff"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons the tiny Spinners\nThe siblings circle opposite sides of the target with a thread stretched between them\nThe thread cuts every enemy it crosses\n[c/9a9aa8:From: The Spinners]"
+}
+CJ26: {
+	DisplayName: "Sentence Scepter"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Threadless Judge\nMarks the target with a sentence; 1 s later the gavel falls and lightning strikes\nBelow 30% life, the strike deals almost double damage\nInflicts Shadowflame\n[c/9a9aa8:From: The Threadless Judge]"
+}
+CJ27: {
+	DisplayName: "Weaver's Hoop"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons a tiny Faceless Weaver\nWeaves a web between up to 5 enemies for almost 3 s\nEverything in the web takes damage together, more the more are caught, and weak enemies slow down\n[c/9a9aa8:From: The Faceless Weaver]"
+}
+CJ28: {
+	DisplayName: "First Thread Spindle"
+	Tooltip: "[c/b4e4ff:Boss staff]\nSummons the First Thread in miniature\nLashes in a chain, enemy to enemy, up to 6 at a time\nEvery link of the chain inflicts Hellfire\n[c/9a9aa8:From: The First Thread]"
+}

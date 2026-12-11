@@ -1,0 +1,17 @@
+{
+  "uid": "a7d3e1b4-6c2f-4f8a-9b0e-3d5c7a1f2e64",
+  "id": "RupturaMusica",
+  "name": "Ruptura: Trilha Sonora",
+  "version": "0.1.1",
+  "authors": [
+    { "name": "João Paulo", "role": "Ideia e direção" },
+    { "name": "Claude", "role": "Música" }
+  ],
+  "type": "mod",
+  "category": "Áudio",
+  "summary": "Músicas do Ruptura: chefes, biomas, dimensões, eventos e modos. Instale junto com o Ruptura. Uso privado.",
+  "license": "Uso privado, não redistribuir.",
+  "updated": "2026-12-10",
+  "blVersion": 3,
+  "dependencies": []
+}
