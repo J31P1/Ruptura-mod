@@ -1,0 +1,1323 @@
+DamageClasses: {
+	LadinoDamageClass.DisplayName: dano de ladino
+}
+
+Items: {
+	LodoDoPesadeloItem.DisplayName: "Lodo do Pesadelo"
+	RaizDeCristalItem.DisplayName: "Raiz de Cristal"
+	CrostaDeEscoriaItem.DisplayName: "Crosta de Escória"
+	Livro01: {
+		DisplayName: "Diário do Remendeiro 1: Quem escreve"
+		Tooltip: ""
+	}
+	Livro02: {
+		DisplayName: "Diário do Remendeiro 2: Antes do Véu"
+		Tooltip: ""
+	}
+	Livro03: {
+		DisplayName: "Diário do Remendeiro 3: O Primeiro Fio"
+		Tooltip: ""
+	}
+	Livro04: {
+		DisplayName: "Diário do Remendeiro 4: A cidade que dormia"
+		Tooltip: ""
+	}
+	Livro05: {
+		DisplayName: "Diário do Remendeiro 5: O Coro e o compasso"
+		Tooltip: ""
+	}
+	Livro06: {
+		DisplayName: "Diário do Remendeiro 6: A Forja Sem Sol"
+		Tooltip: ""
+	}
+	Livro07: {
+		DisplayName: "Diário do Remendeiro 7: A grande costura"
+		Tooltip: ""
+	}
+	Livro08: {
+		DisplayName: "Diário do Remendeiro 8: O primeiro ponto errado"
+		Tooltip: ""
+	}
+	Livro09: {
+		DisplayName: "Diário do Remendeiro 9: O Carcereiro e as gaiolas de luz"
+		Tooltip: ""
+	}
+	Livro10: {
+		DisplayName: "Diário do Remendeiro 10: O nó de carne"
+		Tooltip: ""
+	}
+	Livro11: {
+		DisplayName: "Diário do Remendeiro 11: Luz para os mortos"
+		Tooltip: ""
+	}
+	Livro12: {
+		DisplayName: "Diário do Remendeiro 12: Ilvane"
+		Tooltip: ""
+	}
+	Livro13: {
+		DisplayName: "Diário do Remendeiro 13: O que o Fio disse"
+		Tooltip: ""
+	}
+	Livro14: {
+		DisplayName: "Diário do Remendeiro 14: A agulha que caiu"
+		Tooltip: ""
+	}
+	Livro15: {
+		DisplayName: "Diário do Remendeiro 15: O rosto"
+		Tooltip: ""
+	}
+	Livro16: {
+		DisplayName: "Diário do Remendeiro 16: A noite em que o sonho parou"
+		Tooltip: ""
+	}
+	Livro17: {
+		DisplayName: "Diário do Remendeiro 17: Por que eu fiquei acordado"
+		Tooltip: ""
+	}
+	Livro18: {
+		DisplayName: "Diário do Remendeiro 18: Os povos novos"
+		Tooltip: ""
+	}
+	Livro19: {
+		DisplayName: "Diário do Remendeiro 19: O Véu está cansado"
+		Tooltip: ""
+	}
+	Livro20: {
+		DisplayName: "Diário do Remendeiro 20: Hoje"
+		Tooltip: ""
+	}
+	LamaEnferrujadaItem.DisplayName: "Lama Enferrujada"
+	PedraAcidaItem.DisplayName: "Pedra Ácida"
+	ChapaEnferrujadaItem.DisplayName: "Chapa Enferrujada"
+	PedraDoGeodoItem.DisplayName: "Pedra do Geodo"
+	VidroDoGeodoItem.DisplayName: "Vidro do Geodo"
+	NoduloDeGeodoItem.DisplayName: "Nódulo de Geodo"
+	NuvemCosturadaItem: {
+		DisplayName: Nuvem Costurada
+		Tooltip: Nuvem presa com fio de ouro
+	}
+
+	MarmoreCelesteItem: {
+		DisplayName: Mármore Celeste
+		Tooltip: Pedra das ruínas dos Tecelões no céu
+	}
+
+	NuvemDoVeuItem: {
+		DisplayName: Nuvem do Véu
+		Tooltip: Macia, mas firme como um tecido
+	}
+
+	FioDouradoItem: {
+		DisplayName: Fio Dourado
+		Tooltip: Um fio esticado que aguenta o seu peso
+	}
+
+	ObservatorioItem: {
+		DisplayName: Observatório dos Tecelões
+		Tooltip: Um telescópio feito de peças de tear, apontado para o rasgo
+	}
+
+	GaiolaDeLuzItem: {
+		DisplayName: Gaiola de Luz
+		Tooltip: Obra do Carcereiro do Véu
+	}
+
+	TearSuspensoItem: {
+		DisplayName: Tear Suspenso
+		Tooltip: Serve como tear e como mesa de criação do céu
+	}
+
+	NinhoDoArautoItem: {
+		DisplayName: Ninho do Arauto
+		Tooltip: Cacos de céu em volta de um ovo estelar
+	}
+
+	EstandarteCosturadoItem: {
+		DisplayName: Estandarte Costurado
+		Tooltip: A máscara costurada dos Tecelões
+	}
+
+	FacaDeFerrugem: {
+		DisplayName: Faca de Ferrugem
+		Tooltip:
+			'''
+			Arremessa facas enferrujadas
+			Com o Ímpeto cheio, lança três facas que ricocheteiam
+			'''
+	}
+
+	SucataViva: {
+		DisplayName: Sucata Viva
+		Tooltip: Ainda se mexe quando ninguém está olhando
+	}
+
+	IscaDeSucata: {
+		DisplayName: Isca de Sucata
+		Tooltip:
+			'''
+			Invoca a Ferromandíbula
+			Versão de teste: funciona em qualquer lugar e não é gasta
+			'''
+	}
+
+	ChaveDoPoco: {
+		DisplayName: Chave do Poço
+		Tooltip:
+			'''
+			Abre a Fenda do Sonho, perto do Poço Afogado
+			Usada dentro do Sonho Afogado, traz de volta
+			'''
+	}
+
+	// Chefes da V1: invocações, bolsas e drops dos chefes 17 e 18
+	SinoDeQuartzo: {
+		DisplayName: "Sino de Quartzo"
+		Tooltip: "Invoca o Coro de Quartzo\nUse no subsolo ou nas cavernas"
+	}
+	OlhoDaMareParada: {
+		DisplayName: "Olho da Maré Parada"
+		Tooltip: "Invoca a Mãe das Marés Paradas\nUse debaixo d'água, no mar da praia"
+	}
+	VelaApagada: {
+		DisplayName: "Vela Apagada"
+		Tooltip: "Invoca a Mariposa da Vela Morta\nUse na superfície, à noite"
+	}
+	OvoDeEscaravelho: {
+		DisplayName: "Ovo de Escaravelho"
+		Tooltip: "Invoca o Escaravelho das Areias Tecidas\nUse no deserto subterrâneo"
+	}
+	BolsaFerromandibula: {
+		DisplayName: "Bolsa do Tesouro (Ferromandíbula)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaCoro: {
+		DisplayName: "Bolsa do Tesouro (Coro de Quartzo)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaMae: {
+		DisplayName: "Bolsa do Tesouro (Mãe das Marés Paradas)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaMariposa: {
+		DisplayName: "Bolsa do Tesouro (Mariposa da Vela Morta)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaEscaravelho: {
+		DisplayName: "Bolsa do Tesouro (Escaravelho das Areias Tecidas)"
+		Tooltip: "Abra pelo inventário"
+	}
+	D0101: {
+		DisplayName: "Asa de Cera"
+		Tooltip: "À noite, queima o alvo e acende a área, revelando os inimigos\n[c/9a9aa8:De: Mariposa da Vela Morta]"
+	}
+	D0102: {
+		DisplayName: "Pavio Dourado"
+		Tooltip: "Ao acertar, queima o alvo e deixa um rastro que fere\nAssinatura\n[c/9a9aa8:De: Mariposa da Vela Morta]"
+	}
+	D0103: {
+		DisplayName: "Cajado do Pó de Mariposa"
+		Tooltip: "A cada 5 golpes, deixa o alvo lento e o golpe se divide em 3 estilhaços\n[c/9a9aa8:De: Mariposa da Vela Morta]"
+	}
+	D0104: {
+		DisplayName: "Cajado da Chama Apagada"
+		Tooltip: "À noite, o alvo fica cego e confuso e também queima\nAssinatura\n[c/9a9aa8:De: Mariposa da Vela Morta]"
+	}
+	D0105: {
+		DisplayName: "Chicote de Fio de Areia"
+		Tooltip: "Ao acertar, deixa o alvo lento e puxa ele para perto\n[c/9a9aa8:De: Escaravelho das Areias Tecidas]"
+	}
+	D0106: {
+		DisplayName: "Açoite do Escaravelho"
+		Tooltip: "No primeiro golpe em cada inimigo, marca o alvo para levar mais dano\ne deixa uma marca que explode depois\nAssinatura\n[c/9a9aa8:De: Escaravelho das Areias Tecidas]"
+	}
+	D0107: {
+		DisplayName: "Escudo de Carapaça"
+		Tooltip: "Ao tomar dano, ganha defesa extra por pouco tempo e empurra o atacante\n[c/9a9aa8:De: Escaravelho das Areias Tecidas]"
+	}
+	D0108: {
+		DisplayName: "Égide do Sol Enterrado"
+		Tooltip: "Ao tomar dano, faz chover estilhaços e ganha defesa extra por pouco tempo\nAssinatura\n[c/9a9aa8:De: Escaravelho das Areias Tecidas]"
+	}
+	LanternaChifruda: {
+		DisplayName: "Lanterna Chifruda"
+		Tooltip: "Invoca a Lanterneira\nUse na Masmorra"
+	}
+	SinoSubmerso: {
+		DisplayName: "Sino Submerso"
+		Tooltip: "Invoca o Sineiro Afogado\nUse na praia ou no Sonho Afogado"
+	}
+	FechaduraDoLimiar: {
+		DisplayName: "Fechadura do Limiar"
+		Tooltip: "Invoca o Cavaleiro do Limiar\nUse na superfície, à noite"
+	}
+	CristalDoSilencio: {
+		DisplayName: "Cristal do Silêncio"
+		Tooltip: "Invoca a Matriarca da Geada Muda\nUse na neve"
+	}
+	AnzolDeCordas: {
+		DisplayName: "Anzol de Cordas"
+		Tooltip: "Invoca o Leviatã de Cordas\nUse no oceano"
+	}
+	BolsaLanterneira: {
+		DisplayName: "Bolsa do Tesouro (Lanterneira)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaSineiro: {
+		DisplayName: "Bolsa do Tesouro (Sineiro Afogado)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaCavaleiro: {
+		DisplayName: "Bolsa do Tesouro (Cavaleiro do Limiar)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaMatriarca: {
+		DisplayName: "Bolsa do Tesouro (Matriarca da Geada Muda)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaLeviata: {
+		DisplayName: "Bolsa do Tesouro (Leviatã de Cordas)"
+		Tooltip: "Abra pelo inventário"
+	}
+	D0109: {
+		DisplayName: "Presa da Matriarca"
+		Tooltip: "A cada 5 golpes, congela o alvo e deixa ele lento\n[c/9a9aa8:De: Matriarca da Geada Muda]"
+	}
+	D0110: {
+		DisplayName: "Lança do Uivo Mudo"
+		Tooltip: "No acerto crítico, faz chover estilhaços e congela o alvo\n[c/9a9aa8:De: Matriarca da Geada Muda]"
+	}
+	D0111: {
+		DisplayName: "Arco da Geada Muda"
+		Tooltip: "Longe do alvo, congela o alvo e o golpe se divide em 3 estilhaços\n[c/9a9aa8:De: Matriarca da Geada Muda]"
+	}
+	D0112: {
+		DisplayName: "Arco do Inverno Sem Voz"
+		Tooltip: "Contra chefes, faz chover estilhaços e congela o alvo\nAssinatura\n[c/9a9aa8:De: Matriarca da Geada Muda]"
+	}
+	D0201: {
+		DisplayName: "Ioiô de Corda Velha"
+		Tooltip: "Ao acertar, puxa o alvo para perto e deixa ele lento\n[c/9a9aa8:De: Leviatã de Cordas]"
+	}
+	D0202: {
+		DisplayName: "Carretel do Titereiro"
+		Tooltip: "Contra chefes, um clone repete o golpe e puxa o alvo para perto\nAssinatura\n[c/9a9aa8:De: Leviatã de Cordas]"
+	}
+	D0203: {
+		DisplayName: "Besta-Arpão de Espinha"
+		Tooltip: "Longe do alvo, o golpe ignora parte da defesa e puxa o alvo para perto\n[c/9a9aa8:De: Leviatã de Cordas]"
+	}
+	D0204: {
+		DisplayName: "Arpão do Leviatã"
+		Tooltip: "A cada 5 golpes, puxa o alvo para perto e rouba um pouco de vida\n[c/9a9aa8:De: Leviatã de Cordas]"
+	}
+
+	// Chefes da V3
+	OvoDeFuligem: {
+		DisplayName: "Ovo de Fuligem"
+		Tooltip: "Invoca a Hidra de Fuligem\nUse no céu, depois de derrotar um chefe mecânico"
+	}
+	BrasaCega: {
+		DisplayName: "Brasa Cega"
+		Tooltip: "Invoca O Ferreiro Cego\nUse na Forja Sem Sol ou no Submundo, depois dos três chefes mecânicos"
+	}
+	CoroaDeEsporos: {
+		DisplayName: "Coroa de Esporos"
+		Tooltip: "Invoca a Rainha Micélia\nUse no bioma de cogumelos, depois dos três chefes mecânicos"
+	}
+	EspelhoRachado: {
+		DisplayName: "Espelho Rachado"
+		Tooltip: "Invoca A Rainha Espelho\nUse no Consagrado, no hardmode"
+	}
+	AlgemaDeLuz: {
+		DisplayName: "Algema de Luz"
+		Tooltip: "Invoca O Carcereiro do Véu\nUse na Masmorra, depois de derrotar um chefe mecânico"
+	}
+	CadeadoDoVeu: {
+		DisplayName: "Cadeado do Véu"
+		Tooltip: "Este espaço foi trancado pelo Carcereiro\nQuebre a fechadura dele para ter seu acessório de volta"
+	}
+	ChaveDoVeu: {
+		DisplayName: "Chave do Véu"
+		Tooltip: "Abre na hora uma das fechaduras do Carcereiro"
+	}
+	BolsaHidra: {
+		DisplayName: "Bolsa do Tesouro (Hidra de Fuligem)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaFerreiro: {
+		DisplayName: "Bolsa do Tesouro (O Ferreiro Cego)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaMicelia: {
+		DisplayName: "Bolsa do Tesouro (Rainha Micélia)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaRainhaEspelho: {
+		DisplayName: "Bolsa do Tesouro (A Rainha Espelho)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaCarcereiro: {
+		DisplayName: "Bolsa do Tesouro (O Carcereiro do Véu)"
+		Tooltip: "Abra pelo inventário"
+	}
+
+	// Chefes da V4
+	BolsaArauto: {
+		DisplayName: "Bolsa do Tesouro (Arauto da Cicatriz)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaEclipse: {
+		DisplayName: "Bolsa do Tesouro (O Eclipse Vivo)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaColosso: {
+		DisplayName: "Bolsa do Tesouro (Colosso Petrificado)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaEngrenagem: {
+		DisplayName: "Bolsa do Tesouro (A Engrenagem Primeva)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaChaga: {
+		DisplayName: "Bolsa do Tesouro (A Chaga Bifronte)"
+		Tooltip: "Abra pelo inventário"
+	}
+	MedalhaoArauto: {
+		DisplayName: "Medalhão do Arauto"
+		Tooltip: "Invoca o Arauto da Cicatriz\nUse no céu ou na Cicatriz Celeste, depois da Plantera"
+	}
+	MedalhaoEclipse: {
+		DisplayName: "Medalhão do Eclipse"
+		Tooltip: "Invoca O Eclipse Vivo\nUse durante um eclipse solar, depois da Plantera"
+	}
+	MedalhaoColosso: {
+		DisplayName: "Medalhão do Colosso"
+		Tooltip: "Invoca o Colosso Petrificado\nUse na selva, depois do Golem"
+	}
+	MedalhaoEngrenagem: {
+		DisplayName: "Medalhão da Engrenagem"
+		Tooltip: "Invoca A Engrenagem Primeva\nUse na Câmara da Engrenagem, no fundo da Forja Sem Sol (ou no Submundo), depois do Colosso Petrificado\nA máquina não sai do lugar onde é ligada"
+	}
+	MedalhaoChaga: {
+		DisplayName: "Medalhão da Chaga"
+		Tooltip: "Invoca A Chaga Bifronte\nUse na Corrupção ou no Carmesim, depois dos três chefes mecânicos"
+	}
+	MedalhaoSerpente: {
+		DisplayName: "Medalhão da Serpente"
+		Tooltip: "Invoca A Serpente de Vidro\nUse no Sagrado subterrâneo, depois da Plantera"
+	}
+	MedalhaoAlmirante: {
+		DisplayName: "Medalhão do Almirante"
+		Tooltip: "Invoca O Almirante Afogado\nUse na praia, depois do Golem e de uma Invasão Pirata"
+	}
+	BolsaAlmirante: {
+		DisplayName: "Bolsa do Tesouro (O Almirante Afogado)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaSerpente: {
+		DisplayName: "Bolsa do Tesouro (A Serpente de Vidro)"
+		Tooltip: "Abra pelo inventário"
+	}
+	D0205: {
+		DisplayName: "Rapieira do Reflexo"
+		Tooltip: "No acerto crítico, faz chover estilhaços e deixa o alvo lento\n[c/9a9aa8:De: Rainha Espelho]"
+	}
+	D0206: {
+		DisplayName: "Lâmina da Rainha Espelho"
+		Tooltip: "Ao aparar ou esquivar, um clone repete o golpe e dá defesa extra por pouco tempo\nAssinatura\n[c/9a9aa8:De: Rainha Espelho]"
+	}
+	D0207: {
+		DisplayName: "Espelho de Mão Prismático"
+		Tooltip: "Ao acertar, o golpe ricocheteia num inimigo próximo e faz chover estilhaços\n[c/9a9aa8:De: Rainha Espelho]"
+	}
+	D0208: {
+		DisplayName: "Espelho Dourado da Corte"
+		Tooltip: "Ao tomar dano, cria um estilhaço que orbita e protege e faz chover estilhaços\nAssinatura\n[c/9a9aa8:De: Rainha Espelho]"
+	}
+	D0209: {
+		DisplayName: "Mangual de Luz Presa"
+		Tooltip: "A cada 5 golpes, puxa o alvo para perto e deixa o alvo lento\n[c/9a9aa8:De: Carcereiro do Véu]"
+	}
+	D0210: {
+		DisplayName: "Corrente do Carcereiro"
+		Tooltip: "Contra chefes, marca o alvo, que leva mais dano, e puxa o alvo para perto\nAssinatura\n[c/9a9aa8:De: Carcereiro do Véu]"
+	}
+	D0211: {
+		DisplayName: "Amuleto da Chave Fria"
+		Tooltip: "Ao acertar, chama um servo por alguns segundos e deixa o alvo lento\n[c/9a9aa8:De: Carcereiro do Véu]"
+	}
+	D0212: {
+		DisplayName: "Chave Mestra do Véu"
+		Tooltip: "Ao tomar dano, para o tempo dos inimigos em volta e dá defesa extra por pouco tempo\nAssinatura\n[c/9a9aa8:De: Carcereiro do Véu]"
+	}
+	D0301: {
+		DisplayName: "Lâmina das Duas Chagas"
+		Tooltip: "Ao acertar, queima o alvo e rouba um pouco de vida\n[c/9a9aa8:De: A Chaga Bifronte]"
+	}
+	D0302: {
+		DisplayName: "Cetro Bifronte"
+		Tooltip: "A cada 5 golpes, o golpe se divide em 3 e queima o alvo\nAssinatura\n[c/9a9aa8:De: A Chaga Bifronte]"
+	}
+	D0303: {
+		DisplayName: "Bacamarte de Icor"
+		Tooltip: "No acerto crítico, causa uma pequena explosão e envenena o alvo\n[c/9a9aa8:De: A Chaga Bifronte]"
+	}
+	D0304: {
+		DisplayName: "Olho da Chaga"
+		Tooltip: "Ao tomar dano, cria uma órbita protetora e queima quem estiver perto\nAssinatura\n[c/9a9aa8:De: A Chaga Bifronte]"
+	}
+	D0305: {
+		DisplayName: "Presa de Vidro"
+		Tooltip: "Ao acertar, faz chover estilhaços e o golpe atravessa inimigos\n[c/9a9aa8:De: A Serpente de Vidro]"
+	}
+	D0306: {
+		DisplayName: "Arco de Escama Vítrea"
+		Tooltip: "Longe do alvo, a flecha ricocheteia e faz chover estilhaços\nAssinatura\n[c/9a9aa8:De: A Serpente de Vidro]"
+	}
+	D0307: {
+		DisplayName: "Caco Serpentino"
+		Tooltip: "No acerto crítico, o golpe se divide em 3 e a lâmina volta\n[c/9a9aa8:De: A Serpente de Vidro]"
+	}
+	D0308: {
+		DisplayName: "Escama de Vidro Vivo"
+		Tooltip: "Ao aparar ou esquivar, um clone repete o golpe e você fica mais rápido\nAssinatura\n[c/9a9aa8:De: A Serpente de Vidro]"
+	}
+	D0309: {
+		DisplayName: "Canhão do Almirante"
+		Tooltip: "A cada 5 golpes, causa uma pequena explosão e solta um tiro carregado extra\nAssinatura\n[c/9a9aa8:De: O Almirante Afogado]"
+	}
+	D0310: {
+		DisplayName: "Sabre do Almirante"
+		Tooltip: "Ao acertar, deixa o alvo lento e fere o chão em volta\n[c/9a9aa8:De: O Almirante Afogado]"
+	}
+	D0311: {
+		DisplayName: "Diário de Bordo Afogado"
+		Tooltip: "Ao matar, ergue um servo por pouco tempo e rouba um pouco de vida\n[c/9a9aa8:De: O Almirante Afogado]"
+	}
+	D0312: {
+		DisplayName: "Escudo da Nau Afogada"
+		Tooltip: "Ao tomar dano, dá defesa extra por pouco tempo e empurra os inimigos\nAssinatura\n[c/9a9aa8:De: O Almirante Afogado]"
+	}
+
+	// Senhor da Lua Restaurado
+	BolsaLuaRestaurada: {
+		DisplayName: "Bolsa do Tesouro (Senhor da Lua Restaurado)"
+		Tooltip: "Abra pelo inventário"
+	}
+	FioLunar: {
+		DisplayName: "Fio Lunar"
+		Tooltip: "O fio que prendia o Senhor da Lua\nEntra na Trama de cada classe"
+	}
+	CoracaoDaLuaRestaurada: {
+		DisplayName: "Coração da Lua Restaurada"
+		Tooltip: "10% a mais de dano\nUma vez por luta, ao morrer, você volta com metade da vida"
+	}
+	L0101: {
+		DisplayName: "Lâmina do Olho Verdadeiro"
+		Tooltip: "A cada 5 golpes, faz chover estilhaços e uma corrente salta para até 3 inimigos\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+	L0102: {
+		DisplayName: "Lança Tentacular"
+		Tooltip: "Ao acertar, solta uma onda de choque no chão e puxa o alvo para perto\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+	L0103: {
+		DisplayName: "Arco da Lua Cheia"
+		Tooltip: "No acerto crítico, o golpe se divide em 3 estilhaços\ne um projétil atravessa paredes até o alvo\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+	L0104: {
+		DisplayName: "Cajado do Raio Verdadeiro"
+		Tooltip: "Com o uso contínuo, uma corrente salta para até 3 inimigos\ne solta um tiro carregado extra\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+	L0105: {
+		DisplayName: "Grimório dos Pilares"
+		Tooltip: "Ao acertar, abre uma fenda que puxa os inimigos\ne deixa uma marca que explode depois\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+	L0106: {
+		DisplayName: "Açoite Tentacular"
+		Tooltip: "No primeiro golpe em cada inimigo, marca o alvo para levar mais dano\ne chama um servo por alguns segundos\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+	L0107: {
+		DisplayName: "Órbita do Olho"
+		Tooltip: "Com 3 ou mais inimigos por perto, cria um estilhaço que orbita e protege\ne uma corrente salta para até 3 inimigos\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+	L0108: {
+		DisplayName: "Chakram do Halo Lunar"
+		Tooltip: "No acerto crítico, o golpe ricocheteia num inimigo próximo\ne deixa uma marca que explode depois\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+	L0109: {
+		DisplayName: "Foice da Carne Restaurada"
+		Tooltip: "Ao matar, chama um servo por alguns segundos e rouba um pouco de vida\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+	L0110: {
+		DisplayName: "Martelo da Queda da Lua"
+		Tooltip: "A cada 5 golpes, solta uma onda de choque no chão e dá defesa extra por pouco tempo\nAssinatura\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+	}
+
+	// Blocos e móveis da V1
+	I0109.DisplayName: "Tijolo de Quartzo Rosa"
+	I0227.DisplayName: "Placas de Sucata"
+	I0382.DisplayName: "Pedra do Geodo"
+	I0384.DisplayName: "Cristal Uivante"
+	I0386.DisplayName: "Tijolo Ametista"
+	I0388.DisplayName: "Geodo Bruto"
+	I0485.DisplayName: "Tijolo da Maré"
+	I0487.DisplayName: "Bloco Ornado da Maré"
+	I0641.DisplayName: "Tijolo Musgoso"
+	I0643.DisplayName: "Monte de Sucata"
+	I0788.DisplayName: "Tijolo Afogado"
+	I0790.DisplayName: "Mármore Afogado"
+	I0112: {
+		DisplayName: "Gaiola de Luz Rosa"
+		Tooltip: "Conta como fonte de luz para as casas"
+	}
+	I0113: {
+		DisplayName: "Lustre de Sinos"
+		Tooltip: "Pendure no teto\nConta como fonte de luz para as casas"
+	}
+	I0114: {
+		DisplayName: "Lanterna de Quartzo"
+		Tooltip: "Conta como fonte de luz para as casas"
+	}
+	I0385: {
+		DisplayName: "Lustre Ametista"
+		Tooltip: "Pendure no teto\nConta como fonte de luz para as casas"
+	}
+	I0387: {
+		DisplayName: "Lanterna do Geodo"
+		Tooltip: "Conta como fonte de luz para as casas"
+	}
+	I0488: {
+		DisplayName: "Lanterna da Maré"
+		Tooltip: "Conta como fonte de luz para as casas"
+	}
+	I0489: {
+		DisplayName: "Lampião da Maré"
+		Tooltip: "Conta como fonte de luz para as casas"
+	}
+	I0792: {
+		DisplayName: "Poste do Sino"
+		Tooltip: "Conta como fonte de luz para as casas"
+	}
+	I0794: {
+		DisplayName: "Lanterna Afogada"
+		Tooltip: "Conta como fonte de luz para as casas"
+	}
+	I0110.DisplayName: "Harpa do Coro"
+	I0111.DisplayName: "Harpa Afinada"
+	I0228.DisplayName: "Cela de Sucata"
+	I0229.DisplayName: "Cofre Enferrujado"
+	I0230.DisplayName: "Cadeado Gigante"
+	I0389.DisplayName: "Gárgula Uivante"
+	I0490.DisplayName: "Vaso das Marés"
+	I0642.DisplayName: "Canhão Enferrujado"
+	I0644.DisplayName: "Gaiola de Ferrugem"
+	I0645.DisplayName: "Gaiola Musgosa"
+	I0793: {
+		DisplayName: "Sino Afogado"
+		Tooltip: "Pendure no teto"
+	}
+	I0795.DisplayName: "Espelho do Sonho"
+	I0391: {
+		DisplayName: "Forno do Geodo"
+		Tooltip: "Serve como fornalha"
+	}
+	I0646: {
+		DisplayName: "Bigorna do Pântano"
+		Tooltip: "Serve como bigorna"
+	}
+	I0647: {
+		DisplayName: "Bigorna Pesada"
+		Tooltip: "Serve como bigorna"
+	}
+	I0789: {
+		DisplayName: "Cadeira Afogada"
+		Tooltip: "Conta como cadeira para as casas"
+	}
+	I0791: {
+		DisplayName: "Mesa Afogada"
+		Tooltip: "Conta como mesa para as casas"
+	}
+	// Blocos da V3
+	PedraCelestePartidaItem.DisplayName: "Pedra Celeste Partida"
+	NuvemEstreladaItem.DisplayName: "Nuvem Estrelada"
+	VidroCelesteItem.DisplayName: "Vidro do Céu"
+	TijoloEstelarItem.DisplayName: "Tijolo Estelar"
+	RochaDeEscoriaItem.DisplayName: "Rocha de Escória"
+	BasaltoRachadoItem.DisplayName: "Basalto Rachado"
+	ChapaDeAcoItem.DisplayName: "Chapa de Aço"
+	// Blocos da V4
+	TerraPetrificadaItem.DisplayName: "Terra Petrificada"
+	PedraPetrificadaItem.DisplayName: "Pedra Petrificada"
+	MusgoPetrificadoItem.DisplayName: "Musgo Petrificado"
+	TijoloRunicoItem.DisplayName: "Tijolo Rúnico"
+	TroncoPetrificadoItem.DisplayName: "Tronco Petrificado"
+	CopaPetrificadaItem.DisplayName: "Copa Petrificada"
+	TijoloDaForjaItem.DisplayName: "Tijolo da Forja"
+	GradeDeVaporItem.DisplayName: "Grade de Vapor"
+	EstrelaMordida: {
+		DisplayName: "Estrela Mordida"
+		Tooltip: "Invoca A Estrela Devoradora\nUse no alto do céu ou na Cicatriz Celeste, depois do Cultista Lunático\nFalta um pedaço, e a mordida ainda está morna"
+	}
+	FusoGemeo: {
+		DisplayName: "Fuso Gêmeo"
+		Tooltip: "Invoca Os Fiandeiros\nUse no Tear Vazio, depois do Senhor da Lua\nDois fusos amarrados pelo mesmo nó"
+	}
+	IntimacaoDePorcelana: {
+		DisplayName: "Intimação de Porcelana"
+		Tooltip: "Invoca O Juiz Sem Fio\nUse no Tear Vazio, depois dos Fiandeiros\nA sessão abre quando o martelo bate"
+	}
+	RostoDeIlvane: {
+		DisplayName: "Rosto de Ilvane"
+		Tooltip: "Invoca A Tecelã Sem Rosto\nUse no Tear Vazio, depois do Juiz Sem Fio\nEla o tirou para esquecer. Ele ainda lembra"
+	}
+	PontaDoPrimeiroFio: {
+		DisplayName: "Ponta do Primeiro Fio"
+		Tooltip: "Invoca O Primeiro Fio\nUse no Tear Vazio, depois da Tecelã Sem Rosto\nNão puxe se não quiser saber onde termina"
+	}
+	BolsaEstrela: {
+		DisplayName: "Bolsa do Tesouro (A Estrela Devoradora)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaFiandeiros: {
+		DisplayName: "Bolsa do Tesouro (Os Fiandeiros)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaJuiz: {
+		DisplayName: "Bolsa do Tesouro (O Juiz Sem Fio)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaTecela: {
+		DisplayName: "Bolsa do Tesouro (A Tecelã Sem Rosto)"
+		Tooltip: "Abra pelo inventário"
+	}
+	BolsaPrimeiroFio: {
+		DisplayName: "Bolsa do Tesouro (O Primeiro Fio)"
+		Tooltip: "Abra pelo inventário"
+	}
+	TecidoDoTearItem.DisplayName: "Tecido do Tear"
+	PedraDoTearItem.DisplayName: "Pedra do Vazio"
+	TramaCarmesimItem.DisplayName: "Trama Carmesim"
+	TijoloDePrataItem.DisplayName: "Tijolo de Prata"
+	PorcelanaDoTearItem.DisplayName: "Porcelana do Tear"
+
+	// 0.8.0: Fendas e chaves das dimensões
+	FendaDoSonhoItem: {
+		DisplayName: Fenda do Sonho
+		Tooltip:
+			'''
+			Ponha em cima do Altar do Sonho, no templo azul do céu, ou perto do Poço Afogado
+			Use a Chave do Poço nela uma vez para abrir o caminho ao Sonho Afogado
+			'''
+	}
+
+	FendaDaForjaItem: {
+		DisplayName: Fenda da Forja
+		Tooltip:
+			'''
+			Ponha em cima do Altar da Forja, no templo de obsidiana do céu, ou perto da Bigorna Rachada
+			Use a Brasa Eterna nela uma vez para abrir o caminho à Forja Sem Sol
+			Só responde depois que uma máquina grande cair
+			'''
+	}
+
+	FendaDoTearItem: {
+		DisplayName: Fenda do Tear
+		Tooltip:
+			'''
+			Ponha em cima do Altar do Tear, no templo branco do céu, ou perto do Pedestal do Rasgo
+			Use o Novelo do Véu nela uma vez para abrir o caminho ao Tear
+			'''
+	}
+
+	BrasaEterna: {
+		DisplayName: Brasa Eterna
+		Tooltip: Abre a Fenda da Forja. Gasta ao abrir
+	}
+
+	NoveloDoVeu: {
+		DisplayName: Novelo do Véu
+		Tooltip: Abre a Fenda do Tear. Gasto ao abrir
+	}
+
+	// 0.8.0j: altares das dimensões (um em cada templo do céu; também se fabricam)
+	AltarDoSonhoItem: {
+		DisplayName: Altar do Sonho
+		Tooltip:
+			'''
+			Segure uma Fenda do Sonho e toque no altar para pousá-la em cima
+			O templo dele surge no céu depois do Olho de Cthulhu
+			'''
+	}
+
+	AltarDaForjaItem: {
+		DisplayName: Altar da Forja
+		Tooltip:
+			'''
+			Segure uma Fenda da Forja e toque no altar para pousá-la em cima
+			O templo dele surge no céu depois que uma máquina grande cai
+			'''
+	}
+
+	AltarDoTearItem: {
+		DisplayName: Altar do Tear
+		Tooltip:
+			'''
+			Segure uma Fenda do Tear e toque no altar para pousá-la em cima
+			O templo dele surge no céu depois do Senhor da Lua
+			'''
+	}
+}
+
+Projectiles: {
+	FacaDeFerrugemProj.DisplayName: Faca de Ferrugem
+	ParafusoHostil.DisplayName: Parafuso
+	ProjChefe.DisplayName: "Projétil"
+	ProjOnda.DisplayName: "Onda Sonora"
+	ProjFio.DisplayName: "Fio de Areia"
+	ProjAviso.DisplayName: "Aviso"
+	ProjExplosao.DisplayName: "Explosão"
+	ProjTentaculo.DisplayName: "Tentáculo"
+	ProjChoque.DisplayName: "Onda de Choque"
+	ProjMao.DisplayName: "Mão Espectral"
+	ProjVortice.DisplayName: "Vórtice"
+	ProjRaioOlho.DisplayName: "Raio do Olho Verdadeiro"
+	ProjRaioCabeca.DisplayName: "Raio Mortal Fantasmagórico"
+	ProjRaioCoroa.DisplayName: "Coroa de Raios"
+	ProjRaioGrade.DisplayName: "Grade Celeste"
+	ProjRaioOlhoV.DisplayName: "Raio do Olho de Cthulhu"
+	ProjRaioPrisma.DisplayName: "Prisma do Fim"
+	ProjFantasma.DisplayName: "Fantasma Lunar"
+	ProjOlhoVerdadeiro.DisplayName: "Olho Verdadeiro de Cthulhu"
+	ProjAnelSupernova.DisplayName: "Supernova Lunar"
+	ProjClarao.DisplayName: "Clarão"
+	ProjCargaLunar.DisplayName: "Carga Lunar"
+	ProjBrasaLunar.DisplayName: "Brasa Lunar"
+	EstilhacoDoCeu.DisplayName: "Estilhaço do Céu"
+}
+
+NPCs: {
+	AfogadoLanterna.DisplayName: "Afogado da Lanterna"
+	AguaVivaSino.DisplayName: "Água-viva Sino"
+	EnguiaOnirica.DisplayName: "Enguia Onírica"
+	PeixeAbissal.DisplayName: "Peixe Abissal"
+	EsqueletoLanterna.DisplayName: "Esqueleto da Lanterna"
+	TecelaSonambula.DisplayName: "Tecelã Sonâmbula"
+	AranhaAgulha.DisplayName: "Aranha-agulha"
+	BolhaDePesadelo.DisplayName: "Bolha de Pesadelo"
+	// 0.8.0: mobs noturnos dos biomas do jogo base
+	EsqueletoArqueiro.DisplayName: Esqueleto Arqueiro
+	CorujaAgourenta.DisplayName: Coruja Agourenta
+	LanterneiroPerdido.DisplayName: Lanterneiro Perdido
+	AndarilhoDasDunas.DisplayName: Andarilho das Dunas
+	EsqueletoGelido.DisplayName: Esqueleto Gélido
+	SapoLanterna.DisplayName: Sapo-Lanterna
+	CaranguejoCranio.DisplayName: Caranguejo-Crânio
+	CarnicalPutrido.DisplayName: Carniçal Pútrido
+	SanguessugaAndante.DisplayName: Sanguessuga Andante
+	MariposaDeEsporos.DisplayName: Mariposa de Esporos
+	MoscaFerrugem.DisplayName: "Mosca de Ferrugem"
+	SlimeAcido.DisplayName: "Slime Ácido"
+	SapoFerrugem.DisplayName: "Sapo de Ferrugem"
+	GolemSucata.DisplayName: "Golem de Sucata"
+	EnguiaFerrugem.DisplayName: "Enguia de Ferrugem"
+	RastejadorEngrenagem.DisplayName: "Rastejador de Engrenagens"
+	MorcegoVidro.DisplayName: "Morcego de Vidro"
+	RedemoinhoUivante.DisplayName: "Redemoinho Uivante"
+	GolemQuartzo.DisplayName: "Golem de Quartzo"
+	AranhaCristal.DisplayName: "Aranha de Cristal"
+	TartarugaGeodo.DisplayName: "Tartaruga de Geodo"
+	LoboCristal.DisplayName: "Lobo de Cristal"
+	EscorpiaoCristal.DisplayName: "Escorpião de Cristal"
+	// 0.8.0j: moradores
+	Costureira: {
+		DisplayName: "Costureira"
+		TownNPCMood: {
+			Content: "Tenho linha, agulha e um teto. Está bom."
+			NoHome: "Costurar na chuva estraga o tecido. Uma casa, por favor."
+			FarFromHome: "Esqueci meus retalhos em casa. Preciso voltar."
+			LoveSpace: "Espaço para abrir o tecido inteiro! Que alegria."
+			DislikeCrowded: "Gente demais por perto. Alguém sempre senta na minha agulha."
+			HateCrowded: "Não dá para costurar nesse aperto!"
+		}
+	}
+	Aprendiz: {
+		DisplayName: "Aprendiz da Forja"
+		TownNPCMood: {
+			Content: "Forja acesa, martelo na mão. Dia bom."
+			NoHome: "Sem casa não tem forja. Sem forja eu só seguro um martelo."
+			FarFromHome: "Deixei a brasa sozinha em casa. Isso nunca acaba bem."
+			LoveSpace: "Espaço de sobra para bater ferro. Perfeito."
+			DislikeCrowded: "Muita gente perto da bigorna. Alguém vai levar uma faísca."
+			HateCrowded: "Apertado assim eu acerto o martelo em alguém!"
+		}
+	}
+	Mascate: {
+		DisplayName: "Mascate do Vazio"
+		TownNPCMood: {
+			Content: "Os negócios vão bem. Quase bem demais."
+			NoHome: "Uma mascate também precisa de um lugar para guardar o estoque."
+			FarFromHome: "Longe da minha casa, o estoque fica nervoso."
+			LoveSpace: "Silêncio e espaço. Dá para ouvir o que cai do céu."
+			DislikeCrowded: "Gente demais olhando a minha mochila."
+			HateCrowded: "Nessa multidão alguém vai sair com o que não pagou!"
+		}
+	}
+	Fiandeira: {
+		DisplayName: "Fiandeira Velha"
+		TownNPCMood: {
+			Content: "Fuso girando, chá quente. Não preciso de mais nada."
+			NoHome: "Velha desse jeito, dormindo ao relento? Me dê uma casa."
+			FarFromHome: "Meu fuso ficou em casa. Minhas mãos não sabem o que fazer."
+			LoveSpace: "Espaço para estender os fios. Os meus ossos agradecem."
+			DislikeCrowded: "Tanta gente embaraça os meus fios."
+			HateCrowded: "Nesse aperto não se fia nada!"
+		}
+	}
+	Sineira: {
+		DisplayName: "Sineira"
+		TownNPCMood: {
+			Content: "Ouço os sinos daqui. Tudo em paz."
+			NoHome: "Um sino precisa de uma torre. Eu preciso de uma casa."
+			FarFromHome: "Longe de casa eu perco o compasso."
+			LoveSpace: "Silêncio de sobra para afinar os sinos."
+			DislikeCrowded: "Barulho demais. Não ouço nem o meu sino."
+			HateCrowded: "Quem fala junto com o sino desafina o mundo!"
+		}
+	}
+	Faroleiro: {
+		DisplayName: "Faroleiro"
+		TownNPCMood: {
+			Content: "Mar calmo, luz acesa. É tudo o que um velho quer."
+			NoHome: "Até um faroleiro precisa de um teto entre um turno e outro."
+			FarFromHome: "Daqui não vejo a minha luz. Isso me deixa inquieto."
+			LoveSpace: "Horizonte aberto. Assim que eu gosto."
+			DislikeCrowded: "Gente demais. Parece porto em dia de feira."
+			HateCrowded: "Isto aqui está pior que porão de navio!"
+		}
+	}
+	Chaveiro: {
+		DisplayName: "Chaveiro"
+		TownNPCMood: {
+			Content: "Tudo trancado, tudo no lugar."
+			NoHome: "Um chaveiro sem porta para trancar. Que vergonha."
+			FarFromHome: "Deixei minha porta destrancada. Preciso voltar."
+			LoveSpace: "Ninguém mexendo nas minhas fechaduras. Ótimo."
+			DislikeCrowded: "Muita gente perto. Alguém vai levar uma das minhas chaves."
+			HateCrowded: "Gente assim amontoada é pior que gaiola!"
+		}
+	}
+	Herbolaria: {
+		DisplayName: "Herbolária"
+		TownNPCMood: {
+			Content: "As ervas crescem e ninguém me incomoda. Que bom."
+			NoHome: "Até as minhas mudas têm vaso. E eu não tenho casa?"
+			FarFromHome: "Minhas plantas estão sem água lá em casa."
+			LoveSpace: "Espaço para secar ervas ao sol. Perfeito."
+			DislikeCrowded: "Gente demais pisando nas minhas mudas."
+			HateCrowded: "Se mais alguém chegar, vai levar um frasco!"
+		}
+	}
+	Cartografo: {
+		DisplayName: "Cartógrafo"
+		TownNPCMood: {
+			Content: "Mesa limpa, tinta fresca. Posso desenhar o mundo."
+			NoHome: "Um mapa sem casa é só papel ao vento."
+			FarFromHome: "Estou longe da minha mesa. Não gosto de mapa feito de memória."
+			LoveSpace: "Espaço para abrir o mapa inteiro!"
+			DislikeCrowded: "Gente demais. Alguém vai derramar tinta no meu mapa."
+			HateCrowded: "Nem cabe o compasso aqui dentro!"
+		}
+	}
+	Ferromandibula.DisplayName: Ferromandíbula
+	CoroDeQuartzo.DisplayName: "Coro de Quartzo"
+	CristalCantor.DisplayName: "Cristal Cantor"
+	MaeDasMares.DisplayName: "Mãe das Marés Paradas"
+	FilhoDaMare.DisplayName: "Filho da Maré"
+	MariposaDaVelaMorta.DisplayName: "Mariposa da Vela Morta"
+	LarvaDeCera.DisplayName: "Larva de Cera"
+	EscaravelhoDasAreias.DisplayName: "Escaravelho das Areias Tecidas"
+	BesouroBomba.DisplayName: "Besouro-Bomba"
+	Lanterneira.DisplayName: "Lanterneira"
+	LanternaErrante.DisplayName: "Lanterna Errante"
+	LanternaDaCoroa.DisplayName: "Lanterna da Coroa"
+	LanternaRoxa.DisplayName: "Lanterna Roxa"
+	ParteCoro.DisplayName: "Coro de Quartzo"
+	SineiroAfogado.DisplayName: "Sineiro Afogado"
+	AfogadoDoSino.DisplayName: "Afogado do Sino"
+	CavaleiroDoLimiar.DisplayName: "Cavaleiro do Limiar"
+	EscudeiroEspectral.DisplayName: "Escudeiro Espectral"
+	MatriarcaDaGeada.DisplayName: "Matriarca da Geada Muda"
+	FilhoteDaGeada.DisplayName: "Filhote da Geada"
+	LeviataDeCordas.DisplayName: "Leviatã de Cordas"
+	NoDeCorda.DisplayName: "Nó de Corda"
+	PeixeMarionete.DisplayName: "Peixe Marionete"
+	HidraDeFuligem.DisplayName: "Hidra de Fuligem"
+	CabecaHidra.DisplayName: "Cabeça da Hidra"
+	FilhoteDeFuligem.DisplayName: "Filhote de Fuligem"
+	FerreiroCego.DisplayName: "O Ferreiro Cego"
+	EscoriaViva.DisplayName: "Escória Viva"
+	ArmaForjada.DisplayName: "Arma Forjada"
+	RainhaMicelia.DisplayName: "Rainha Micélia"
+	CogumeloAndante.DisplayName: "Cogumelo Andante"
+	RainhaEspelho.DisplayName: "A Rainha Espelho"
+	ReflexoJogador.DisplayName: "Reflexo"
+	ReflexoRainha.DisplayName: "A Rainha Espelho"
+	EspelhoGuardiao.DisplayName: "Espelho Guardião"
+	CarcereiroDoVeu.DisplayName: "O Carcereiro do Véu"
+	FechaduraVeu.DisplayName: "Fechadura do Véu"
+	PrisioneiroFugitivo.DisplayName: "Prisioneiro Fugitivo"
+	ArautoDaCicatriz.DisplayName: "Arauto da Cicatriz"
+	PenaViva.DisplayName: "Pena Viva"
+	EclipseVivo.DisplayName: "O Eclipse Vivo"
+	MariposaDeBrasa.DisplayName: "Mariposa de Brasa"
+	ColossoPetrificado.DisplayName: "Colosso Petrificado"
+	VeioDeAmbar.DisplayName: "Veio de Âmbar"
+	EstatuaAndante.DisplayName: "Estátua Andante"
+	EngrenagemPrimeva.DisplayName: "A Engrenagem Primeva"
+	DenteDeLatao.DisplayName: "Dente de Latão"
+	AutomatoDeLatao.DisplayName: "Autômato de Latão"
+	ChagaBifronte.DisplayName: "A Chaga Bifronte"
+	CabecaDaChaga.DisplayName: "Cabeça da Chaga"
+	ParasitaDaChaga.DisplayName: "Parasita da Chaga"
+	SerpenteDeVidro.DisplayName: "A Serpente de Vidro"
+	GomoDeVidro.DisplayName: "A Serpente de Vidro"
+	PrismaDeVidro.DisplayName: "Prisma de Vidro"
+	AlmiranteAfogado.DisplayName: "O Almirante Afogado"
+	MarujoAfogado.DisplayName: "Marujo Afogado"
+	CacoVivo.DisplayName: "Caco Vivo"
+	SenhorDaLuaRestaurado: {
+		DisplayName: "Senhor da Lua Restaurado"
+		LuaCai: "A lua cai em {0} s!"
+		Esmagado: "{0} foi esmagado pela lua."
+		Ergue: "Os fios do Véu se soltam... o Senhor da Lua se ergue inteiro!"
+		Acerte: "Acerte o coração!"
+		Livre: "Livre!"
+		SegundaChance: "Segunda chance!"
+	}
+	ParteDoSenhor.DisplayName: "Senhor da Lua Restaurado"
+	AveEstelar.DisplayName: "Ave Estelar"
+	GolemPedra.DisplayName: "Golem de Pedra"
+	LoboFossil.DisplayName: "Lobo Fóssil"
+	ArvorePetrificada.DisplayName: "Árvore Petrificada"
+	BesouroAmbar.DisplayName: "Besouro de Âmbar"
+	CervoPedra.DisplayName: "Cervo de Pedra"
+	JavaliPedra.DisplayName: "Javali de Pedra"
+	VespaAmbar.DisplayName: "Vespa de Âmbar"
+	OlhoCelestita.DisplayName: "Olho de Celestita"
+	FragmentoVivo.DisplayName: "Fragmento Vivo"
+	EspectroFenda.DisplayName: "Espectro da Fenda"
+	FeraRochaCeleste.DisplayName: "Fera de Rocha Celeste"
+	SentinelaAndante.DisplayName: "Sentinela Andante"
+	TorretaTripe.DisplayName: "Torreta de Tripé"
+	SlimeDerretido.DisplayName: "Slime Derretido"
+	AutomatoFornalha.DisplayName: "Autômato de Fornalha"
+	AnaoBroca.DisplayName: "Anão da Broca"
+	CaoEscoria.DisplayName: "Cão de Escória"
+	DiabreteFornalha.DisplayName: "Diabrete de Fornalha"
+	EstrelaDevoradora.DisplayName: "A Estrela Devoradora"
+	FragmentoEstelar.DisplayName: "Fragmento Estelar"
+	Fiandeiros.DisplayName: "Os Fiandeiros"
+	AranhaDeFuso.DisplayName: "Aranha de Fuso"
+	JuizSemFio.DisplayName: "O Juiz Sem Fio"
+	JuradoDePorcelana.DisplayName: "Jurado de Porcelana"
+	TeceloaSemRosto.DisplayName: "A Tecelã Sem Rosto"
+	AgulhaViva.DisplayName: "Agulha Viva"
+	PrimeiroFio.DisplayName: "O Primeiro Fio"
+	NoDoFio.DisplayName: "Nó do Fio"
+	MarioneteFio.DisplayName: "Marionete de Fio"
+	CeifadorAgulha.DisplayName: "Ceifador de Agulha"
+	EspiritoPorcelana.DisplayName: "Espírito de Porcelana"
+	MariposaSeda.DisplayName: "Mariposa de Seda"
+	FiandeiraVazia.DisplayName: "Fiandeira Vazia"
+	FeraNovelo.DisplayName: "Fera de Novelo"
+	AranhaVazio.DisplayName: "Aranha do Vazio"
+}
+
+Subworlds: {
+	SonhoAfogado: {
+		DisplayName: Sonho Afogado
+		Boasvindas: A água parou no tempo. Algo dorme sob o lago.
+	}
+	ForjaSemSol: {
+		DisplayName: Forja Sem Sol
+		Boasvindas: O calor das forjas nunca apagou. Cuidado com o metal derretido: o vapor das grades esfria.
+	}
+	TearDimensao: {
+		DisplayName: Tear Vazio
+		Boasvindas: Fora do Véu não há chão de verdade. Só ilhas presas por fios e, lá embaixo, o Bastidor onde alguém tece um mundo novo.
+	}
+}
+
+Configs: {
+	RupturaConfig: {
+		DisplayName: Ruptura
+		MundoGrande: {
+			Label: Tamanho do mundo Grande
+			Tooltip:
+				'''
+				Troca o tamanho Grande na criação de mundo.
+				Enorme é 1,5x (12.600 x 3.600) e Colossal é 2x (16.800 x 4.800).
+				Mundos maiores pedem mais memória e demoram mais para gerar.
+				'''
+		}
+	}
+
+	TamanhoMundo: {
+		Grande.Label: Grande (padrão)
+		Enorme.Label: Enorme (1,5x)
+		Colossal.Label: Colossal (2x)
+	}
+}
+
+Tiles: {
+	OlhoDoPesadelo.MapEntry: "Olho do Pesadelo"
+	VagonetaAbandonada.MapEntry: "Vagoneta Abandonada"
+	FumarolaDeEscoria.MapEntry: "Fumarola de Escória"
+	NoSolto.MapEntry: "Nó Solto"
+	LamaEnferrujada.MapEntry: "Lama Enferrujada"
+	PedraAcida.MapEntry: "Pedra Ácida"
+	ChapaEnferrujada.MapEntry: "Chapa Enferrujada"
+	MinerioFerrugita.MapEntry: "Ferrugita"
+	PedraDoGeodo.MapEntry: "Pedra do Geodo"
+	VidroDoGeodo.MapEntry: "Vidro do Geodo"
+	NoduloDeGeodo.MapEntry: "Nódulo de Geodo"
+	MinerioQuartzoVivo.MapEntry: "Quartzo Vivo"
+	NuvemCosturada.MapEntry: Nuvem Costurada
+	MarmoreCeleste.MapEntry: Mármore Celeste
+	NuvemDoVeu.MapEntry: Nuvem do Véu
+	FioDourado.MapEntry: Fio Dourado
+	Observatorio.MapEntry: Observatório dos Tecelões
+	GaiolaDeLuz.MapEntry: Gaiola de Luz
+	TearSuspenso.MapEntry: Tear Suspenso
+	NinhoDoArauto.MapEntry: Ninho do Arauto
+	EstandarteCosturado.MapEntry: Estandarte Costurado
+	PedraCelestePartida.MapEntry: "Pedra Celeste Partida"
+	NuvemEstrelada.MapEntry: "Nuvem Estrelada"
+	VidroCeleste.MapEntry: "Vidro do Céu"
+	TijoloEstelar.MapEntry: "Tijolo Estelar"
+	RochaDeEscoria.MapEntry: "Rocha de Escória"
+	BasaltoRachado.MapEntry: "Basalto Rachado"
+	ChapaDeAco.MapEntry: "Chapa de Aço"
+	TijoloDaForja.MapEntry: "Tijolo da Forja"
+	GradeDeVapor.MapEntry: "Grade de Vapor"
+	MinerioCelestita.MapEntry: "Celestita Partida"
+	MinerioAcoSemSol.MapEntry: "Aço Sem Sol"
+	BigornaRachada.MapEntry: "Bigorna Rachada"
+	SeloDoHardmode.MapEntry: "Véu Selado"
+	SeloDosMecanicos.MapEntry: "Véu Selado"
+	SeloDaPlantera.MapEntry: "Véu Selado"
+	SeloDaLua.MapEntry: "Véu Selado"
+	TecidoDoTear.MapEntry: "Tecido do Tear"
+	PedraDoTear.MapEntry: "Pedra do Vazio"
+	TramaCarmesim.MapEntry: "Trama Carmesim"
+	TijoloDePrata.MapEntry: "Tijolo de Prata"
+	PorcelanaDoTear.MapEntry: "Porcelana do Tear"
+	FendaDoSonho.MapEntry: "Fenda do Sonho"
+	FendaDaForja.MapEntry: "Fenda da Forja"
+	FendaDoTear.MapEntry: "Fenda do Tear"
+	PocoAfogado.MapEntry: "Poço Afogado"
+	PedestalDoRasgo.MapEntry: "Pedestal do Rasgo"
+	AltarDoSonho.MapEntry: "Altar do Sonho"
+	AltarDaForja.MapEntry: "Altar da Forja"
+	AltarDoTear.MapEntry: "Altar do Tear"
+}
+
+Buffs: {
+	Ferrugem: {
+		DisplayName: "Ferrugem"
+		Description: "Sua armadura enferruja: perde defesa a cada segundo"
+	}
+	AcidoDoBrejo: {
+		DisplayName: "Ácido do Brejo"
+		Description: "Queima a pele; dobra dentro da água"
+	}
+	Estilhaco: {
+		DisplayName: "Estilhaço"
+		Description: "Sangra enquanto você se move"
+	}
+	FuligemNegra: {
+		DisplayName: "Fuligem Negra"
+		Description: "Fogo preto que não apaga na água; a vida não volta"
+	}
+	MetalDerretido: {
+		DisplayName: "Metal Derretido"
+		Description: "Queima muito e tira 10 de defesa"
+	}
+	PragaDeEsporos: {
+		DisplayName: "Praga de Esporos"
+		Description: "Esporos crescem na pele; a vida não volta"
+	}
+	Acorrentado: {
+		DisplayName: "Acorrentado"
+		Description: "Uma corrente de luz prende você ao Carcereiro"
+	}
+	AcessorioTrancado: {
+		DisplayName: "Acessório Trancado"
+		Description: "O Carcereiro trancou um acessório seu. Quebre a fechadura para recuperá-lo"
+	}
+	Superaquecido: {
+		DisplayName: "Superaquecido"
+		Description: "O calor da Forja passou do limite. Procure o vapor das grades ou água"
+	}
+	PuxaoDaFenda: {
+		DisplayName: "Puxão da Fenda"
+		Description: "A fenda puxa você; correr e voar ficam mais difíceis"
+	}
+	SemLuz: {
+		DisplayName: "Sem Luz"
+		Description: "O eclipse apagou tudo em volta"
+	}
+	Petrificando: {
+		DisplayName: "Petrificando"
+		Description: "Você está virando pedra: mais lento, mas com mais defesa"
+	}
+	Emperrado: {
+		DisplayName: "Armas Lentas"
+		Description: "Suas armas ficam mais lentas"
+	}
+	ChagaAberta: {
+		DisplayName: "Chaga Aberta"
+		Description: "A vida escorre e a defesa cai"
+	}
+	Refratado: {
+		DisplayName: "Refratado"
+		Description: "Todo dano recebido aumenta"
+	}
+	AncoraFantasma: {
+		DisplayName: "Âncora Fantasma"
+		Description: "Uma âncora puxa você para baixo: menos voo e queda mais rápida"
+	}
+	Mudez: {
+		DisplayName: "Mudez"
+		Description: "O uivo mudo calou sua magia: sem magia e sem invocação"
+	}
+	Desarmado: {
+		DisplayName: "Desarmado"
+		Description: "O gancho do Cavaleiro tirou a arma da sua mão: nenhuma arma funciona"
+	}
+	AreiaMovedica: {
+		DisplayName: "Areia Movediça"
+		Description: "A areia segura seus pés: anda devagar e pula baixo"
+	}
+	SangueGrudento: {
+		DisplayName: "Sangue Grudento"
+		Description: "O sangue da Chaga gruda nos pés: anda devagar e pula baixo"
+	}
+	Afogando: {
+		DisplayName: "Afogando"
+		Description: "O grito do afogado tirou seu fôlego, mesmo fora da água"
+	}
+	Petrificado: {
+		DisplayName: "Petrificado"
+		Description: "Você parou em cima da pegada de pedra: não sai do lugar"
+	}
+	Esquecido: {
+		DisplayName: "Esquecido"
+		Description: "O preço do Primeiro Fio: partes da tela somem até um núcleo quebrar"
+	}
+	Desfiado: {
+		DisplayName: "Desfiado"
+		Description: "Um fio seu foi puxado: as asas rendem a metade e os golpes saem 12% mais fracos"
+	}
+	Sentenciado: {
+		DisplayName: "Sentenciado"
+		Description: "Culpado: todo dano recebido aumenta 20%"
+	}
+	BuffServos: {
+		DisplayName: "Servos"
+		Description: "Seus servos lutam ao seu lado"
+	}
+	BuffMascote: {
+		DisplayName: "Mascote"
+		Description: "Um mascote acompanha você"
+	}
+}
+
+Biomes: {
+	LeitoDosPesadelos.DisplayName: "Leito dos Pesadelos"
+	RaizesDoSono.DisplayName: "Raízes do Sono"
+	MinasDoFerroCego.DisplayName: "Minas do Ferro Cego"
+	FundoDaEscoria.DisplayName: "Fundo da Escória"
+	AvessoDoTear.DisplayName: "Avesso do Tear"
+	PantanoDeFerrugem.DisplayName: "Pântano de Ferrugem"
+	GeodoUivante.DisplayName: "Geodo Uivante"
+	CicatrizCeleste.DisplayName: "Cicatriz Celeste"
+	FlorestaPetrificada.DisplayName: "Floresta Petrificada"
+	ForjaSemSolBioma.DisplayName: "Forja Sem Sol"
+	TearVazio.DisplayName: "Tear Vazio"
+}
+
+Efeitos: {
+	Trancado: "Trancado!"
+	Livre: "Destrancado!"
+	BigornaFria: "A bigorna está fria. Talvez desperte depois que uma máquina grande cair."
+	ChuvaEstilhacos: "O céu se parte: começou a Chuva de Estilhaços!"
+	NoiteRupturaComeca: "A ruptura se escancara: começou a Noite da Ruptura!"
+	NoiteRupturaAcaba: "O dia costura a ruptura de volta."
+	ChuvaAscendenteComeca: "A chuva para no ar... e começa a cair para cima: Chuva Ascendente!"
+	ChuvaAscendenteAcaba: "A chuva volta a cair para baixo."
+	FuligemComeca: "O vento traz brasa e fuligem: começou a Tempestade de Fuligem!"
+	FuligemAcaba: "A fuligem assenta."
+	MorteRaioRuptura: "{0} foi atingido por um raio da ruptura."
+	MorteGeiser: "{0} foi jogado longe por um gêiser."
+	VeuNaoCedeHardmode: "O véu não cede: ele só se rasga quando o mundo entrar no hardmode."
+	VeuNaoCedeTresMecanicos: "O véu não cede: ele só se rasga depois dos três chefes mecânicos."
+	VeuNaoCedePlantera: "O véu não cede: ele só se rasga depois da Plantera."
+	VeuNaoCedeSenhorDaLua: "O véu não cede: ele só se rasga depois do Senhor da Lua."
+	CamadaSonhoHardmode: "O véu sob o Leito dos Pesadelos se rasgou: as Raízes do Sono estão abertas."
+	CamadaSonhoSenhorDaLua: "Os bolsões do Véu no Sonho Afogado se abriram."
+	CamadaForjaTresMecanicos: "O véu sob as Minas do Ferro Cego se rasgou: o Fundo da Escória está aberto."
+	CamadaForjaPlantera: "O véu sob o Fundo da Escória se rasgou: a Câmara da Engrenagem está aberta."
+	CamadaForjaSenhorDaLua: "Os bolsões do Véu na Forja Sem Sol se abriram."
+	DimensaoRefeita: "A dimensão foi refeita com a geração nova."
+	CeuRachou: "Um estalo corta o céu. Ilhas partidas surgem lá no alto: a Cicatriz Celeste."
+	FlorestaPetrificou: "O vento para. Em algum lugar da superfície, uma floresta inteira virou pedra: a Floresta Petrificada."
+	VeioSurgiu: "A terra estala lá embaixo: veios de {0} abriram nas cavernas."
+	Calor: "Calor: {0}/100"
+	Fiandeira: "A Fiandeira"
+	ChagaRoxa: "A Metade Roxa da Chaga"
+	ChagaRubra: "A Metade Rubra da Chaga"
+	Fiandeiro: "O Fiandeiro"
+	JuizAco: "O Juiz Sem Fio aceita como prova: o AÇO. As outras armas ferem bem menos."
+	JuizTiro: "O Juiz Sem Fio aceita como prova: o TIRO. As outras armas ferem bem menos."
+	JuizMagia: "O Juiz Sem Fio aceita como prova: a MAGIA. As outras armas ferem bem menos."
+	JuizServo: "O Juiz Sem Fio aceita como prova: os SERVOS. As outras armas ferem bem menos."
+	TearSurgiu: "O céu não fecha onde o Senhor da Lua caiu. Lá no alto, fora do Véu, apareceu um tecido que não é deste mundo: o Tear Vazio."
+	FendaLonge: "Esta fenda não alcança daqui. Volte ao mundo de origem."
+	FendaAncoraSonho: "A fenda não acha apoio. Ponha ela em cima do Altar do Sonho, no templo do céu, ou perto do Poço Afogado, no Pântano de Ferrugem."
+	FendaAncoraForja: "A fenda não acha apoio. Ponha ela em cima do Altar da Forja, no templo do céu, ou perto da Bigorna Rachada."
+	FendaAncoraTear: "A fenda não acha apoio. Ponha ela em cima do Altar do Tear, no templo do céu, ou perto do Pedestal do Rasgo, na ilha do meio do Tear Vazio."
+	FendaCedoSonho: "A fenda ainda dorme."
+	FendaCedoForja: "A fenda está fria. Talvez desperte depois que uma máquina grande cair."
+	FendaCedoTear: "A fenda não se mexe. Algo maior ainda segura o Véu."
+	FendaChave: "A fenda está fechada. Falta: {0}."
+	FendaAberta: "A fenda se abre e começa a puxar o ar."
+	AncoraSonho: "Um poço sem fundo. A água lá dentro não se mexe. Uma Fenda do Sonho posta aqui perto acharia apoio."
+	AncoraTear: "O pedestal guarda um rasgo pequeno no ar. Uma Fenda do Tear posta aqui perto acharia apoio."
+	ChavePocoDica: "A chave esquenta na mão, mas nada acontece. Use-a numa Fenda do Sonho posta no Altar do Sonho ou perto do Poço Afogado."
+	FendaAtivada: "Já aberta: posta de novo, abre sozinha"
+	AncoraForja: "A bigorna está quente. Uma Fenda da Forja posta aqui perto acharia apoio."
+	AltarSemFendaSonho: "O altar espera uma Fenda do Sonho."
+	AltarSemFendaForja: "O altar espera uma Fenda da Forja."
+	AltarSemFendaTear: "O altar espera uma Fenda do Tear."
+	AltarOcupado: "Não há espaço livre em cima do altar para a fenda."
+	TemploSurgiuSonho: "Acima das nuvens, um templo de mármore e safira se acendeu. O Altar do Sonho espera lá dentro."
+	TemploSurgiuForja: "Uma máquina grande caiu, e um templo de obsidiana em brasa surgiu no céu. O Altar da Forja espera lá dentro."
+	TemploSurgiuTear: "Com o Senhor da Lua caído, um templo roxo desceu do alto do céu. O Altar do Tear espera lá dentro."
+}
+
+Condicoes: {
+	Vitrine: "Na vitrine de hoje"
+	ChefeVencido: "Depois de vencer o chefe que ela chama"
+	Hardmode: "No modo difícil"
+	DepoisDoOlho: "Depois do Olho de Cthulhu"
+	DepoisDoEsqueletron: "Depois do Esqueletron"
+	DepoisDosGoblins: "Depois do exército goblin"
+	DepoisDosPiratas: "Depois da invasão pirata"
+	DepoisDaLegiao: "Depois da Legião do Gelo"
+	DepoisDoRei: "Depois do Rei Abóbora"
+	DepoisDaRainhaDoGelo: "Depois da Rainha do Gelo"
+	DepoisDoGolem: "Depois do Golem"
+	DepoisDeUmaMaquina: "Depois de uma das máquinas"
+	DepoisDoSenhorDaLua: "Depois do Senhor da Lua"
+}

@@ -1,0 +1,33 @@
+// Gerado por tools/reliquias_textos.py. Não editar à mão.
+RL01: {
+	DisplayName: "Veil Step"
+	Tooltip: "[c/ffb0e0:Relic]\nWhen hurt, you vanish and reappear behind the nearest enemy\nIt is held in chains for almost 1 s and you are briefly untouchable\nRecharge: 8 s\n[c/9a9aa8:Theme: The Veil Jailer]"
+}
+RL02: {
+	DisplayName: "Hourglass of the Still Tide"
+	Tooltip: "[c/ffb0e0:Relic]\nA field of still tide circles around you\nEnemies inside move at about half speed, bosses a little slower\nCommon enemy projectiles crawl through the field in slow motion\n[c/9a9aa8:Theme: Mother of Still Tides]"
+}
+RL03: {
+	DisplayName: "Threshold Aegis"
+	Tooltip: "[c/ffb0e0:Relic]\nEvery 15 s, a golden shield forms around you\nIt blocks one whole hit and throws the impact back, hurting and shoving nearby enemies\n[c/9a9aa8:Theme: Threshold Knight]"
+}
+RL04: {
+	DisplayName: "Scarred Wings"
+	Tooltip: "[c/ffb0e0:Relic]\nYou take no fall damage\nHold down in midair to dive much faster\nLanding from a hard fall releases a shockwave that hurts enemies and throws them up\n[c/9a9aa8:Theme: Herald of the Scar]"
+}
+RL05: {
+	DisplayName: "Two-Faced Heart"
+	Tooltip: "[c/ffb0e0:Relic]\nEvery 2/3 of a second, drains the life of enemies near you\nEach one drained heals you, up to 6 per pulse\n[c/9a9aa8:Theme: The Two-Faced Wound]"
+}
+RL06: {
+	DisplayName: "Crown of Mirrors"
+	Tooltip: "[c/ffb0e0:Relic]\nThree mirrors orbit you and cut the enemies they touch\nA mirror that touches a common enemy projectile shatters it and dims for 1 s\n[c/9a9aa8:Theme: The Mirror Queen]"
+}
+RL07: {
+	DisplayName: "Eye of the Eclipse"
+	Tooltip: "[c/ffb0e0:Relic]\nEvery 5 s, a column of black sun falls on the enemy nearest the cursor\nIt hits several times and inflicts Hellfire\n[c/9a9aa8:Theme: The Living Eclipse]"
+}
+RL08: {
+	DisplayName: "Spool of the First Thread"
+	Tooltip: "[c/ffb0e0:Relic]\nWhen your life drops below 30%, the thread stops time for 3 s\nEnemies and common enemy projectiles freeze, and you recover 1/4 of your life\nIf a hit would kill you, the thread holds you up and does the same\nRecharge: 90 s\n[c/9a9aa8:Theme: The First Thread]"
+}

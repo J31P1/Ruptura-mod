@@ -1,0 +1,337 @@
+// Gerado por tools/miticos_textos.py. Não editar à mão.
+M01A: {
+	DisplayName: "Scrap Mandible"
+	Tooltip: "[c/ffd66e:Mythic]\nWith no plates orbiting, a swing spends 20 Faith and releases 3 plates that orbit you for 10 s\nWhile the plates orbit: +8 defense\n[c/c8b48c:'It chews whatever the swamp gives back.']\n[c/9a9aa8:From: Ironjaw]"
+}
+M01B: {
+	DisplayName: "Deep-Mire Drill"
+	Tooltip: "[c/ffd66e:Mythic]\nHold to drill: hits about 6 times per second\nEach hit rusts the target: -1 defense, up to 15, for 5 s\n[c/c8b48c:'It does not drill the dirt. It drills what lies under it.']\n[c/9a9aa8:From: Ironjaw]"
+}
+M01C: {
+	DisplayName: "Loose Carapace"
+	Tooltip: "[c/ffd66e:Mythic]\n+3 defense\nWhen you are hit, the carapace comes loose for 5 s: +25% movement speed and +10% damage, but -6 defense\n20 s cooldown\n[c/c8b48c:'Lighter without it. More alive with it.']\n[c/9a9aa8:From: Ironjaw]"
+}
+M02A: {
+	DisplayName: "The Unquenched Candle"
+	Tooltip: "[c/ffd66e:Mythic]\nThe wax flame sticks a candle on the enemy for 5 s\nMoths drawn to the flame strike the target every 0.5 s (40% damage)\nThe candle lights the area\n[c/c8b48c:'The moth died. The candle never knew.']\n[c/9a9aa8:From: Moth of the Dead Candle]"
+}
+M02B: {
+	DisplayName: "Wax Wing"
+	Tooltip: "[c/ffd66e:Mythic]\nA chakram that returns to your hand\nAt night or underground, throws two wings (65% damage each)\nSlows the target by 30% for 3 s\n[c/c8b48c:'It flies better in the dark.']\n[c/9a9aa8:From: Moth of the Dead Candle]"
+}
+M02C: {
+	DisplayName: "Moth Dust"
+	Tooltip: "[c/ffd66e:Mythic]\nSummons moths that dive at enemies\nThe dive marks the target for 5 s: your minions deal +10% damage to it\n[c/c8b48c:'Where the dust falls, they come.']\n[c/9a9aa8:From: Moth of the Dead Candle]"
+}
+M03A: {
+	DisplayName: "Broken Tuning Fork"
+	Tooltip: "[c/ffd66e:Mythic]\nA metronome ticks at your feet\nFiring on the beat doubles the damage and enlarges the shot\nAn on-beat shot jumps to another enemy for half damage\n[c/c8b48c:'One tine still holds the note.']\n[c/9a9aa8:From: Quartz Choir]"
+}
+M03B: {
+	DisplayName: "Single Note"
+	Tooltip: "[c/ffd66e:Mythic]\nEach consecutive hit on the same target adds +12% damage, up to 8 times\nThe count resets when you switch targets or after 3 s without a hit\n[c/c8b48c:'The whole choir fit in one note.']\n[c/9a9aa8:From: Quartz Choir]"
+}
+M03C: {
+	DisplayName: "Crystal Chorale"
+	Tooltip: "[c/ffd66e:Mythic]\nEvery 4th swing, or when you parry, releases a ring of sound\nThe ring hurts and confuses nearby enemies\n[c/c8b48c:'Five voices of stone, not one throat.']\n[c/9a9aa8:From: Quartz Choir]"
+}
+M04A: {
+	DisplayName: "Sand Skein"
+	Tooltip: "[c/ffd66e:Mythic]\nSlows the target by 40% for 2 s\nEvery 3rd crack plants an egg bomb on the first enemy hit\nThe egg bursts after 0.75 s in an area for double damage\n[c/c8b48c:'The desert was woven thread by thread.']\n[c/9a9aa8:From: Scarab of Woven Sands]"
+}
+M04B: {
+	DisplayName: "Woven Egg Bomb"
+	Tooltip: "[c/ffd66e:Mythic]\nBursts in an area on impact\nReleases 3 scarabs that chase enemies and explode\n[c/c8b48c:'Do not incubate.']\n[c/9a9aa8:From: Scarab of Woven Sands]"
+}
+M04C: {
+	DisplayName: "Golden Elytron"
+	Tooltip: "[c/ffd66e:Mythic]\n+4 defense\nAfter standing still for 1 s: +12 defense and knockback immunity\nMoving again releases a burst of sand around you\n[c/c8b48c:'The scarab does not run. It waits.']\n[c/9a9aa8:From: Scarab of Woven Sands]"
+}
+M05A: {
+	DisplayName: "Tide Hourglass"
+	Tooltip: "[c/ffd66e:Mythic]\nThe knives stop in mid-air\nWhen the sixth one stops, all of them fire at the enemy nearest the cursor\nEach waiting knife adds +25% damage to the volley (up to +150%)\nForgotten knives fire on their own after 8 s\n[c/c8b48c:'She kept the tide in a glass.']\n[c/9a9aa8:From: Mother of Still Tides]"
+}
+M05B: {
+	DisplayName: "Pearl of the Still Tide"
+	Tooltip: "[c/ffd66e:Mythic]\nCreates a bubble of still tide at the cursor for 4 s (one at a time)\nInside it, common enemies stop and bosses are slowed\nCommon enemy projectiles are 70% slower and enemies take light damage\n[c/c8b48c:'Inside it, the wave never arrives.']\n[c/9a9aa8:From: Mother of Still Tides]"
+}
+M05C: {
+	DisplayName: "The Unmoving Wave"
+	Tooltip: "[c/ffd66e:Mythic]\nEach swing raises a wall of water ahead of you for 2 s (up to 2)\nThe wall hurts whatever touches it and blocks weak projectiles\n[c/c8b48c:'A wave that forgot to break.']\n[c/9a9aa8:From: Mother of Still Tides]"
+}
+M06A: {
+	DisplayName: "Eternal Wick"
+	Tooltip: "[c/ffd66e:Mythic]\nLights a wick on the enemy for 6 s: it burns without pause\nCommon enemies are confused; bosses take +12% damage\nWhile you hold it, you see in the dark\n[c/c8b48c:'It has burned since before the first night.']\n[c/9a9aa8:From: Lanternkeeper]"
+}
+M06B: {
+	DisplayName: "Lantern of the Dead"
+	Tooltip: "[c/ffd66e:Mythic]\nEach cast also lights a lantern at the cursor for 10 s (up to 5)\nLanterns shoot ghost flames at nearby enemies\nTouching a lantern returns 3 Souls\n[c/c8b48c:'Every light is someone she walked home.']\n[c/9a9aa8:From: Lanternkeeper]"
+}
+M06C: {
+	DisplayName: "Pitch Hood"
+	Tooltip: "[c/ffd66e:Mythic]\nIn darkness: +15% damage and enemies notice you less\nIn light: +4 defense\n[c/c8b48c:'Whoever carries the light need not be seen.']\n[c/9a9aa8:From: Lanternkeeper]"
+}
+M07A: {
+	DisplayName: "Inverted Clapper"
+	Tooltip: "[c/ffd66e:Mythic]\nSummons a bell that tolls above enemies\nThe toll throws common enemies into the air\nWhoever was thrown takes a second hit on landing\n[c/c8b48c:'The bell rings downward, where he is.']\n[c/9a9aa8:From: Drowned Bellringer]"
+}
+M07B: {
+	DisplayName: "Bell of the Deep"
+	Tooltip: "[c/ffd66e:Mythic]\nEach swing sends shockwaves along the ground in both directions\nEvery 3rd swing, a toll pushes enemies away\nThe toll gives you and nearby allies +5 defense for 5 s\n[c/c8b48c:'Nobody heard it sink.']\n[c/9a9aa8:From: Drowned Bellringer]"
+}
+M07C: {
+	DisplayName: "Sunken Echo"
+	Tooltip: "[c/ffd66e:Mythic]\nFires crescents of sound that pass through walls and enemies\nThe echo comes back the same way and hits again\nWhile you are wet, the sound is larger and faster\n[c/c8b48c:'Underwater, every scream comes back.']\n[c/9a9aa8:From: Drowned Bellringer]"
+}
+M08A: {
+	DisplayName: "Fang of Silence"
+	Tooltip: "[c/ffd66e:Mythic]\nOnce per second, the swing becomes a straight horizontal dash\nYou are briefly immune and slide on ice at the end\nHits freeze common enemies and inflict Frostburn\n[c/c8b48c:'The pack gives no warning.']\n[c/9a9aa8:From: Mute Frost Matriarch]"
+}
+M08B: {
+	DisplayName: "Mute Howl"
+	Tooltip: "[c/ffd66e:Mythic]\nThe first hit on each enemy deals triple damage\nThat hit calls 2 wolf pups for 5 s (5 s cooldown)\n[c/c8b48c:'She howls. Only the snow hears.']\n[c/9a9aa8:From: Mute Frost Matriarch]"
+}
+M08C: {
+	DisplayName: "Mantle of the Mute Frost"
+	Tooltip: "[c/ffd66e:Mythic]\nAfter 2 s without attacking, the next hit is a guaranteed critical with +50% damage\nThat hit freezes common enemies\nImmunity to Chilled and Frozen\n[c/c8b48c:'The cold teaches patience.']\n[c/9a9aa8:From: Mute Frost Matriarch]"
+}
+M09A: {
+	DisplayName: "Puppeteer's Harpoon"
+	Tooltip: "[c/ffd66e:Mythic]\nHarpoons tether up to 3 enemies for 5 s\nTethered enemies take damage over time and are pulled toward you\nEach active tether gives +10% damage\n[c/c8b48c:'Every string has two ends.']\n[c/9a9aa8:From: String Leviathan]"
+}
+M09B: {
+	DisplayName: "Marionette Crossbar"
+	Tooltip: "[c/ffd66e:Mythic]\nSummons a marionette fish that attacks enemies\nEnemies killed while you hold it dance as your puppets for 6 s (up to 4)\n[c/c8b48c:'Whoever holds the cross calls the dance.']\n[c/9a9aa8:From: String Leviathan]"
+}
+M09C: {
+	DisplayName: "Eel Yoyo"
+	Tooltip: "[c/ffd66e:Mythic]\nThe yoyo's string also hurts: half damage, 4 times per second\n[c/c8b48c:'The danger was never the tip.']\n[c/9a9aa8:From: String Leviathan]"
+}
+M10A: {
+	DisplayName: "Oath of the Threshold"
+	Tooltip: "[c/ffd66e:Mythic]\nAfter a parry, the next swing within 2 s deals triple damage and fires a golden beam\nStanding still: +10 defense\n[c/c8b48c:'No one passes here. Not even me.']\n[c/9a9aa8:From: Threshold Knight]"
+}
+M10B: {
+	DisplayName: "Key of Passage"
+	Tooltip: "[c/ffd66e:Mythic]\nEach key stays lodged in the enemy\nAt 5 keys it opens: a burst for 8% of its maximum life (capped)\nOnce opened, the enemy has no defense for 4 s\n[c/c8b48c:'Every door is a lock, waiting.']\n[c/9a9aa8:From: Threshold Knight]"
+}
+M10C: {
+	DisplayName: "Shield of the Last Guard"
+	Tooltip: "[c/ffd66e:Mythic]\nWhile you hold it, you take 15% less damage\nEach hit you take charges your next bash by +40% (up to 3 charges)\n[c/c8b48c:'The last one out puts out the light. He never left.']\n[c/9a9aa8:From: Threshold Knight]"
+}
+M11A: {
+	DisplayName: "True Reflection"
+	Tooltip: "[c/ffd66e:Mythic]\nEvery 6 shots creates a mirror at the cursor for 8 s (up to 2)\nMirrors repeat your shots at 60% damage\nA common enemy projectile that touches a mirror comes back as a shard\n[c/c8b48c:'The mirror does not lie. It only repeats.']\n[c/9a9aa8:From: The Mirror Queen]"
+}
+M11B: {
+	DisplayName: "Two-Sided Rapier"
+	Tooltip: "[c/ffd66e:Mythic]\nEach hit repeats from the other side of the enemy 0.25 s later, for 70% damage\n[c/c8b48c:'The reflection always strikes too.']\n[c/9a9aa8:From: The Mirror Queen]"
+}
+M11C: {
+	DisplayName: "The Shard That Mimics You"
+	Tooltip: "[c/ffd66e:Mythic]\nSummons a mirror shard that follows you\nWhenever you attack, the shard fires too\n[c/c8b48c:'It learned by watching.']\n[c/9a9aa8:From: The Mirror Queen]"
+}
+M12A: {
+	DisplayName: "Cage of Light"
+	Tooltip: "[c/ffd66e:Mythic]\nLocks the enemy in a cage for 4 s\nCommon enemies cannot move; bosses are slowed by 20%\nThe caged enemy takes +20% damage\nWhen it ends, the cage explodes for 30% of the damage dealt inside\n[c/c8b48c:'The bars are light. The sentence is not.']\n[c/9a9aa8:From: The Veil Jailer]"
+}
+M12B: {
+	DisplayName: "Jailer's Chain"
+	Tooltip: "[c/ffd66e:Mythic]\nReturns to your hand\nChains the target to the nearest enemy for 3 s\nThe pair share 40% of the damage either one takes\n[c/c8b48c:'Nobody serves time alone.']\n[c/9a9aa8:From: The Veil Jailer]"
+}
+M12C: {
+	DisplayName: "Ring of Keys"
+	Tooltip: "[c/ffd66e:Mythic]\n+3 defense\nEvery 5th hit locks the enemy in place and stores a key\nAt 5 keys: +15% damage and +10 defense for 5 s\n[c/c8b48c:'He knew by heart which one opened what.']\n[c/9a9aa8:From: The Veil Jailer]"
+}
+M13A: {
+	DisplayName: "Triple Maw"
+	Tooltip: "[c/ffd66e:Mythic]\nCycles between fire, ice and lightning\nAn enemy hit by all three suffers a soot explosion (1.5x damage)\n[c/c8b48c:'Three mouths, one hunger.']\n[c/9a9aa8:From: Soot Hydra]"
+}
+M13B: {
+	DisplayName: "Severed Neck"
+	Tooltip: "[c/ffd66e:Mythic]\nA scythe that returns to your hand\nWith 7 Souls, each throw also raises a hydra head on the ground below the cursor for 10 s (up to 3)\nThe heads spit fire at nearby enemies\n[c/c8b48c:'Cut one. You know the rest.']\n[c/9a9aa8:From: Soot Hydra]"
+}
+M13C: {
+	DisplayName: "Soot Heart"
+	Tooltip: "[c/ffd66e:Mythic]\nImmunity to On Fire!\nEnemies that strike you are set ablaze\nBurning enemies you hit suffer lingering black fire\n[c/c8b48c:'Still beating. Still burning.']\n[c/9a9aa8:From: Soot Hydra]"
+}
+M14A: {
+	DisplayName: "Living Anvil"
+	Tooltip: "[c/ffd66e:Mythic]\nEvery 20 hits forges the blade one level (up to 5): +8% melee damage per level\nAt level 5, each swing fires 3 molten needles\nLoses a level after 10 s without a hit\n[c/c8b48c:'He forged by sound.']\n[c/9a9aa8:From: The Blind Smith]"
+}
+M14B: {
+	DisplayName: "Eyes Given to the Fire"
+	Tooltip: "[c/ffd66e:Mythic]\nYou no longer land critical hits by chance\nIn return, every 4th hit is a guaranteed critical with +30% damage\n[c/c8b48c:'Those who cannot see, count.']\n[c/9a9aa8:From: The Blind Smith]"
+}
+M14C: {
+	DisplayName: "Hammer of the Last Needle"
+	Tooltip: "[c/ffd66e:Mythic]\n3 hits heat the enemy until it glows\nA glowing enemy explodes (2x damage) and scatters molten droplets\n[c/c8b48c:'It was the last thing he forged.']\n[c/9a9aa8:From: The Blind Smith]"
+}
+M15A: {
+	DisplayName: "Blade of Two Wounds"
+	Tooltip: "[c/ffd66e:Mythic]\nAlternates between cursed flame and ichor on each hit\nWith both on one enemy: Suture, a burst for 1.5x damage that heals 2% of your maximum life\nSuture cooldown: 1 s\n[c/c8b48c:'Two wounds that never closed.']\n[c/9a9aa8:From: The Two-Faced Wound]"
+}
+M15B: {
+	DisplayName: "Two-Faced Scepter"
+	Tooltip: "[c/ffd66e:Mythic]\nFires a cursed ball and a stream of ichor\nIf both hit the same enemy within 0.5 s: +50% damage and the Sorcery you paid returns\n[c/c8b48c:'The two faces never looked at each other.']\n[c/9a9aa8:From: The Two-Faced Wound]"
+}
+M15C: {
+	DisplayName: "Botched Stitch"
+	Tooltip: "[c/ffd66e:Mythic]\nWhen you take damage, the last enemy you hit takes 300% of that damage\n[c/c8b48c:'What hurts one side hurts the other.']\n[c/9a9aa8:From: The Two-Faced Wound]"
+}
+M16A: {
+	DisplayName: "Mother Spore"
+	Tooltip: "[c/ffd66e:Mythic]\nEach cast also plants a mushroom on the ground below the cursor for 8 s (up to 4)\nEach mushroom releases a spore servant every 2 s\n[c/c8b48c:'Whatever falls, she puts to use.']\n[c/9a9aa8:From: Mycelium Queen]"
+}
+M16B: {
+	DisplayName: "Mycelium Breath"
+	Tooltip: "[c/ffd66e:Mythic]\nBreathes spore clouds that linger for 4 s (up to 12)\nClouds hurt and poison whoever is inside\nAn enemy killed inside a cloud spreads a new one\n[c/c8b48c:'Breathe deep. She thanks you.']\n[c/9a9aa8:From: Mycelium Queen]"
+}
+M16C: {
+	DisplayName: "Crown of Memories"
+	Tooltip: "[c/ffd66e:Mythic]\n+0.5% damage for every 10 points in your fullest meter (Souls, Sorcery or Faith), up to +10%\n[c/c8b48c:'The mycelium remembers everyone it ate.']\n[c/9a9aa8:From: Mycelium Queen]"
+}
+M17A: {
+	DisplayName: "Feather of the Scar"
+	Tooltip: "[c/ffd66e:Mythic]\nEvery 4th arrow carries a feather\nWhere the feather lands, a rift opens, pulls enemies in and collapses\n[c/c8b48c:'It fell from the sky when the sky cracked.']\n[c/9a9aa8:From: Herald of the Scar]"
+}
+M17B: {
+	DisplayName: "Song to the Other Side"
+	Tooltip: "[c/ffd66e:Mythic]\nFires notes; every other note vanishes mid-air\nThe vanished note re-emerges behind the target\n[c/c8b48c:'He heralded to both sides of the scar.']\n[c/9a9aa8:From: Herald of the Scar]"
+}
+M17C: {
+	DisplayName: "Herald's Talon"
+	Tooltip: "[c/ffd66e:Mythic]\nWhile airborne: +15% damage\nHits landed while airborne call star feathers down on the enemy\n[c/c8b48c:'It never lets go of what it caught.']\n[c/9a9aa8:From: Herald of the Scar]"
+}
+M18A: {
+	DisplayName: "Crown of the Black Sun"
+	Tooltip: "[c/ffd66e:Mythic]\nHold to conjure a black sun that grows for 2.5 s and pulses damage\nRelease at full size for a supernova (12x damage)\n[c/c8b48c:'The day the sun opened its eye.']\n[c/9a9aa8:From: The Living Eclipse]"
+}
+M18B: {
+	DisplayName: "Light-Eater"
+	Tooltip: "[c/ffd66e:Mythic]\n5 hits eclipse the enemy for 3 s\nAn eclipsed enemy takes double damage (bosses: +50%)\nA boss can only be eclipsed again 8 s later\n[c/c8b48c:'It bites the light until only the outline is left.']\n[c/9a9aa8:From: The Living Eclipse]"
+}
+M18C: {
+	DisplayName: "Penumbra Blade"
+	Tooltip: "[c/ffd66e:Mythic]\nReturns to your hand\nAt night or during an eclipse: +25% damage\nHits leave ember rings; a kill fills your Momentum\n[c/c8b48c:'Half shadow, half what the shadow hides.']\n[c/9a9aa8:From: The Living Eclipse]"
+}
+M19A: {
+	DisplayName: "Living Prism"
+	Tooltip: "[c/ffd66e:Mythic]\nThe beam stops at the first enemy or wall and splits in two\nEach half splits once more\n[c/c8b48c:'Light goes in whole and comes out in pieces.']\n[c/9a9aa8:From: The Glass Serpent]"
+}
+M19B: {
+	DisplayName: "Refracting Fang"
+	Tooltip: "[c/ffd66e:Mythic]\nEach hit releases a glass serpent\nThe serpent passes through up to 5 enemies, one after another\n[c/c8b48c:'You only see her when the light hits.']\n[c/9a9aa8:From: The Glass Serpent]"
+}
+M19C: {
+	DisplayName: "Crystal Scale"
+	Tooltip: "[c/ffd66e:Mythic]\n+5 defense\n20% chance to halve a projectile's damage and send back a crystal dart\n[c/c8b48c:'Just one. She had thousands.']\n[c/9a9aa8:From: The Glass Serpent]"
+}
+M20A: {
+	DisplayName: "Fist of the Colossus"
+	Tooltip: "[c/ffd66e:Mythic]\nPunches toward the cursor like a shortsword, and each punch pulls you along\nLanding hits without being hit makes the fist grow\nSize 2 at 5 hits (+15% damage), size 3 at 12 (+30%)\nAt size 3, each punch raises 3 rune pillars from the ground\nTaking damage resets it to size 1\n[c/c8b48c:'He grew for a thousand years without moving.']\n[c/9a9aa8:From: Petrified Colossus]"
+}
+M20B: {
+	DisplayName: "Rune of Weight"
+	Tooltip: "[c/ffd66e:Mythic]\n+20 defense, -10% movement speed\nA hit above 25% of your maximum life is halved (30 s cooldown)\n[c/c8b48c:'It weighs what it must.']\n[c/9a9aa8:From: Petrified Colossus]"
+}
+M20C: {
+	DisplayName: "Runic Splinter"
+	Tooltip: "[c/ffd66e:Mythic]\nSplinters plant runes on enemies (up to 5 per target)\nHitting the target with any other weapon detonates the runes for 120% of the stored damage\n[c/c8b48c:'Stone keeps. Stone gives back.']\n[c/9a9aa8:From: Petrified Colossus]"
+}
+M21A: {
+	DisplayName: "Ghost Broadside"
+	Tooltip: "[c/ffd66e:Mythic]\nFires 5 ghost cannonballs side by side, which explode\nEvery 5th shot is a chain shot: double damage and it pierces enemies\n[c/c8b48c:'Fire from every cannon the sea took.']\n[c/9a9aa8:From: The Drowned Admiral]"
+}
+M21B: {
+	DisplayName: "Boarding Saber"
+	Tooltip: "[c/ffd66e:Mythic]\nHits call ghost crewmen for 5 s (up to 4)\n[c/c8b48c:'The crew still obeys.']\n[c/9a9aa8:From: The Drowned Admiral]"
+}
+M21C: {
+	DisplayName: "Captain's Log"
+	Tooltip: "[c/ffd66e:Mythic]\nSummons a ghost ship (takes 2 minion slots)\nThe ship fires 3-ball broadsides\n[c/c8b48c:'The last page is too wet to read.']\n[c/9a9aa8:From: The Drowned Admiral]"
+}
+M22A: {
+	DisplayName: "Tooth of the First Machine"
+	Tooltip: "[c/ffd66e:Mythic]\nThe saw rolls along the ground, climbs steps and walls, grinds and returns (up to 2)\n[c/c8b48c:'It turned before anyone existed to switch it on.']\n[c/9a9aa8:From: The Primeval Gear]"
+}
+M22B: {
+	DisplayName: "Mainspring"
+	Tooltip: "[c/ffd66e:Mythic]\nMoving winds the spring; attacking spends it\nFully wound: up to +30% attack speed\n[c/c8b48c:'Nothing runs without it.']\n[c/9a9aa8:From: The Primeval Gear]"
+}
+M22C: {
+	DisplayName: "The Self-Turning Heart"
+	Tooltip: "[c/ffd66e:Mythic]\nBuilds a gear turret at the cursor for 20 s (up to 3)\nTurrets within 12 blocks of another fire 50% faster\n[c/c8b48c:'Nobody wound it. It never stopped.']\n[c/9a9aa8:From: The Primeval Gear]"
+}
+M23A: {
+	DisplayName: "Star Stomach"
+	Tooltip: "[c/ffd66e:Mythic]\nOpens a gravity well at the cursor for 5 s (one at a time)\nThe well pulls enemies in and swallows common enemy projectiles\nEach swallowed projectile comes back as a homing star\n[c/c8b48c:'She ate the sky and is still hungry.']\n[c/9a9aa8:From: The Devouring Star]"
+}
+M23B: {
+	DisplayName: "Orbital Fragment"
+	Tooltip: "[c/ffd66e:Mythic]\nSummons fragments that orbit you\nWhen you attack, they launch and explode (3x damage)\nThey reform after 3 s\n[c/c8b48c:'Leftovers of what she chewed.']\n[c/9a9aa8:From: The Devouring Star]"
+}
+M23C: {
+	DisplayName: "Comet Tail"
+	Tooltip: "[c/ffd66e:Mythic]\nThe javelin swings once around the enemy it hits\nIt then slingshots to the next enemy with +50% damage (up to 3 times)\n[c/c8b48c:'It passes, comes around, and passes again.']\n[c/9a9aa8:From: The Devouring Star]"
+}
+M24A: {
+	DisplayName: "The True Eye"
+	Tooltip: "[c/ffd66e:Mythic]\nHold to open an eye above your head\nThe eye fires a continuous beam that turns slowly toward the cursor\nThe beam leaves the target burning\n[c/c8b48c:'Now it watches for you.']\n[c/9a9aa8:From: Restored Moon Lord]"
+}
+M24B: {
+	DisplayName: "The Grasping Hand"
+	Tooltip: "[c/ffd66e:Mythic]\nSummons a moon hand\nThe hand grabs and crushes common enemies; it slaps bosses\n[c/c8b48c:'It once held the moon. You weigh less.']\n[c/9a9aa8:From: Restored Moon Lord]"
+}
+M24C: {
+	DisplayName: "Moonfall"
+	Tooltip: "[c/ffd66e:Mythic]\nEvery 12th hit drops a small moon on the enemy: 8x damage in an area\n[c/c8b48c:'Restored, he still remembers the fall.']\n[c/9a9aa8:From: Restored Moon Lord]"
+}
+M25A: {
+	DisplayName: "The Sister's Shears"
+	Tooltip: "[c/ffd66e:Mythic]\nEach swing throws two crossing cuts\nExecutes common enemies below 12% life and bosses below 3%\n[c/c8b48c:'She cuts what her brother spins.']\n[c/9a9aa8:From: The Spinners]"
+}
+M25B: {
+	DisplayName: "The Brother's Spindle"
+	Tooltip: "[c/ffd66e:Mythic]\nLinks up to 5 enemies in a web for 5 s\nLinked enemies share 30% of the damage any of them takes\n[c/c8b48c:'He spins what his sister cuts.']\n[c/9a9aa8:From: The Spinners]"
+}
+M25C: {
+	DisplayName: "Twin Knot"
+	Tooltip: "[c/ffd66e:Mythic]\nKilling an enemy gives +20% damage and attack speed for 5 s\n[c/c8b48c:'Two threads, one knot.']\n[c/9a9aa8:From: The Spinners]"
+}
+M26A: {
+	DisplayName: "Gavel of the Verdict"
+	Tooltip: "[c/ffd66e:Mythic]\nEach swing passes a verdict, in order:\nGuilty: guaranteed critical\nAcquitted: the hit heals 3% of your maximum life\nSentence: a shockwave around the gavel\n[c/c8b48c:'He judges everything. Except himself.']\n[c/9a9aa8:From: The Threadless Judge]"
+}
+M26B: {
+	DisplayName: "Stringless Scales"
+	Tooltip: "[c/ffd66e:Mythic]\nEvery class deals at least half of your highest class damage bonus\n[c/c8b48c:'It weighs everyone the same, inside.']\n[c/9a9aa8:From: The Threadless Judge]"
+}
+M26C: {
+	DisplayName: "Porcelain Jury"
+	Tooltip: "[c/ffd66e:Mythic]\nEach juror shoots enemies on its own\nEvery 5 s the jury votes on an element (fire, ice or lightning) and all fire a 3-shot volley\nWith 3 or more jurors, the volley is doubled\n[c/c8b48c:'Hollow heads. Unanimous.']\n[c/9a9aa8:From: The Threadless Judge]"
+}
+M27A: {
+	DisplayName: "The Weaver's Needle"
+	Tooltip: "[c/ffd66e:Mythic]\nUses whichever class your damage bonus is highest in\nEach thrust leaves a stitch line in the air for 3 s (up to 6)\nThe line hurts whatever crosses it\n[c/c8b48c:'She stitches whatever she finds open.']\n[c/9a9aa8:From: The Faceless Weaver]"
+}
+M27B: {
+	DisplayName: "Porcelain Mask"
+	Tooltip: "[c/ffd66e:Mythic]\n+12% damage, +6 defense\nA fatal blow leaves you at 1 life with 3 s of immunity (3 min cooldown)\n[c/c8b48c:'There is no face to lose.']\n[c/9a9aa8:From: The Faceless Weaver]"
+}
+M27C: {
+	DisplayName: "Echo of the Defeated"
+	Tooltip: "[c/ffd66e:Mythic]\nEach minion is the echo of a boss already defeated in this world\nThe echo fires that boss's projectiles\n[c/c8b48c:'She keeps a thread from each of them.']\n[c/9a9aa8:From: The Faceless Weaver]"
+}
+M28A: {
+	DisplayName: "Thread of Origin"
+	Tooltip: "[c/ffd66e:Mythic]\nEach swing draws a long cut in the air that stays for 3 s (up to 5)\nThe cut hurts whatever crosses it\n[c/c8b48c:'Before the cloth, there was one thread.']\n[c/9a9aa8:From: The First Thread]"
+}
+M28B: {
+	DisplayName: "The Knot"
+	Tooltip: "[c/ffd66e:Mythic]\nThe knot explodes on impact and jumps to up to 5 enemies\nEach jump adds +15% damage\n[c/c8b48c:'Nobody undid it. Nobody will.']\n[c/9a9aa8:From: The First Thread]"
+}
+M28C: {
+	DisplayName: "The Weave"
+	Tooltip: "[c/ffd66e:Mythic]\nYour highest class damage bonus applies to every class\n+8% damage, +8 defense\nYou leave a trail of golden thread\n[c/c8b48c:'Everything that exists is caught in it.']\n[c/9a9aa8:From: The First Thread]"
+}

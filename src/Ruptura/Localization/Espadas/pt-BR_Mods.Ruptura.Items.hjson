@@ -1,0 +1,33 @@
+// Gerado por tools/espadas_textos.py. Não editar à mão.
+ES01: {
+	DisplayName: "Aurora de Quartzo"
+	Tooltip: "[c/ffd9a0:Espada mágica]\nCorta num combo de três golpes\nO terceiro golpe do combo solta 3 espadas de cristal que perseguem os inimigos\nOs acertos dos poderes confundem\n[c/9a9aa8:Do tema: Coro de Quartzo]"
+}
+ES02: {
+	DisplayName: "Lâmina das Marés Paradas"
+	Tooltip: "[c/ffd9a0:Espada mágica]\nCorta num combo de três golpes\nCada golpe que acerta guarda uma carga de maré, até 6\nO terceiro golpe gasta as cargas e abre um redemoinho no cursor que puxa os inimigos\nMais cargas, redemoinho maior e mais forte\n[c/9a9aa8:Do tema: Mãe das Marés Paradas]"
+}
+ES03: {
+	DisplayName: "Juramento do Limiar"
+	Tooltip: "[c/ffd9a0:Espada mágica]\nCorta num combo de três golpes\nCada golpe que acerta jura uma espada que gira em volta de você, até 5\nAs espadas juradas ferem quem passa na frente\nO terceiro golpe lança todas no cursor\n[c/9a9aa8:Do tema: Cavaleiro do Limiar]"
+}
+ES04: {
+	DisplayName: "Sol Negro"
+	Tooltip: "[c/ffd9a0:Espada mágica]\nCorta num combo de três golpes\nO terceiro golpe chama uma coluna de fogo negro do céu sobre o inimigo mais perto do cursor\nOs acertos dos poderes aplicam Fogo do Inferno\n[c/9a9aa8:Do tema: O Eclipse Vivo]"
+}
+ES05: {
+	DisplayName: "Prisma de Vidro"
+	Tooltip: "[c/ffd9a0:Espada mágica]\nCorta num combo de três golpes\nTodo golpe dispara uma lâmina de vidro\nAo acertar, ela se parte em 3 cacos de cor que atravessam\nOs acertos dos poderes confundem\n[c/9a9aa8:Do tema: Serpente de Vidro]"
+}
+ES06: {
+	DisplayName: "Espadão do Colosso"
+	Tooltip: "[c/ffd9a0:Espada mágica]\nCorta num combo de três golpes\nLento e pesado, com muito recuo\nO terceiro golpe derruba uma espada gigante de pedra no cursor, que racha o chão e treme a tela\nOs acertos dos poderes deixam lento\n[c/9a9aa8:Do tema: Colosso Petrificado]"
+}
+ES07: {
+	DisplayName: "Tesoura dos Fiandeiros"
+	Tooltip: "[c/ffd9a0:Espada mágica]\nCorta num combo de três golpes\nTodo golpe solta duas lâminas que fazem curva e se cruzam no cursor, como uma tesoura\nOs acertos dos poderes deixam lento\n[c/9a9aa8:Do tema: Os Fiandeiros]"
+}
+ES08: {
+	DisplayName: "Lâmina do Primeiro Fio"
+	Tooltip: "[c/ffd9a0:Espada mágica]\nCorta num combo de três golpes\nCada acerto corre por um fio até 2 inimigos perto\nO terceiro golpe abre uma fenda dourada à sua frente, que corta tudo ao longo dela\nOs acertos dos poderes aplicam Fogo do Inferno\n[c/9a9aa8:Do tema: O Primeiro Fio]"
+}

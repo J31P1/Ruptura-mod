@@ -1,0 +1,27 @@
+# Pacotes e builds (vão nas Releases, não no repositório)
+*.bl
+*.dll
+*.pdb
+bin/
+obj/
+builds/
+partes*/
+
+# Bunny Loader / APKs
+*.apk
+
+# Python
+__pycache__/
+*.pyc
+
+# Segredos e configuração local
+.secrets/
+*.key
+.env
+
+# Temporários
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db

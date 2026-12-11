@@ -1,0 +1,33 @@
+// Gerado por tools/reliquias_textos.py. Não editar à mão.
+RL01: {
+	DisplayName: "Passo do Véu"
+	Tooltip: "[c/ffb0e0:Relíquia]\nAo levar dano, você some e reaparece atrás do inimigo mais perto\nEle fica preso nas correntes por quase 1 s e você fica intocável por um instante\nRecarga: 8 s\n[c/9a9aa8:Do tema: Carcereiro do Véu]"
+}
+RL02: {
+	DisplayName: "Ampulheta da Maré Parada"
+	Tooltip: "[c/ffb0e0:Relíquia]\nUm campo de maré parada gira em volta de você\nInimigos dentro dele andam quase pela metade da velocidade, e os chefes um pouco mais devagar\nProjéteis inimigos comuns atravessam o campo em câmera lenta\n[c/9a9aa8:Do tema: Mãe das Marés Paradas]"
+}
+RL03: {
+	DisplayName: "Égide do Limiar"
+	Tooltip: "[c/ffb0e0:Relíquia]\nA cada 15 s, um escudo dourado se forma em volta de você\nEle bloqueia um golpe inteiro e devolve o impacto, ferindo e empurrando quem estiver perto\n[c/9a9aa8:Do tema: Cavaleiro do Limiar]"
+}
+RL04: {
+	DisplayName: "Asas da Cicatriz"
+	Tooltip: "[c/ffb0e0:Relíquia]\nVocê não leva dano de queda\nSegure para baixo no ar para mergulhar muito mais rápido\nPousar de uma queda forte solta uma onda de choque que fere e joga os inimigos para cima\n[c/9a9aa8:Do tema: Arauto da Cicatriz]"
+}
+RL05: {
+	DisplayName: "Coração Bifronte"
+	Tooltip: "[c/ffb0e0:Relíquia]\nA cada 2/3 de segundo, suga a vida dos inimigos perto de você\nCada um ferido devolve vida, até 6 por pulso\n[c/9a9aa8:Do tema: Chaga Bifronte]"
+}
+RL06: {
+	DisplayName: "Coroa de Espelhos"
+	Tooltip: "[c/ffb0e0:Relíquia]\nTrês espelhos giram em volta de você e cortam os inimigos que tocam\nUm espelho que encosta num projétil inimigo comum o estilhaça e fica baço por 1 s\n[c/9a9aa8:Do tema: Rainha Espelho]"
+}
+RL07: {
+	DisplayName: "Olho do Eclipse"
+	Tooltip: "[c/ffb0e0:Relíquia]\nA cada 5 s, uma coluna de sol negro cai sobre o inimigo mais perto do cursor\nEla fere várias vezes e aplica Fogo do Inferno\n[c/9a9aa8:Do tema: O Eclipse Vivo]"
+}
+RL08: {
+	DisplayName: "Carretel do Primeiro Fio"
+	Tooltip: "[c/ffb0e0:Relíquia]\nQuando a vida cai abaixo de 30%, o fio para o tempo por 3 s\nOs inimigos e os projéteis inimigos comuns congelam, e você recupera 1/4 da vida\nSe um golpe fosse matar você, o fio te segura e faz o mesmo\nRecarga: 90 s\n[c/9a9aa8:Do tema: O Primeiro Fio]"
+}

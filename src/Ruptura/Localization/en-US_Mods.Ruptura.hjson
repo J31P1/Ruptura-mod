@@ -1,0 +1,1323 @@
+DamageClasses: {
+	LadinoDamageClass.DisplayName: rogue damage
+}
+
+Items: {
+	LodoDoPesadeloItem.DisplayName: "Nightmare Sludge"
+	RaizDeCristalItem.DisplayName: "Crystal Root"
+	CrostaDeEscoriaItem.DisplayName: "Slag Crust"
+	Livro01: {
+		DisplayName: "Mender's Diary 1: Who Writes"
+		Tooltip: ""
+	}
+	Livro02: {
+		DisplayName: "Mender's Diary 2: Before the Veil"
+		Tooltip: ""
+	}
+	Livro03: {
+		DisplayName: "Mender's Diary 3: The First Thread"
+		Tooltip: ""
+	}
+	Livro04: {
+		DisplayName: "Mender's Diary 4: The Sleeping City"
+		Tooltip: ""
+	}
+	Livro05: {
+		DisplayName: "Mender's Diary 5: The Choir and the Beat"
+		Tooltip: ""
+	}
+	Livro06: {
+		DisplayName: "Mender's Diary 6: The Sunless Forge"
+		Tooltip: ""
+	}
+	Livro07: {
+		DisplayName: "Mender's Diary 7: The Great Stitching"
+		Tooltip: ""
+	}
+	Livro08: {
+		DisplayName: "Mender's Diary 8: The First Wrong Stitch"
+		Tooltip: ""
+	}
+	Livro09: {
+		DisplayName: "Mender's Diary 9: The Jailer and the Cages of Light"
+		Tooltip: ""
+	}
+	Livro10: {
+		DisplayName: "Mender's Diary 10: The Knot of Flesh"
+		Tooltip: ""
+	}
+	Livro11: {
+		DisplayName: "Mender's Diary 11: Light for the Dead"
+		Tooltip: ""
+	}
+	Livro12: {
+		DisplayName: "Mender's Diary 12: Ilvane"
+		Tooltip: ""
+	}
+	Livro13: {
+		DisplayName: "Mender's Diary 13: What the Thread Said"
+		Tooltip: ""
+	}
+	Livro14: {
+		DisplayName: "Mender's Diary 14: The Needle That Fell"
+		Tooltip: ""
+	}
+	Livro15: {
+		DisplayName: "Mender's Diary 15: The Face"
+		Tooltip: ""
+	}
+	Livro16: {
+		DisplayName: "Mender's Diary 16: The Night the Dream Stopped"
+		Tooltip: ""
+	}
+	Livro17: {
+		DisplayName: "Mender's Diary 17: Why I Stayed Awake"
+		Tooltip: ""
+	}
+	Livro18: {
+		DisplayName: "Mender's Diary 18: The New Peoples"
+		Tooltip: ""
+	}
+	Livro19: {
+		DisplayName: "Mender's Diary 19: The Veil Is Tired"
+		Tooltip: ""
+	}
+	Livro20: {
+		DisplayName: "Mender's Diary 20: Today"
+		Tooltip: ""
+	}
+	LamaEnferrujadaItem.DisplayName: "Rusted Mud"
+	PedraAcidaItem.DisplayName: "Acid Stone"
+	ChapaEnferrujadaItem.DisplayName: "Rusted Plate"
+	PedraDoGeodoItem.DisplayName: "Geode Stone"
+	VidroDoGeodoItem.DisplayName: "Geode Glass"
+	NoduloDeGeodoItem.DisplayName: "Geode Nodule"
+	NuvemCosturadaItem: {
+		DisplayName: Stitched Cloud
+		Tooltip: Cloud held together with golden thread
+	}
+
+	MarmoreCelesteItem: {
+		DisplayName: Celestial Marble
+		Tooltip: Stone from the Weavers' ruins in the sky
+	}
+
+	NuvemDoVeuItem: {
+		DisplayName: Veil Cloud
+		Tooltip: Soft, yet firm as cloth
+	}
+
+	FioDouradoItem: {
+		DisplayName: Golden Thread
+		Tooltip: A taut thread that holds your weight
+	}
+
+	ObservatorioItem: {
+		DisplayName: Weavers' Observatory
+		Tooltip: A telescope made of loom parts, aimed at the rift
+	}
+
+	GaiolaDeLuzItem: {
+		DisplayName: Cage of Light
+		Tooltip: Work of the Veil Jailer
+	}
+
+	TearSuspensoItem: {
+		DisplayName: Suspended Loom
+		Tooltip: Works as a loom and as the sky crafting station
+	}
+
+	NinhoDoArautoItem: {
+		DisplayName: Herald's Nest
+		Tooltip: Shards of sky around a star egg
+	}
+
+	EstandarteCosturadoItem: {
+		DisplayName: Stitched Banner
+		Tooltip: The stitched mask of the Weavers
+	}
+
+	FacaDeFerrugem: {
+		DisplayName: Rust Knife
+		Tooltip:
+			'''
+			Throws rusty knives
+			With full Momentum, throws three knives that bounce
+			'''
+	}
+
+	SucataViva: {
+		DisplayName: Living Scrap
+		Tooltip: It still moves when nobody is looking
+	}
+
+	IscaDeSucata: {
+		DisplayName: Scrap Bait
+		Tooltip:
+			'''
+			Summons the Rustjaw
+			Test version: works anywhere and is not consumed
+			'''
+	}
+
+	ChaveDoPoco: {
+		DisplayName: Well Key
+		Tooltip:
+			'''
+			Opens the Dream Rift, near the Drowned Well
+			Used inside the Drowned Dream, brings you back
+			'''
+	}
+
+	// Chefes da V1: invocações, bolsas e drops dos chefes 17 e 18
+	SinoDeQuartzo: {
+		DisplayName: "Quartz Bell"
+		Tooltip: "Summons the Quartz Choir\nUse underground or in the caverns"
+	}
+	OlhoDaMareParada: {
+		DisplayName: "Eye of the Still Tide"
+		Tooltip: "Summons the Mother of Still Tides\nUse underwater in the ocean by the beach"
+	}
+	VelaApagada: {
+		DisplayName: "Snuffed Candle"
+		Tooltip: "Summons the Moth of the Dead Candle\nUse on the surface at night"
+	}
+	OvoDeEscaravelho: {
+		DisplayName: "Scarab Egg"
+		Tooltip: "Summons the Scarab of Woven Sands\nUse in the underground desert"
+	}
+	BolsaFerromandibula: {
+		DisplayName: "Treasure Bag (Rustjaw)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaCoro: {
+		DisplayName: "Treasure Bag (Quartz Choir)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaMae: {
+		DisplayName: "Treasure Bag (Mother of Still Tides)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaMariposa: {
+		DisplayName: "Treasure Bag (Moth of the Dead Candle)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaEscaravelho: {
+		DisplayName: "Treasure Bag (Scarab of Woven Sands)"
+		Tooltip: "Open it from your inventory"
+	}
+	D0101: {
+		DisplayName: "Wax Wing"
+		Tooltip: "At night, burns the target and lights up the area, revealing enemies\n[c/9a9aa8:From: Moth of the Dead Candle]"
+	}
+	D0102: {
+		DisplayName: "Golden Wick"
+		Tooltip: "On hit, burns the target and leaves a harmful trail\nSignature\n[c/9a9aa8:From: Moth of the Dead Candle]"
+	}
+	D0103: {
+		DisplayName: "Moth Dust Staff"
+		Tooltip: "Every 5 hits, slows the target and the hit splits into 3 shards\n[c/9a9aa8:From: Moth of the Dead Candle]"
+	}
+	D0104: {
+		DisplayName: "Snuffed Flame Staff"
+		Tooltip: "At night, the target is blinded, confused and burned\nSignature\n[c/9a9aa8:From: Moth of the Dead Candle]"
+	}
+	D0105: {
+		DisplayName: "Sandthread Whip"
+		Tooltip: "On hit, slows the target and pulls it closer\n[c/9a9aa8:From: Scarab of Woven Sands]"
+	}
+	D0106: {
+		DisplayName: "Scarab Lash"
+		Tooltip: "On the first hit on each enemy, marks it to take more damage\nand leaves a mark that explodes later\nSignature\n[c/9a9aa8:From: Scarab of Woven Sands]"
+	}
+	D0107: {
+		DisplayName: "Carapace Shield"
+		Tooltip: "When hurt, grants extra defense briefly and knocks the attacker back\n[c/9a9aa8:From: Scarab of Woven Sands]"
+	}
+	D0108: {
+		DisplayName: "Aegis of the Buried Sun"
+		Tooltip: "When hurt, makes shards rain down and grants extra defense briefly\nSignature\n[c/9a9aa8:From: Scarab of Woven Sands]"
+	}
+	LanternaChifruda: {
+		DisplayName: "Horned Lantern"
+		Tooltip: "Summons the Lanternkeeper\nUse in the Dungeon"
+	}
+	SinoSubmerso: {
+		DisplayName: "Sunken Bell"
+		Tooltip: "Summons the Drowned Bellringer\nUse at the beach or in the Drowned Dream"
+	}
+	FechaduraDoLimiar: {
+		DisplayName: "Threshold Lock"
+		Tooltip: "Summons the Threshold Knight\nUse on the surface at night"
+	}
+	CristalDoSilencio: {
+		DisplayName: "Crystal of Silence"
+		Tooltip: "Summons the Mute Frost Matriarch\nUse in the snow"
+	}
+	AnzolDeCordas: {
+		DisplayName: "Stringed Hook"
+		Tooltip: "Summons the String Leviathan\nUse in the ocean"
+	}
+	BolsaLanterneira: {
+		DisplayName: "Treasure Bag (Lanternkeeper)"
+		Tooltip: "Right click to open"
+	}
+	BolsaSineiro: {
+		DisplayName: "Treasure Bag (Drowned Bellringer)"
+		Tooltip: "Right click to open"
+	}
+	BolsaCavaleiro: {
+		DisplayName: "Treasure Bag (Threshold Knight)"
+		Tooltip: "Right click to open"
+	}
+	BolsaMatriarca: {
+		DisplayName: "Treasure Bag (Mute Frost Matriarch)"
+		Tooltip: "Right click to open"
+	}
+	BolsaLeviata: {
+		DisplayName: "Treasure Bag (String Leviathan)"
+		Tooltip: "Right click to open"
+	}
+	D0109: {
+		DisplayName: "Matriarch's Fang"
+		Tooltip: "Every 5 hits, freezes and slows the target\n[c/9a9aa8:From: Mute Frost Matriarch]"
+	}
+	D0110: {
+		DisplayName: "Spear of the Silent Howl"
+		Tooltip: "On critical hit, makes shards rain down and freezes the target\n[c/9a9aa8:From: Mute Frost Matriarch]"
+	}
+	D0111: {
+		DisplayName: "Mute Frost Bow"
+		Tooltip: "Far from the target, freezes it and the hit splits into 3 shards\n[c/9a9aa8:From: Mute Frost Matriarch]"
+	}
+	D0112: {
+		DisplayName: "Bow of the Voiceless Winter"
+		Tooltip: "Against bosses, makes shards rain down and freezes the target\nSignature\n[c/9a9aa8:From: Mute Frost Matriarch]"
+	}
+	D0201: {
+		DisplayName: "Old String Yoyo"
+		Tooltip: "On hit, pulls the target closer and slows it\n[c/9a9aa8:From: String Leviathan]"
+	}
+	D0202: {
+		DisplayName: "Puppeteer's Reel"
+		Tooltip: "Against bosses, a clone repeats the hit and pulls the target closer\nSignature\n[c/9a9aa8:From: String Leviathan]"
+	}
+	D0203: {
+		DisplayName: "Fishbone Harpoon Crossbow"
+		Tooltip: "Far from the target, the hit ignores some defense and pulls the target closer\n[c/9a9aa8:From: String Leviathan]"
+	}
+	D0204: {
+		DisplayName: "Leviathan's Harpoon"
+		Tooltip: "Every 5 hits, pulls the target closer and steals a little life\n[c/9a9aa8:From: String Leviathan]"
+	}
+
+	// Chefes da V3
+	OvoDeFuligem: {
+		DisplayName: "Soot Egg"
+		Tooltip: "Summons the Soot Hydra\nUse in the sky after defeating a mechanical boss"
+	}
+	BrasaCega: {
+		DisplayName: "Blind Ember"
+		Tooltip: "Summons The Blind Smith\nUse in the Sunless Forge or the Underworld after the three mechanical bosses"
+	}
+	CoroaDeEsporos: {
+		DisplayName: "Spore Crown"
+		Tooltip: "Summons the Mycelium Queen\nUse in a mushroom biome after the three mechanical bosses"
+	}
+	EspelhoRachado: {
+		DisplayName: "Cracked Mirror"
+		Tooltip: "Summons The Mirror Queen\nUse in the Hallow in hardmode"
+	}
+	AlgemaDeLuz: {
+		DisplayName: "Shackle of Light"
+		Tooltip: "Summons The Veil Jailer\nUse in the Dungeon after defeating a mechanical boss"
+	}
+	CadeadoDoVeu: {
+		DisplayName: "Veil Padlock"
+		Tooltip: "This slot was locked by the Jailer\nBreak his lock to get your accessory back"
+	}
+	ChaveDoVeu: {
+		DisplayName: "Veil Key"
+		Tooltip: "Instantly opens one of the Jailer's locks"
+	}
+	BolsaHidra: {
+		DisplayName: "Treasure Bag (Soot Hydra)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaFerreiro: {
+		DisplayName: "Treasure Bag (The Blind Smith)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaMicelia: {
+		DisplayName: "Treasure Bag (Mycelium Queen)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaRainhaEspelho: {
+		DisplayName: "Treasure Bag (The Mirror Queen)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaCarcereiro: {
+		DisplayName: "Treasure Bag (The Veil Jailer)"
+		Tooltip: "Open it from your inventory"
+	}
+
+	// Chefes da V4
+	BolsaArauto: {
+		DisplayName: "Treasure Bag (Herald of the Scar)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaEclipse: {
+		DisplayName: "Treasure Bag (The Living Eclipse)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaColosso: {
+		DisplayName: "Treasure Bag (Petrified Colossus)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaEngrenagem: {
+		DisplayName: "Treasure Bag (The Primeval Gear)"
+		Tooltip: "Open it from your inventory"
+	}
+	BolsaChaga: {
+		DisplayName: "Treasure Bag (The Two-Faced Wound)"
+		Tooltip: "Open it from your inventory"
+	}
+	MedalhaoArauto: {
+		DisplayName: "Herald's Medallion"
+		Tooltip: "Summons the Herald of the Scar\nUse in the sky or the Celestial Scar, after Plantera"
+	}
+	MedalhaoEclipse: {
+		DisplayName: "Eclipse Medallion"
+		Tooltip: "Summons The Living Eclipse\nUse during a solar eclipse, after Plantera"
+	}
+	MedalhaoColosso: {
+		DisplayName: "Colossus Medallion"
+		Tooltip: "Summons the Petrified Colossus\nUse in the jungle, after Golem"
+	}
+	MedalhaoEngrenagem: {
+		DisplayName: "Gear Medallion"
+		Tooltip: "Summons The Primeval Gear\nUse in the Gear Chamber at the bottom of the Sunless Forge (or in the Underworld), after the Petrified Colossus\nThe machine never leaves the spot where it is switched on"
+	}
+	MedalhaoChaga: {
+		DisplayName: "Wound Medallion"
+		Tooltip: "Summons The Two-Faced Wound\nUse in the Corruption or the Crimson, after the three mechanical bosses"
+	}
+	MedalhaoSerpente: {
+		DisplayName: "Serpent Medallion"
+		Tooltip: "Summons The Glass Serpent\nUse in the underground Hallow, after Plantera"
+	}
+	MedalhaoAlmirante: {
+		DisplayName: "Admiral's Medallion"
+		Tooltip: "Summons The Drowned Admiral\nUse at the beach, after Golem and a Pirate Invasion"
+	}
+	BolsaAlmirante: {
+		DisplayName: "Treasure Bag (The Drowned Admiral)"
+		Tooltip: "Open from the inventory"
+	}
+	BolsaSerpente: {
+		DisplayName: "Treasure Bag (The Glass Serpent)"
+		Tooltip: "Open it from your inventory"
+	}
+	D0205: {
+		DisplayName: "Reflection Rapier"
+		Tooltip: "On critical hit, makes shards rain down and slows the target\n[c/9a9aa8:From: Mirror Queen]"
+	}
+	D0206: {
+		DisplayName: "Mirror Queen's Blade"
+		Tooltip: "On parry or dodge, a clone repeats the hit and grants extra defense briefly\nSignature\n[c/9a9aa8:From: Mirror Queen]"
+	}
+	D0207: {
+		DisplayName: "Prismatic Hand Mirror"
+		Tooltip: "On hit, the hit ricochets to a nearby enemy and makes shards rain down\n[c/9a9aa8:From: Mirror Queen]"
+	}
+	D0208: {
+		DisplayName: "Golden Court Mirror"
+		Tooltip: "When hurt, creates an orbiting guard shard and makes shards rain down\nSignature\n[c/9a9aa8:From: Mirror Queen]"
+	}
+	D0209: {
+		DisplayName: "Bound Light Flail"
+		Tooltip: "Every 5 hits, pulls the target closer and slows the target\n[c/9a9aa8:From: Veil Jailer]"
+	}
+	D0210: {
+		DisplayName: "Jailer's Chain"
+		Tooltip: "Against bosses, marks the target to take more damage and pulls the target closer\nSignature\n[c/9a9aa8:From: Veil Jailer]"
+	}
+	D0211: {
+		DisplayName: "Cold Key Amulet"
+		Tooltip: "On hit, calls a servant for a few seconds and slows the target\n[c/9a9aa8:From: Veil Jailer]"
+	}
+	D0212: {
+		DisplayName: "Veil Master Key"
+		Tooltip: "When hurt, stops time for nearby enemies and grants extra defense briefly\nSignature\n[c/9a9aa8:From: Veil Jailer]"
+	}
+	D0301: {
+		DisplayName: "Blade of the Two Wounds"
+		Tooltip: "On hit, burns the target and steals a little life\n[c/9a9aa8:From: The Two-Faced Blight]"
+	}
+	D0302: {
+		DisplayName: "Two-Faced Scepter"
+		Tooltip: "Every 5 hits, the strike splits in 3 and burns the target\nSignature\n[c/9a9aa8:From: The Two-Faced Blight]"
+	}
+	D0303: {
+		DisplayName: "Ichor Blunderbuss"
+		Tooltip: "On critical hit, causes a small explosion and poisons the target\n[c/9a9aa8:From: The Two-Faced Blight]"
+	}
+	D0304: {
+		DisplayName: "Eye of the Blight"
+		Tooltip: "When hurt, creates a protective orbit and burns nearby enemies\nSignature\n[c/9a9aa8:From: The Two-Faced Blight]"
+	}
+	D0305: {
+		DisplayName: "Glass Fang"
+		Tooltip: "On hit, makes shards rain down and the strike pierces enemies\n[c/9a9aa8:From: The Glass Serpent]"
+	}
+	D0306: {
+		DisplayName: "Glassscale Bow"
+		Tooltip: "Far from the target, the arrow ricochets and makes shards rain down\nSignature\n[c/9a9aa8:From: The Glass Serpent]"
+	}
+	D0307: {
+		DisplayName: "Serpentine Shard"
+		Tooltip: "On critical hit, the strike splits in 3 and the blade returns\n[c/9a9aa8:From: The Glass Serpent]"
+	}
+	D0308: {
+		DisplayName: "Living Glass Scale"
+		Tooltip: "On parry or dodge, a clone repeats the strike and you move faster\nSignature\n[c/9a9aa8:From: The Glass Serpent]"
+	}
+	D0309: {
+		DisplayName: "Admiral's Cannon"
+		Tooltip: "Every 5 hits, causes a small explosion and fires an extra charged shot\nSignature\n[c/9a9aa8:From: The Drowned Admiral]"
+	}
+	D0310: {
+		DisplayName: "Admiral's Saber"
+		Tooltip: "On hit, slows the target and wounds the ground around it\n[c/9a9aa8:From: The Drowned Admiral]"
+	}
+	D0311: {
+		DisplayName: "Drowned Logbook"
+		Tooltip: "On kill, raises a servant for a short time and steals a little life\n[c/9a9aa8:From: The Drowned Admiral]"
+	}
+	D0312: {
+		DisplayName: "Shield of the Drowned Ship"
+		Tooltip: "When hurt, grants extra defense for a short time and pushes enemies away\nSignature\n[c/9a9aa8:From: The Drowned Admiral]"
+	}
+
+	// Senhor da Lua Restaurado
+	BolsaLuaRestaurada: {
+		DisplayName: "Treasure Bag (Restored Moon Lord)"
+		Tooltip: "Open it from your inventory"
+	}
+	FioLunar: {
+		DisplayName: "Lunar Thread"
+		Tooltip: "The thread that bound the Moon Lord\nPart of every class Weave"
+	}
+	CoracaoDaLuaRestaurada: {
+		DisplayName: "Heart of the Restored Moon"
+		Tooltip: "10% increased damage\nOnce per fight, when you die you come back with half your life"
+	}
+	L0101: {
+		DisplayName: "True Eye Blade"
+		Tooltip: "Every 5 hits, makes shards rain down and a current jumps to up to 3 enemies\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+	L0102: {
+		DisplayName: "Tentacle Lance"
+		Tooltip: "On hit, releases a shockwave on the ground and pulls the target closer\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+	L0103: {
+		DisplayName: "Full Moon Bow"
+		Tooltip: "On critical hit, the hit splits into 3 shards\nand a projectile passes through walls to the target\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+	L0104: {
+		DisplayName: "True Beam Staff"
+		Tooltip: "While held in use, a current jumps to up to 3 enemies\nand fires an extra charged shot\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+	L0105: {
+		DisplayName: "Grimoire of the Pillars"
+		Tooltip: "On hit, opens a rift that pulls enemies in\nand leaves a mark that explodes later\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+	L0106: {
+		DisplayName: "Tentacle Lash"
+		Tooltip: "On the first hit on each enemy, marks it to take more damage\nand calls a servant for a few seconds\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+	L0107: {
+		DisplayName: "Orbit of the Eye"
+		Tooltip: "With 3 or more enemies nearby, creates an orbiting guard shard\nand a current jumps to up to 3 enemies\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+	L0108: {
+		DisplayName: "Lunar Halo Chakram"
+		Tooltip: "On critical hit, the hit ricochets to a nearby enemy\nand leaves a mark that explodes later\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+	L0109: {
+		DisplayName: "Scythe of Restored Flesh"
+		Tooltip: "On kill, calls a servant for a few seconds and steals a little life\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+	L0110: {
+		DisplayName: "Moonfall Hammer"
+		Tooltip: "Every 5 hits, releases a shockwave on the ground and grants extra defense briefly\nSignature\n[c/9a9aa8:From: Restored Moon Lord]"
+	}
+
+	// Blocos e móveis da V1
+	I0109.DisplayName: "Pink Quartz Brick"
+	I0227.DisplayName: "Scrap Plating"
+	I0382.DisplayName: "Geode Stone"
+	I0384.DisplayName: "Howling Crystal"
+	I0386.DisplayName: "Amethyst Brick"
+	I0388.DisplayName: "Raw Geode"
+	I0485.DisplayName: "Tide Brick"
+	I0487.DisplayName: "Ornate Tide Block"
+	I0641.DisplayName: "Mossy Brick"
+	I0643.DisplayName: "Scrap Heap"
+	I0788.DisplayName: "Drowned Brick"
+	I0790.DisplayName: "Drowned Marble"
+	I0112: {
+		DisplayName: "Pink Light Cage"
+		Tooltip: "Counts as a light source for housing"
+	}
+	I0113: {
+		DisplayName: "Chime Chandelier"
+		Tooltip: "Hang it from the ceiling\nCounts as a light source for housing"
+	}
+	I0114: {
+		DisplayName: "Quartz Lantern"
+		Tooltip: "Counts as a light source for housing"
+	}
+	I0385: {
+		DisplayName: "Amethyst Chandelier"
+		Tooltip: "Hang it from the ceiling\nCounts as a light source for housing"
+	}
+	I0387: {
+		DisplayName: "Geode Lantern"
+		Tooltip: "Counts as a light source for housing"
+	}
+	I0488: {
+		DisplayName: "Tide Lantern"
+		Tooltip: "Counts as a light source for housing"
+	}
+	I0489: {
+		DisplayName: "Tide Lamp"
+		Tooltip: "Counts as a light source for housing"
+	}
+	I0792: {
+		DisplayName: "Bell Post"
+		Tooltip: "Counts as a light source for housing"
+	}
+	I0794: {
+		DisplayName: "Drowned Lantern"
+		Tooltip: "Counts as a light source for housing"
+	}
+	I0110.DisplayName: "Choir Harp"
+	I0111.DisplayName: "Tuned Harp"
+	I0228.DisplayName: "Scrap Cell"
+	I0229.DisplayName: "Rusty Safe"
+	I0230.DisplayName: "Giant Padlock"
+	I0389.DisplayName: "Howling Gargoyle"
+	I0490.DisplayName: "Tide Vase"
+	I0642.DisplayName: "Rusty Cannon"
+	I0644.DisplayName: "Rust Cage"
+	I0645.DisplayName: "Mossy Cage"
+	I0793: {
+		DisplayName: "Drowned Bell"
+		Tooltip: "Hang it from the ceiling"
+	}
+	I0795.DisplayName: "Dream Mirror"
+	I0391: {
+		DisplayName: "Geode Furnace"
+		Tooltip: "Works as a furnace"
+	}
+	I0646: {
+		DisplayName: "Swamp Anvil"
+		Tooltip: "Works as an anvil"
+	}
+	I0647: {
+		DisplayName: "Heavy Anvil"
+		Tooltip: "Works as an anvil"
+	}
+	I0789: {
+		DisplayName: "Drowned Chair"
+		Tooltip: "Counts as a chair for housing"
+	}
+	I0791: {
+		DisplayName: "Drowned Table"
+		Tooltip: "Counts as a table for housing"
+	}
+	// Blocos da V3
+	PedraCelestePartidaItem.DisplayName: "Shattered Sky Stone"
+	NuvemEstreladaItem.DisplayName: "Starry Cloud"
+	VidroCelesteItem.DisplayName: "Sky Glass"
+	TijoloEstelarItem.DisplayName: "Star Brick"
+	RochaDeEscoriaItem.DisplayName: "Slag Rock"
+	BasaltoRachadoItem.DisplayName: "Cracked Basalt"
+	ChapaDeAcoItem.DisplayName: "Steel Plate"
+	// V4 blocks
+	TerraPetrificadaItem.DisplayName: "Petrified Dirt"
+	PedraPetrificadaItem.DisplayName: "Petrified Stone"
+	MusgoPetrificadoItem.DisplayName: "Petrified Moss"
+	TijoloRunicoItem.DisplayName: "Runic Brick"
+	TroncoPetrificadoItem.DisplayName: "Petrified Trunk"
+	CopaPetrificadaItem.DisplayName: "Petrified Canopy"
+	TijoloDaForjaItem.DisplayName: "Forge Brick"
+	GradeDeVaporItem.DisplayName: "Steam Grate"
+	EstrelaMordida: {
+		DisplayName: "Bitten Star"
+		Tooltip: "Summons The Devouring Star\nUse high in the sky or in the Celestial Scar, after the Lunatic Cultist\nA piece is missing, and the bite is still warm"
+	}
+	FusoGemeo: {
+		DisplayName: "Twin Spindle"
+		Tooltip: "Summons The Spinners\nUse in the Empty Loom, after the Moon Lord\nTwo spindles tied by the same knot"
+	}
+	IntimacaoDePorcelana: {
+		DisplayName: "Porcelain Summons"
+		Tooltip: "Summons The Threadless Judge\nUse in the Empty Loom, after The Spinners\nCourt is in session when the gavel falls"
+	}
+	RostoDeIlvane: {
+		DisplayName: "Ilvane's Face"
+		Tooltip: "Summons The Faceless Weaver\nUse in the Empty Loom, after The Threadless Judge\nShe took it off to forget. It still remembers"
+	}
+	PontaDoPrimeiroFio: {
+		DisplayName: "End of the First Thread"
+		Tooltip: "Summons The First Thread\nUse in the Empty Loom, after The Faceless Weaver\nDo not pull unless you want to know where it ends"
+	}
+	BolsaEstrela: {
+		DisplayName: "Treasure Bag (The Devouring Star)"
+		Tooltip: "Open from the inventory"
+	}
+	BolsaFiandeiros: {
+		DisplayName: "Treasure Bag (The Spinners)"
+		Tooltip: "Open from the inventory"
+	}
+	BolsaJuiz: {
+		DisplayName: "Treasure Bag (The Threadless Judge)"
+		Tooltip: "Open from the inventory"
+	}
+	BolsaTecela: {
+		DisplayName: "Treasure Bag (The Faceless Weaver)"
+		Tooltip: "Open from the inventory"
+	}
+	BolsaPrimeiroFio: {
+		DisplayName: "Treasure Bag (The First Thread)"
+		Tooltip: "Open from the inventory"
+	}
+	TecidoDoTearItem.DisplayName: "Loom Cloth"
+	PedraDoTearItem.DisplayName: "Void Stone"
+	TramaCarmesimItem.DisplayName: "Crimson Weave"
+	TijoloDePrataItem.DisplayName: "Silver Brick"
+	PorcelanaDoTearItem.DisplayName: "Loom Porcelain"
+
+	// 0.8.0: dimension rifts and keys
+	FendaDoSonhoItem: {
+		DisplayName: Dream Rift
+		Tooltip:
+			'''
+			Place on top of the Dream Altar, in the blue sky temple, or near the Drowned Well
+			Use the Well Key on it once to open the way to the Drowned Dream
+			'''
+	}
+
+	FendaDaForjaItem: {
+		DisplayName: Forge Rift
+		Tooltip:
+			'''
+			Place on top of the Forge Altar, in the obsidian sky temple, or near the Cracked Anvil
+			Use the Eternal Ember on it once to open the way to the Sunless Forge
+			Only answers after a great machine falls
+			'''
+	}
+
+	FendaDoTearItem: {
+		DisplayName: Loom Rift
+		Tooltip:
+			'''
+			Place on top of the Loom Altar, in the white sky temple, or near the Tear Pedestal
+			Use the Veil Skein on it once to open the way to the Loom
+			'''
+	}
+
+	BrasaEterna: {
+		DisplayName: Eternal Ember
+		Tooltip: Opens the Forge Rift. Consumed on use
+	}
+
+	NoveloDoVeu: {
+		DisplayName: Veil Skein
+		Tooltip: Opens the Loom Rift. Consumed on use
+	}
+
+	// 0.8.0j: dimension altars (one in each sky temple; also craftable)
+	AltarDoSonhoItem: {
+		DisplayName: Dream Altar
+		Tooltip:
+			'''
+			Hold a Dream Rift and touch the altar to set the rift on top
+			Its temple appears in the sky after the Eye of Cthulhu
+			'''
+	}
+
+	AltarDaForjaItem: {
+		DisplayName: Forge Altar
+		Tooltip:
+			'''
+			Hold a Forge Rift and touch the altar to set the rift on top
+			Its temple appears in the sky after a great machine falls
+			'''
+	}
+
+	AltarDoTearItem: {
+		DisplayName: Loom Altar
+		Tooltip:
+			'''
+			Hold a Loom Rift and touch the altar to set the rift on top
+			Its temple appears in the sky after the Moon Lord
+			'''
+	}
+}
+
+Projectiles: {
+	FacaDeFerrugemProj.DisplayName: Rust Knife
+	ParafusoHostil.DisplayName: Bolt
+	ProjChefe.DisplayName: "Projectile"
+	ProjOnda.DisplayName: "Sound Wave"
+	ProjFio.DisplayName: "Sand Thread"
+	ProjAviso.DisplayName: "Warning"
+	ProjExplosao.DisplayName: "Explosion"
+	ProjTentaculo.DisplayName: "Tentacle"
+	ProjChoque.DisplayName: "Shockwave"
+	ProjMao.DisplayName: "Spectral Hand"
+	ProjVortice.DisplayName: "Vortex"
+	ProjRaioOlho.DisplayName: "True Eye Beam"
+	ProjRaioCabeca.DisplayName: "Phantasmal Deathray"
+	ProjRaioCoroa.DisplayName: "Crown of Rays"
+	ProjRaioGrade.DisplayName: "Celestial Grid"
+	ProjRaioOlhoV.DisplayName: "Eye of Cthulhu Beam"
+	ProjRaioPrisma.DisplayName: "Prism of the End"
+	ProjFantasma.DisplayName: "Lunar Phantasm"
+	ProjOlhoVerdadeiro.DisplayName: "True Eye of Cthulhu"
+	ProjAnelSupernova.DisplayName: "Lunar Supernova"
+	ProjClarao.DisplayName: "Flash"
+	ProjCargaLunar.DisplayName: "Lunar Charge"
+	ProjBrasaLunar.DisplayName: "Lunar Ember"
+	EstilhacoDoCeu.DisplayName: "Sky Shard"
+}
+
+NPCs: {
+	AfogadoLanterna.DisplayName: "Lantern Drowned"
+	AguaVivaSino.DisplayName: "Bell Jellyfish"
+	EnguiaOnirica.DisplayName: "Dream Eel"
+	PeixeAbissal.DisplayName: "Abyssal Fish"
+	EsqueletoLanterna.DisplayName: "Lantern Skeleton"
+	TecelaSonambula.DisplayName: "Sleepwalking Weaver"
+	AranhaAgulha.DisplayName: "Needle Spider"
+	BolhaDePesadelo.DisplayName: "Nightmare Bubble"
+	// 0.8.0: mobs noturnos dos biomas do jogo base
+	EsqueletoArqueiro.DisplayName: Skeleton Archer
+	CorujaAgourenta.DisplayName: Ominous Owl
+	LanterneiroPerdido.DisplayName: Lost Lanternbearer
+	AndarilhoDasDunas.DisplayName: Dune Walker
+	EsqueletoGelido.DisplayName: Frost Skeleton
+	SapoLanterna.DisplayName: Lantern Frog
+	CaranguejoCranio.DisplayName: Skull Crab
+	CarnicalPutrido.DisplayName: Rotting Ghoul
+	SanguessugaAndante.DisplayName: Walking Leech
+	MariposaDeEsporos.DisplayName: Spore Moth
+	MoscaFerrugem.DisplayName: "Rust Fly"
+	SlimeAcido.DisplayName: "Acid Slime"
+	SapoFerrugem.DisplayName: "Rust Toad"
+	GolemSucata.DisplayName: "Scrap Golem"
+	EnguiaFerrugem.DisplayName: "Rust Eel"
+	RastejadorEngrenagem.DisplayName: "Gear Crawler"
+	MorcegoVidro.DisplayName: "Glass Bat"
+	RedemoinhoUivante.DisplayName: "Howling Whirlwind"
+	GolemQuartzo.DisplayName: "Quartz Golem"
+	AranhaCristal.DisplayName: "Crystal Spider"
+	TartarugaGeodo.DisplayName: "Geode Tortoise"
+	LoboCristal.DisplayName: "Crystal Wolf"
+	EscorpiaoCristal.DisplayName: "Crystal Scorpion"
+	// 0.8.0j: moradores
+	Costureira: {
+		DisplayName: "Seamstress"
+		TownNPCMood: {
+			Content: "I have thread, a needle and a roof. That will do."
+			NoHome: "Sewing in the rain ruins the fabric. A house, please."
+			FarFromHome: "I left my patches at home. I need to go back."
+			LoveSpace: "Room to spread a whole bolt of cloth! What a joy."
+			DislikeCrowded: "Too many people around. Someone always sits on my needle."
+			HateCrowded: "I can't sew in this crush!"
+		}
+	}
+	Aprendiz: {
+		DisplayName: "Forge Apprentice"
+		TownNPCMood: {
+			Content: "Forge lit, hammer in hand. Good day."
+			NoHome: "No house, no forge. No forge and I'm just holding a hammer."
+			FarFromHome: "I left the embers alone at home. That never ends well."
+			LoveSpace: "Plenty of room to beat iron. Perfect."
+			DislikeCrowded: "Too many people near the anvil. Someone is going to catch a spark."
+			HateCrowded: "This cramped, I'll hit someone with the hammer!"
+		}
+	}
+	Mascate: {
+		DisplayName: "Void Peddler"
+		TownNPCMood: {
+			Content: "Business is good. Almost too good."
+			NoHome: "Even a peddler needs a place to keep the stock."
+			FarFromHome: "Away from my house, the stock gets nervous."
+			LoveSpace: "Quiet and space. You can hear what falls from the sky."
+			DislikeCrowded: "Too many people eyeing my backpack."
+			HateCrowded: "In this crowd someone will leave with what they didn't pay for!"
+		}
+	}
+	Fiandeira: {
+		DisplayName: "Old Spinner"
+		TownNPCMood: {
+			Content: "Spindle turning, hot tea. I need nothing else."
+			NoHome: "An old woman like me, sleeping outdoors? Give me a house."
+			FarFromHome: "My spindle stayed at home. My hands don't know what to do."
+			LoveSpace: "Room to stretch the threads. My bones thank you."
+			DislikeCrowded: "So many people tangle my threads."
+			HateCrowded: "Nothing can be spun in this crush!"
+		}
+	}
+	Sineira: {
+		DisplayName: "Bell Keeper"
+		TownNPCMood: {
+			Content: "I can hear the bells from here. All is well."
+			NoHome: "A bell needs a tower. I need a house."
+			FarFromHome: "Away from home I lose the beat."
+			LoveSpace: "Silence to spare for tuning the bells."
+			DislikeCrowded: "Too much noise. I can't even hear my bell."
+			HateCrowded: "Whoever talks over the bell puts the world out of tune!"
+		}
+	}
+	Faroleiro: {
+		DisplayName: "Lighthouse Keeper"
+		TownNPCMood: {
+			Content: "Calm sea, light burning. That's all an old man wants."
+			NoHome: "Even a lighthouse keeper needs a roof between shifts."
+			FarFromHome: "I can't see my light from here. It makes me restless."
+			LoveSpace: "Open horizon. Just how I like it."
+			DislikeCrowded: "Too many people. Feels like a harbor on market day."
+			HateCrowded: "This is worse than a ship's hold!"
+		}
+	}
+	Chaveiro: {
+		DisplayName: "Locksmith"
+		TownNPCMood: {
+			Content: "Everything locked, everything in its place."
+			NoHome: "A locksmith with no door to lock. How shameful."
+			FarFromHome: "I left my door unlocked. I need to go back."
+			LoveSpace: "No one fiddling with my locks. Great."
+			DislikeCrowded: "Lots of people around. Someone will take one of my keys."
+			HateCrowded: "People piled up like this is worse than a cage!"
+		}
+	}
+	Herbolaria: {
+		DisplayName: "Swamp Herbalist"
+		TownNPCMood: {
+			Content: "The herbs grow and no one bothers me. Good."
+			NoHome: "Even my seedlings have pots. And I don't have a house?"
+			FarFromHome: "My plants are unwatered back home."
+			LoveSpace: "Room to dry herbs in the sun. Perfect."
+			DislikeCrowded: "Too many people stepping on my seedlings."
+			HateCrowded: "If one more person shows up, they're getting a flask!"
+		}
+	}
+	Cartografo: {
+		DisplayName: "Cartographer"
+		TownNPCMood: {
+			Content: "Clean desk, fresh ink. I can draw the world."
+			NoHome: "A map without a home is just paper in the wind."
+			FarFromHome: "I'm far from my desk. I don't like maps drawn from memory."
+			LoveSpace: "Room to unroll the whole map!"
+			DislikeCrowded: "Too many people. Someone will spill ink on my map."
+			HateCrowded: "There's not even room for my compass in here!"
+		}
+	}
+	Ferromandibula.DisplayName: Rustjaw
+	CoroDeQuartzo.DisplayName: "Quartz Choir"
+	CristalCantor.DisplayName: "Singing Crystal"
+	MaeDasMares.DisplayName: "Mother of Still Tides"
+	FilhoDaMare.DisplayName: "Tide Child"
+	MariposaDaVelaMorta.DisplayName: "Moth of the Dead Candle"
+	LarvaDeCera.DisplayName: "Wax Larva"
+	EscaravelhoDasAreias.DisplayName: "Scarab of Woven Sands"
+	BesouroBomba.DisplayName: "Bomb Beetle"
+	Lanterneira.DisplayName: "Lanternkeeper"
+	LanternaErrante.DisplayName: "Wandering Lantern"
+	LanternaDaCoroa.DisplayName: "Crown Lantern"
+	LanternaRoxa.DisplayName: "Violet Lantern"
+	ParteCoro.DisplayName: "Quartz Choir"
+	SineiroAfogado.DisplayName: "Drowned Bellringer"
+	AfogadoDoSino.DisplayName: "Bell Drowned"
+	CavaleiroDoLimiar.DisplayName: "Threshold Knight"
+	EscudeiroEspectral.DisplayName: "Spectral Squire"
+	MatriarcaDaGeada.DisplayName: "Mute Frost Matriarch"
+	FilhoteDaGeada.DisplayName: "Frost Pup"
+	LeviataDeCordas.DisplayName: "String Leviathan"
+	NoDeCorda.DisplayName: "String Knot"
+	PeixeMarionete.DisplayName: "Puppet Fish"
+	HidraDeFuligem.DisplayName: "Soot Hydra"
+	CabecaHidra.DisplayName: "Hydra Head"
+	FilhoteDeFuligem.DisplayName: "Soot Hatchling"
+	FerreiroCego.DisplayName: "The Blind Smith"
+	EscoriaViva.DisplayName: "Living Slag"
+	ArmaForjada.DisplayName: "Forged Weapon"
+	RainhaMicelia.DisplayName: "Mycelium Queen"
+	CogumeloAndante.DisplayName: "Walking Mushroom"
+	RainhaEspelho.DisplayName: "The Mirror Queen"
+	ReflexoJogador.DisplayName: "Reflection"
+	ReflexoRainha.DisplayName: "The Mirror Queen"
+	EspelhoGuardiao.DisplayName: "Guardian Mirror"
+	CarcereiroDoVeu.DisplayName: "The Veil Jailer"
+	FechaduraVeu.DisplayName: "Veil Lock"
+	PrisioneiroFugitivo.DisplayName: "Escaped Prisoner"
+	ArautoDaCicatriz.DisplayName: "Herald of the Scar"
+	PenaViva.DisplayName: "Living Feather"
+	EclipseVivo.DisplayName: "The Living Eclipse"
+	MariposaDeBrasa.DisplayName: "Ember Moth"
+	ColossoPetrificado.DisplayName: "Petrified Colossus"
+	VeioDeAmbar.DisplayName: "Amber Vein"
+	EstatuaAndante.DisplayName: "Walking Statue"
+	EngrenagemPrimeva.DisplayName: "The Primeval Gear"
+	DenteDeLatao.DisplayName: "Brass Tooth"
+	AutomatoDeLatao.DisplayName: "Brass Automaton"
+	ChagaBifronte.DisplayName: "The Two-Faced Wound"
+	CabecaDaChaga.DisplayName: "Head of the Wound"
+	ParasitaDaChaga.DisplayName: "Wound Parasite"
+	SerpenteDeVidro.DisplayName: "The Glass Serpent"
+	GomoDeVidro.DisplayName: "The Glass Serpent"
+	PrismaDeVidro.DisplayName: "Glass Prism"
+	AlmiranteAfogado.DisplayName: "The Drowned Admiral"
+	MarujoAfogado.DisplayName: "Drowned Sailor"
+	CacoVivo.DisplayName: "Living Shard"
+	SenhorDaLuaRestaurado: {
+		DisplayName: "Restored Moon Lord"
+		LuaCai: "The moon falls in {0} s!"
+		Esmagado: "{0} was crushed by the moon."
+		Ergue: "The Veil's threads come loose... the Moon Lord rises whole!"
+		Acerte: "Hit the heart!"
+		Livre: "Free!"
+		SegundaChance: "Second chance!"
+	}
+	ParteDoSenhor.DisplayName: "Restored Moon Lord"
+	AveEstelar.DisplayName: "Star Bird"
+	GolemPedra.DisplayName: "Stone Golem"
+	LoboFossil.DisplayName: "Fossil Wolf"
+	ArvorePetrificada.DisplayName: "Petrified Tree"
+	BesouroAmbar.DisplayName: "Amber Beetle"
+	CervoPedra.DisplayName: "Stone Stag"
+	JavaliPedra.DisplayName: "Stone Boar"
+	VespaAmbar.DisplayName: "Amber Wasp"
+	OlhoCelestita.DisplayName: "Celestite Eye"
+	FragmentoVivo.DisplayName: "Living Shard"
+	EspectroFenda.DisplayName: "Rift Specter"
+	FeraRochaCeleste.DisplayName: "Sky Rock Beast"
+	SentinelaAndante.DisplayName: "Walking Sentinel"
+	TorretaTripe.DisplayName: "Tripod Turret"
+	SlimeDerretido.DisplayName: "Molten Slime"
+	AutomatoFornalha.DisplayName: "Furnace Automaton"
+	AnaoBroca.DisplayName: "Drill Dwarf"
+	CaoEscoria.DisplayName: "Slag Hound"
+	DiabreteFornalha.DisplayName: "Furnace Imp"
+	EstrelaDevoradora.DisplayName: "The Devouring Star"
+	FragmentoEstelar.DisplayName: "Star Fragment"
+	Fiandeiros.DisplayName: "The Spinners"
+	AranhaDeFuso.DisplayName: "Spindle Spider"
+	JuizSemFio.DisplayName: "The Threadless Judge"
+	JuradoDePorcelana.DisplayName: "Porcelain Juror"
+	TeceloaSemRosto.DisplayName: "The Faceless Weaver"
+	AgulhaViva.DisplayName: "Living Needle"
+	PrimeiroFio.DisplayName: "The First Thread"
+	NoDoFio.DisplayName: "Thread Knot"
+	MarioneteFio.DisplayName: "Thread Marionette"
+	CeifadorAgulha.DisplayName: "Needle Reaper"
+	EspiritoPorcelana.DisplayName: "Porcelain Spirit"
+	MariposaSeda.DisplayName: "Silk Moth"
+	FiandeiraVazia.DisplayName: "Hollow Spinner"
+	FeraNovelo.DisplayName: "Yarn Beast"
+	AranhaVazio.DisplayName: "Void Spider"
+}
+
+Subworlds: {
+	SonhoAfogado: {
+		DisplayName: Drowned Dream
+		Boasvindas: The water stopped in time. Something sleeps beneath the lake.
+	}
+	ForjaSemSol: {
+		DisplayName: Sunless Forge
+		Boasvindas: The forges never went out. Beware the molten metal: steam from the grates cools you down.
+	}
+	TearDimensao: {
+		DisplayName: Empty Loom
+		Boasvindas: Outside the Veil there is no real ground. Only islands held by threads and, far below, the Frame where someone is weaving a new world.
+	}
+}
+
+Configs: {
+	RupturaConfig: {
+		DisplayName: Ruptura
+		MundoGrande: {
+			Label: Large world size
+			Tooltip:
+				'''
+				Replaces the Large size when creating a world.
+				Huge is 1.5x (12,600 x 3,600) and Colossal is 2x (16,800 x 4,800).
+				Bigger worlds need more memory and take longer to generate.
+				'''
+		}
+	}
+
+	TamanhoMundo: {
+		Grande.Label: Large (default)
+		Enorme.Label: Huge (1.5x)
+		Colossal.Label: Colossal (2x)
+	}
+}
+
+Tiles: {
+	OlhoDoPesadelo.MapEntry: "Nightmare Eye"
+	VagonetaAbandonada.MapEntry: "Abandoned Minecart"
+	FumarolaDeEscoria.MapEntry: "Slag Fumarole"
+	NoSolto.MapEntry: "Loose Knot"
+	LamaEnferrujada.MapEntry: "Rusted Mud"
+	PedraAcida.MapEntry: "Acid Stone"
+	ChapaEnferrujada.MapEntry: "Rusted Plate"
+	MinerioFerrugita.MapEntry: "Rustite"
+	PedraDoGeodo.MapEntry: "Geode Stone"
+	VidroDoGeodo.MapEntry: "Geode Glass"
+	NoduloDeGeodo.MapEntry: "Geode Nodule"
+	MinerioQuartzoVivo.MapEntry: "Living Quartz"
+	NuvemCosturada.MapEntry: Stitched Cloud
+	MarmoreCeleste.MapEntry: Celestial Marble
+	NuvemDoVeu.MapEntry: Veil Cloud
+	FioDourado.MapEntry: Golden Thread
+	Observatorio.MapEntry: Weavers' Observatory
+	GaiolaDeLuz.MapEntry: Cage of Light
+	TearSuspenso.MapEntry: Suspended Loom
+	NinhoDoArauto.MapEntry: Herald's Nest
+	EstandarteCosturado.MapEntry: Stitched Banner
+	PedraCelestePartida.MapEntry: "Shattered Sky Stone"
+	NuvemEstrelada.MapEntry: "Starry Cloud"
+	VidroCeleste.MapEntry: "Sky Glass"
+	TijoloEstelar.MapEntry: "Star Brick"
+	RochaDeEscoria.MapEntry: "Slag Rock"
+	BasaltoRachado.MapEntry: "Cracked Basalt"
+	ChapaDeAco.MapEntry: "Steel Plate"
+	TijoloDaForja.MapEntry: "Forge Brick"
+	GradeDeVapor.MapEntry: "Steam Grate"
+	MinerioCelestita.MapEntry: "Shattered Celestite"
+	MinerioAcoSemSol.MapEntry: "Sunless Steel"
+	BigornaRachada.MapEntry: "Cracked Anvil"
+	SeloDoHardmode.MapEntry: "Sealed Veil"
+	SeloDosMecanicos.MapEntry: "Sealed Veil"
+	SeloDaPlantera.MapEntry: "Sealed Veil"
+	SeloDaLua.MapEntry: "Sealed Veil"
+	TecidoDoTear.MapEntry: "Loom Cloth"
+	PedraDoTear.MapEntry: "Void Stone"
+	TramaCarmesim.MapEntry: "Crimson Weave"
+	TijoloDePrata.MapEntry: "Silver Brick"
+	PorcelanaDoTear.MapEntry: "Loom Porcelain"
+	FendaDoSonho.MapEntry: "Dream Rift"
+	FendaDaForja.MapEntry: "Forge Rift"
+	FendaDoTear.MapEntry: "Loom Rift"
+	PocoAfogado.MapEntry: "Drowned Well"
+	PedestalDoRasgo.MapEntry: "Tear Pedestal"
+	AltarDoSonho.MapEntry: "Dream Altar"
+	AltarDaForja.MapEntry: "Forge Altar"
+	AltarDoTear.MapEntry: "Loom Altar"
+}
+
+Buffs: {
+	Ferrugem: {
+		DisplayName: "Rust"
+		Description: "Your armor rusts: lose defense every second"
+	}
+	AcidoDoBrejo: {
+		DisplayName: "Bog Acid"
+		Description: "Burns the skin; doubled in water"
+	}
+	Estilhaco: {
+		DisplayName: "Shards"
+		Description: "Bleeds while you move"
+	}
+	FuligemNegra: {
+		DisplayName: "Black Soot"
+		Description: "Black fire that water can't put out; no life regeneration"
+	}
+	MetalDerretido: {
+		DisplayName: "Molten Metal"
+		Description: "Burns badly and removes 10 defense"
+	}
+	PragaDeEsporos: {
+		DisplayName: "Spore Plague"
+		Description: "Spores grow on your skin; no life regeneration"
+	}
+	Acorrentado: {
+		DisplayName: "Chained"
+		Description: "A chain of light binds you to the Jailer"
+	}
+	AcessorioTrancado: {
+		DisplayName: "Locked Accessory"
+		Description: "The Jailer locked one of your accessories. Break the lock to get it back"
+	}
+	Superaquecido: {
+		DisplayName: "Overheated"
+		Description: "The Forge heat is past the limit. Find steam from the grates or water"
+	}
+	PuxaoDaFenda: {
+		DisplayName: "Rift Pull"
+		Description: "The rift drags you in; running and flying are harder"
+	}
+	SemLuz: {
+		DisplayName: "Lightless"
+		Description: "The eclipse has put out every light around you"
+	}
+	Petrificando: {
+		DisplayName: "Petrifying"
+		Description: "You are turning to stone: slower, but with more defense"
+	}
+	Emperrado: {
+		DisplayName: "Sluggish Weapons"
+		Description: "Your weapons are slower"
+	}
+	ChagaAberta: {
+		DisplayName: "Open Wound"
+		Description: "Your life drains and your defense drops"
+	}
+	Refratado: {
+		DisplayName: "Refracted"
+		Description: "All damage taken is increased"
+	}
+	AncoraFantasma: {
+		DisplayName: "Ghost Anchor"
+		Description: "An anchor drags you down: less flight and faster falling"
+	}
+	Mudez: {
+		DisplayName: "Muted"
+		Description: "The silent howl muted your magic: no magic and no summoning"
+	}
+	Desarmado: {
+		DisplayName: "Disarmed"
+		Description: "The Knight's hook knocked the weapon out of your hand: no weapon works"
+	}
+	AreiaMovedica: {
+		DisplayName: "Quicksand"
+		Description: "The sand grips your feet: slower movement and lower jumps"
+	}
+	SangueGrudento: {
+		DisplayName: "Sticky Blood"
+		Description: "The Chaga's blood sticks to your feet: you walk slowly and jump low"
+	}
+	Afogando: {
+		DisplayName: "Drowning"
+		Description: "The drowned scream took your breath, even out of water"
+	}
+	Petrificado: {
+		DisplayName: "Petrified"
+		Description: "You stood on the stone footprint: you cannot move"
+	}
+	Esquecido: {
+		DisplayName: "Forgotten"
+		Description: "The First Thread's price: parts of the screen vanish until a core breaks"
+	}
+	Desfiado: {
+		DisplayName: "Unraveled"
+		Description: "One of your threads was pulled: wings last half as long and your hits are 12% weaker"
+	}
+	Sentenciado: {
+		DisplayName: "Sentenced"
+		Description: "Guilty: all damage taken is increased by 20%"
+	}
+	BuffServos: {
+		DisplayName: "Servants"
+		Description: "Your servants fight at your side"
+	}
+	BuffMascote: {
+		DisplayName: "Pet"
+		Description: "A pet follows you"
+	}
+}
+
+Biomes: {
+	LeitoDosPesadelos.DisplayName: "Nightmare Bed"
+	RaizesDoSono.DisplayName: "Roots of Sleep"
+	MinasDoFerroCego.DisplayName: "Blind Iron Mines"
+	FundoDaEscoria.DisplayName: "Slag Depths"
+	AvessoDoTear.DisplayName: "Loom Underside"
+	PantanoDeFerrugem.DisplayName: "Rust Swamp"
+	GeodoUivante.DisplayName: "Howling Geode"
+	CicatrizCeleste.DisplayName: "Celestial Scar"
+	FlorestaPetrificada.DisplayName: "Petrified Forest"
+	ForjaSemSolBioma.DisplayName: "Sunless Forge"
+	TearVazio.DisplayName: "Empty Loom"
+}
+
+Efeitos: {
+	Trancado: "Locked!"
+	Livre: "Unlocked!"
+	BigornaFria: "The anvil is cold. Maybe it will wake after a great machine falls."
+	ChuvaEstilhacos: "The sky breaks apart: the Shard Rain has begun!"
+	NoiteRupturaComeca: "The rift tears wide open: the Night of the Rift has begun!"
+	NoiteRupturaAcaba: "Daylight stitches the rift back together."
+	ChuvaAscendenteComeca: "The rain stops in midair... and starts falling upward: Rising Rain!"
+	ChuvaAscendenteAcaba: "The rain falls downward again."
+	FuligemComeca: "The wind carries embers and soot: the Soot Storm has begun!"
+	FuligemAcaba: "The soot settles."
+	MorteRaioRuptura: "{0} was struck by rift lightning."
+	MorteGeiser: "{0} was flung away by a geyser."
+	VeuNaoCedeHardmode: "The veil won't give: it only tears once the world enters hardmode."
+	VeuNaoCedeTresMecanicos: "The veil won't give: it only tears after the three mechanical bosses."
+	VeuNaoCedePlantera: "The veil won't give: it only tears after Plantera."
+	VeuNaoCedeSenhorDaLua: "The veil won't give: it only tears after the Moon Lord."
+	CamadaSonhoHardmode: "The veil under the Bed of Nightmares has torn: the Roots of Sleep are open."
+	CamadaSonhoSenhorDaLua: "The Veil pockets in the Drowned Dream have opened."
+	CamadaForjaTresMecanicos: "The veil under the Blind Iron Mines has torn: the Slag Depths are open."
+	CamadaForjaPlantera: "The veil under the Slag Depths has torn: the Gear Chamber is open."
+	CamadaForjaSenhorDaLua: "The Veil pockets in the Sunless Forge have opened."
+	DimensaoRefeita: "The dimension was remade with the new generation."
+	CeuRachou: "A crack splits the sky. Broken islands appear high above: the Celestial Scar."
+	FlorestaPetrificou: "The wind stops. Somewhere on the surface, a whole forest has turned to stone: the Petrified Forest."
+	VeioSurgiu: "The ground cracks far below: veins of {0} have opened in the caverns."
+	Calor: "Heat: {0}/100"
+	Fiandeira: "The Spinner Sister"
+	ChagaRoxa: "The Violet Half of the Blight"
+	ChagaRubra: "The Crimson Half of the Blight"
+	Fiandeiro: "The Spinner Brother"
+	JuizAco: "The Threadless Judge admits as evidence: STEEL. Other weapons hurt far less."
+	JuizTiro: "The Threadless Judge admits as evidence: SHOT. Other weapons hurt far less."
+	JuizMagia: "The Threadless Judge admits as evidence: MAGIC. Other weapons hurt far less."
+	JuizServo: "The Threadless Judge admits as evidence: SERVANTS. Other weapons hurt far less."
+	TearSurgiu: "The sky does not close where the Moon Lord fell. High above, outside the Veil, a cloth not of this world has appeared: the Empty Loom."
+	FendaLonge: "This rift does not reach from here. Go back to its home world."
+	FendaAncoraSonho: "The rift finds no anchor. Set it on top of the Dream Altar, in the sky temple, or near the Drowned Well, in the Rust Swamp."
+	FendaAncoraForja: "The rift finds no anchor. Set it on top of the Forge Altar, in the sky temple, or near the Cracked Anvil."
+	FendaAncoraTear: "The rift finds no anchor. Set it on top of the Loom Altar, in the sky temple, or near the Tear Pedestal, on the middle island of the Empty Loom."
+	FendaCedoSonho: "The rift is still asleep."
+	FendaCedoForja: "The rift is cold. Perhaps it wakes after a great machine falls."
+	FendaCedoTear: "The rift will not move. Something greater still holds the Veil."
+	FendaChave: "The rift is closed. Missing: {0}."
+	FendaAberta: "The rift opens and starts pulling in the air."
+	AncoraSonho: "A bottomless well. The water inside does not move. A Dream Rift placed nearby would find an anchor."
+	AncoraTear: "The pedestal holds a small tear in the air. A Loom Rift placed nearby would find an anchor."
+	ChavePocoDica: "The key warms in your hand, but nothing happens. Use it on a Dream Rift set on the Dream Altar or near the Drowned Well."
+	FendaAtivada: "Already open: placed again, it opens by itself"
+	AncoraForja: "The anvil is warm. A Forge Rift placed nearby would find an anchor."
+	AltarSemFendaSonho: "The altar is waiting for a Dream Rift."
+	AltarSemFendaForja: "The altar is waiting for a Forge Rift."
+	AltarSemFendaTear: "The altar is waiting for a Loom Rift."
+	AltarOcupado: "There is no free space above the altar for the rift."
+	TemploSurgiuSonho: "Above the clouds, a temple of marble and sapphire has lit up. The Dream Altar waits inside."
+	TemploSurgiuForja: "A great machine has fallen, and a temple of glowing obsidian appeared in the sky. The Forge Altar waits inside."
+	TemploSurgiuTear: "With the Moon Lord fallen, a purple temple descended from high in the sky. The Loom Altar waits inside."
+}
+
+Condicoes: {
+	Vitrine: "In today's showcase"
+	ChefeVencido: "After beating the boss it summons"
+	Hardmode: "In Hardmode"
+	DepoisDoOlho: "After the Eye of Cthulhu"
+	DepoisDoEsqueletron: "After Skeletron"
+	DepoisDosGoblins: "After the Goblin Army"
+	DepoisDosPiratas: "After the Pirate Invasion"
+	DepoisDaLegiao: "After the Frost Legion"
+	DepoisDoRei: "After the Pumpking"
+	DepoisDaRainhaDoGelo: "After the Ice Queen"
+	DepoisDoGolem: "After the Golem"
+	DepoisDeUmaMaquina: "After one of the mechanical bosses"
+	DepoisDoSenhorDaLua: "After the Moon Lord"
+}

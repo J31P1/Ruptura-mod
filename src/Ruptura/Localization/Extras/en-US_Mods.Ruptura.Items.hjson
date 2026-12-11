@@ -1,0 +1,44 @@
+D0401: {
+	DisplayName: "Dead Candle Wax"
+	Tooltip: "[c/c8b48c:'Still warm. The flame that melted it was not of this world']\n[c/9a9aa8:From: Moth of the Dead Candle]"
+}
+D0402: {
+	DisplayName: "Sand Thread"
+	Tooltip: "[c/c8b48c:'Sand spun so fine it no longer falls apart']\n[c/9a9aa8:From: Scarab of Woven Sands]"
+}
+D0403: {
+	DisplayName: "Frost Fang"
+	Tooltip: "[c/c8b48c:'Cold enough to hush the sound around it']\n[c/9a9aa8:From: Mute Frost Matriarch]"
+}
+D0404: {
+	DisplayName: "Puppeteer's Cord"
+	Tooltip: "[c/c8b48c:'It tugs gently, as if someone still held the other end']\n[c/9a9aa8:From: String Leviathan]"
+}
+D0405: {
+	DisplayName: "True Mirror Shard"
+	Tooltip: "[c/c8b48c:'Its reflection arrives a moment before you do']\n[c/9a9aa8:From: The Mirror Queen]"
+}
+D0406: {
+	DisplayName: "Link of Light"
+	Tooltip: "[c/c8b48c:'A link of the chain that held the Veil. It still closes by itself']\n[c/9a9aa8:From: The Veil Jailer]"
+}
+D0407: {
+	DisplayName: "Living Suture"
+	Tooltip: "[c/c8b48c:'Two fleshes that hate each other, stitched. The seam keeps tightening']\n[c/9a9aa8:From: The Two-Faced Wound]"
+}
+D0408: {
+	DisplayName: "Glass Scale"
+	Tooltip: "[c/c8b48c:'It cuts light into seven before it cuts your finger']\n[c/9a9aa8:From: The Glass Serpent]"
+}
+D0409: {
+	DisplayName: "Drowned Doubloon"
+	Tooltip: "[c/c8b48c:'Wages of a crew that never reached port']\n[c/9a9aa8:From: The Drowned Admiral]"
+}
+AgulhaPartida: {
+	DisplayName: "Broken Needle"
+	Tooltip: "Turns Ruptura Mode on or off in this world (not consumed)\nRuptura Mode: mod bosses have 3x life and faster attacks, enemies and vanilla bosses are stronger\nTaking hits without dying fills the Tension bar: when full, 8 s of +18% damage and +12 defense\nMythic items drop with a 60% chance\nExpert or Master worlds only, and with no boss alive\n[c/c8b48c:'It broke on the last stitch. The Veil was never closed.']"
+}
+AgulhaDoJuramento: {
+	DisplayName: "Oath Needle"
+	Tooltip: "Turns Impossible Mode on in this world. [c/ff5050:There is no way back]\nOnly works in an Expert or Master world where no boss has fallen\nImpossible Mode: mod bosses have 4x life, enemies have far more life and damage\nElites appear: Swift, Volatile, Vampiric and Armored\nPotion sickness lasts 25% longer; the Tension bar still applies\nMythic items always drop\n[c/c8b48c:'Whoever sews with it promises to finish.']"
+}

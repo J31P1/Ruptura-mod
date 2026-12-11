@@ -1,0 +1,23 @@
+{
+  "uid": "5f0c2a8e-3b7d-4c1e-9a61-2e8d7b4f9c30",
+  "id": "Ruptura",
+  "name": "Ruptura",
+  "version": "0.8.0",
+  "authors": [
+    {
+      "name": "João Paulo",
+      "role": "Ideia e direção"
+    },
+    {
+      "name": "Claude",
+      "role": "Código e arte"
+    }
+  ],
+  "type": "mod",
+  "category": "Jogabilidade",
+  "summary": "Ruptura completo, do começo ao Primeiro Fio: 28 chefes com fases e falas, 6.753 itens de catálogo das 9 classes (com estilos de uso, poderes e sons próprios) 84 itens míticos, 28 cajados de invocação com o chefe em miniatura como lacaio, 8 espadas mágicas e 8 relíquias com poderes, os biomas Pântano de Ferrugem, Geodo Uivante, Cicatriz Celeste, Floresta Petrificada e Tear Vazio, as dimensões Sonho Afogado e Forja Sem Sol, minérios de chefe, estruturas em todos os biomas, os modos Ruptura e Impossível, menu animado e mundos Enorme e Colossal. Uso privado.",
+  "license": "Uso privado, não redistribuir.",
+  "updated": "2026-12-10",
+  "blVersion": 3,
+  "dependencies": []
+}

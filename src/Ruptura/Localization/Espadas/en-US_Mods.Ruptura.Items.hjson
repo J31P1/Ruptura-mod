@@ -1,0 +1,33 @@
+// Gerado por tools/espadas_textos.py. Não editar à mão.
+ES01: {
+	DisplayName: "Quartz Aurora"
+	Tooltip: "[c/ffd9a0:Magic sword]\nSlashes in a three-swing combo\nThe third swing of the combo releases 3 homing crystal swords\nPower hits confuse enemies\n[c/9a9aa8:Theme: Quartz Choir]"
+}
+ES02: {
+	DisplayName: "Stilled Tide Blade"
+	Tooltip: "[c/ffd9a0:Magic sword]\nSlashes in a three-swing combo\nEach swing that hits stores a tide charge, up to 6\nThe third swing spends them to open a whirlpool at the cursor that pulls enemies in\nMore charges make it bigger and stronger\n[c/9a9aa8:Theme: Mother of Still Tides]"
+}
+ES03: {
+	DisplayName: "Threshold Oath"
+	Tooltip: "[c/ffd9a0:Magic sword]\nSlashes in a three-swing combo\nEach swing that hits swears in a sword that circles you, up to 5\nSworn swords cut whatever they pass in front of\nThe third swing launches them all at the cursor\n[c/9a9aa8:Theme: Threshold Knight]"
+}
+ES04: {
+	DisplayName: "Black Sun"
+	Tooltip: "[c/ffd9a0:Magic sword]\nSlashes in a three-swing combo\nThe third swing calls a column of black fire down on the enemy nearest the cursor\nPower hits inflict Hellfire\n[c/9a9aa8:Theme: The Living Eclipse]"
+}
+ES05: {
+	DisplayName: "Glass Prism"
+	Tooltip: "[c/ffd9a0:Magic sword]\nSlashes in a three-swing combo\nEvery swing fires a glass blade\nOn hit it shatters into 3 piercing shards of colour\nPower hits confuse enemies\n[c/9a9aa8:Theme: The Glass Serpent]"
+}
+ES06: {
+	DisplayName: "Colossus Greatsword"
+	Tooltip: "[c/ffd9a0:Magic sword]\nSlashes in a three-swing combo\nSlow and heavy, with strong knockback\nThe third swing drops a giant stone sword at the cursor that cracks the ground and shakes the screen\nPower hits slow enemies\n[c/9a9aa8:Theme: Petrified Colossus]"
+}
+ES07: {
+	DisplayName: "Spinners' Shears"
+	Tooltip: "[c/ffd9a0:Magic sword]\nSlashes in a three-swing combo\nEvery swing releases two blades that curve and cross at the cursor like shears\nPower hits slow enemies\n[c/9a9aa8:Theme: The Spinners]"
+}
+ES08: {
+	DisplayName: "First Thread Blade"
+	Tooltip: "[c/ffd9a0:Magic sword]\nSlashes in a three-swing combo\nEach hit runs along a thread to 2 nearby enemies\nThe third swing tears open a golden rift ahead of you that cuts everything along it\nPower hits inflict Hellfire\n[c/9a9aa8:Theme: The First Thread]"
+}

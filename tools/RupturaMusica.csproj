@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework><LangVersion>latest</LangVersion><Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings><AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems><AssemblyName>RupturaMusica</AssemblyName>
+    <GenerateDependencyFile>false</GenerateDependencyFile><DebugType>none</DebugType>
+    <NoWarn>CS0618;CS0162;CS0168;CS0219;CS0414;CS0649</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="/mnt/project-files/ruptura/src/RupturaMusica/**/*.cs" />
+    <Reference Include="BunnyLoader"><HintPath>BunnyLoader.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

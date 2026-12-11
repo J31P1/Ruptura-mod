@@ -1,0 +1,113 @@
+// Gerado por tools/cajados_textos.py. Não editar à mão.
+CJ01: {
+	DisplayName: "Cetro de Sucata da Ferromandíbula"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Ferromandíbula pequena\nEla toma distância e investe com a broca, atravessando tudo no caminho\nOs acertos aplicam Icor\n[c/9a9aa8:De: Ferromandíbula]"
+}
+CJ02: {
+	DisplayName: "Pavio da Mariposa Morta"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Mariposa da Vela Morta pequena\nVoa em volta do alvo soltando fagulhas que perseguem\nDeixa nuvens de pó em brasa que queimam por 2 s\n[c/9a9aa8:De: Mariposa da Vela Morta]"
+}
+CJ03: {
+	DisplayName: "Batuta de Quartzo"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Coro de Quartzo pequeno\nCada acorde abre um anel de som em volta dele e solta 3 notas que perseguem\nConfunde os inimigos\n[c/9a9aa8:De: Coro de Quartzo]"
+}
+CJ04: {
+	DisplayName: "Cetro das Areias Tecidas"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Escaravelho das Areias pequeno\nJoga bolas de areia em arco\nA cada quatro ataques, cava e irrompe debaixo do alvo, jogando os fracos para cima\n[c/9a9aa8:De: Escaravelho das Areias Tecidas]"
+}
+CJ05: {
+	DisplayName: "Cajado da Maré Parada"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Mãe das Marés pequena\nFaz chover gotas sobre o alvo\nDe tempos em tempos prende o alvo numa bolha por 1,5 s, que estoura com dano alto\nOs fracos ficam parados dentro da bolha\n[c/9a9aa8:De: Mãe das Marés Paradas]"
+}
+CJ06: {
+	DisplayName: "Vara da Lanterneira"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Lanterneira pequena que fica perto de você\nIlumina tudo em volta, com três lanternas girando\nSolta chamas de alma que perseguem e atravessam\nAplica Chama das Sombras\n[c/9a9aa8:De: Lanterneira]"
+}
+CJ07: {
+	DisplayName: "Corda do Sino Afogado"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Sineiro Afogado pequeno\nMartela o sino sobre o alvo: a onda fere em área e derruba os fracos\nO som ecoa uma segunda vez logo depois e confunde\n[c/9a9aa8:De: Sineiro Afogado]"
+}
+CJ08: {
+	DisplayName: "Cajado da Geada Muda"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Matriarca da Geada pequena\nSalta em arco sobre o alvo e, na queda, abre 5 espinhos de gelo\nAplica Queimadura de Gelo\n[c/9a9aa8:De: Matriarca da Geada Muda]"
+}
+CJ09: {
+	DisplayName: "Cruzeta do Leviatã"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Leviatã de Cordas pequeno\nNada em ondas em volta do alvo e prende até 3 inimigos em cordas\nAs cordas ferem e puxam os presos na direção dele\n[c/9a9aa8:De: Leviatã de Cordas]"
+}
+CJ10: {
+	DisplayName: "Estandarte do Limiar"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Cavaleiro do Limiar pequeno que fica na sua frente\nApara tiros inimigos que chegam perto de você\nAvança e corta num combo de três golpes\nDepois de aparar, o combo dá o dobro de dano\n[c/9a9aa8:De: Cavaleiro do Limiar]"
+}
+CJ11: {
+	DisplayName: "Cetro do Espelho Verdadeiro"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Rainha Espelho pequena\nAbre dois reflexos em volta do alvo, e os três atiram cacos juntos\nConfunde os inimigos\n[c/9a9aa8:De: Rainha Espelho]"
+}
+CJ12: {
+	DisplayName: "Chaveiro do Véu"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Carcereiro do Véu pequeno\nTrês chaves giram em volta dele e ferem quem encostar\nA corrente prende o alvo por quase 2 s; os chefes só ficam mais lentos\n[c/9a9aa8:De: Carcereiro do Véu]"
+}
+CJ13: {
+	DisplayName: "Tocha das Três Goelas"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Hidra de Fuligem pequena\nCospe três bolas de fogo em leque\nA cada terceiro ataque, as cabeças sopram um cone de fogo e fuligem\nAplica Fogo do Inferno\n[c/9a9aa8:De: Hidra de Fuligem]"
+}
+CJ14: {
+	DisplayName: "Tenaz do Ferreiro Cego"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Ferreiro Cego pequeno que fica perto de você\nMartela e faz uma bigorna em brasa cair do céu sobre o alvo\nA queda fere em área e treme o chão\n[c/9a9aa8:De: O Ferreiro Cego]"
+}
+CJ15: {
+	DisplayName: "Bastão da Chaga Dupla"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Chaga Bifronte pequena\nAs duas metades se separam, cercam o alvo e se fecham sobre ele\nO fechamento aplica Icor e Fogo Amaldiçoado\n[c/9a9aa8:De: Chaga Bifronte]"
+}
+CJ16: {
+	DisplayName: "Cajado de Micélio"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Rainha Micélia pequena\nSolta esporos lentos que perseguem\nDeixa uma nuvem de esporos em volta do alvo que envenena por 2,5 s\n[c/9a9aa8:De: Rainha Micélia]"
+}
+CJ17: {
+	DisplayName: "Pena-Guia do Arauto"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Arauto da Cicatriz pequeno\nSobe acima do alvo fazendo chover penas\nDe tempos em tempos mergulha atravessando tudo\n[c/9a9aa8:De: Arauto da Cicatriz]"
+}
+CJ18: {
+	DisplayName: "Cetro do Sol Negro"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Eclipse Vivo pequeno que fica longe, no céu, do seu lado\nSolta três ondas de calor em leque na direção do alvo\nAs ondas queimam e empurram para longe os inimigos que não são chefes\nAplica Fogo do Inferno\n[c/9a9aa8:De: O Eclipse Vivo]"
+}
+CJ19: {
+	DisplayName: "Prisma da Serpente"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Serpente de Vidro pequena de seis gomos\nO corpo inteiro corta quem tocar\nA cabeça solta 5 cacos de prisma em leque\nConfunde os inimigos\n[c/9a9aa8:De: Serpente de Vidro]"
+}
+CJ20: {
+	DisplayName: "Pilar do Colosso"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Colosso Petrificado pequeno\nSoca de longe com punhos de pedra\nA cada três socos, faz o chão tremer debaixo do alvo\n[c/9a9aa8:De: Colosso Petrificado]"
+}
+CJ21: {
+	DisplayName: "Mastro do Almirante"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca o navio do Almirante Afogado em miniatura\nDá bordadas de 4 balas de canhão em arco\nDeixa fogo fantasma onde as balas caem por 2 s\n[c/9a9aa8:De: Almirante Afogado]"
+}
+CJ22: {
+	DisplayName: "Manivela Primeva"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Engrenagem Primeva pequena\nGira como serra e mói o alvo encostado\nRecua jogando duas engrenagens que voltam\n[c/9a9aa8:De: A Engrenagem Primeva]"
+}
+CJ23: {
+	DisplayName: "Cetro do Horizonte"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Estrela Devoradora pequena\nVira um poço que puxa os inimigos fracos por 1 s\nFecha a boca numa mordida enorme\n[c/9a9aa8:De: A Estrela Devoradora]"
+}
+CJ24: {
+	DisplayName: "Cetro do Olho Verdadeiro"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Senhor da Lua Restaurado pequeno que paira acima de você\nO olho do peito mira, carrega e varre um laser\nEntre os lasers, solta olhos fantasmas que perseguem\nAplica queimadura de gelo forte\n[c/9a9aa8:De: Senhor da Lua Restaurado]"
+}
+CJ25: {
+	DisplayName: "Roca dos Fiandeiros"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca os Fiandeiros pequenos\nOs irmãos giram em lados opostos do alvo com um fio esticado entre eles\nO fio corta todo inimigo que cruzar\n[c/9a9aa8:De: Os Fiandeiros]"
+}
+CJ26: {
+	DisplayName: "Cetro da Sentença"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca um Juiz Sem Fio pequeno\nMarca o alvo com a sentença; 1 s depois, o martelo bate e um raio cai\nAbaixo de 30% de vida, o raio dá quase o dobro de dano\nAplica Chama das Sombras\n[c/9a9aa8:De: O Juiz Sem Fio]"
+}
+CJ27: {
+	DisplayName: "Bastidor da Tecelã"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca uma Tecelã Sem Rosto pequena\nTece uma teia entre até 5 inimigos por quase 3 s\nTodos na teia levam dano juntos, mais quanto mais presos, e os fracos ficam lentos\n[c/9a9aa8:De: A Tecelã Sem Rosto]"
+}
+CJ28: {
+	DisplayName: "Fuso do Primeiro Fio"
+	Tooltip: "[c/b4e4ff:Cajado do chefe]\nInvoca o Primeiro Fio em miniatura\nChicoteia em cadeia, de inimigo em inimigo, até 6 por vez\nCada elo da cadeia aplica Fogo do Inferno\n[c/9a9aa8:De: O Primeiro Fio]"
+}

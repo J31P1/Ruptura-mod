@@ -1,0 +1,23 @@
+# Ruptura 0.7.2
+
+O mod inteiro, do primeiro remendo ao Primeiro Fio.
+
+**Novo na 0.7.2**: cada arma de golpe tem o próprio combo (12 movimentos e 4 finalizadores por família, todos na direção da mira e nenhum embaixo do chão); chicotes refeitos, com 8 jeitos de chicotear e um estalo em área em toda chicotada; tiros mágicos e arremessos com trajeto próprio; um poder para cada ioiô; escudos com uma pancada própria (16 tipos) e uma passiva (12 tipos), que também servem como acessório; efeitos 5 vezes maiores, em 12 estilos visuais (cósmico, venenoso, corrompido, sagrado, puro, ígneo, glacial, elétrico, abissal, telúrico, aquático e metálico); os poderes das armas e dos acessórios saem ao atacar, e só matar, acerto crítico e primeiro golpe pedem acerto; armas de assinatura soltam, a cada 4 usos, um ataque do tamanho dos ataques do chefe; lacaios 1,7 vez maiores; descrições que dizem o que cada item faz, com os tamanhos medidos em players (1 player = a altura do personagem).
+
+**Novo na 0.7.1**: 28 cajados de invocação, um por chefe, que chamam o chefe em miniatura como lacaio, cada um com o próprio jeito de lutar (a Ferromandíbula investe com a broca, o Cavaleiro apara tiros e revida, a Serpente de Vidro voa como uma minhoca de segmentos, o Primeiro Fio chicoteia seis inimigos de uma vez). 8 espadas mágicas com poderes próprios: espadas de cristal que perseguem, redemoinho de maré, lâminas juradas que giram em volta, coluna de sol negro, prisma que se estilhaça, espada gigante de pedra que cai do céu, tesoura de duas lâminas e a fenda dourada do Primeiro Fio. 8 relíquias (acessórios) com poderes: teleporte para trás do inimigo, campo de maré que deixa tudo lento, escudo que bloqueia um golpe inteiro, mergulho com onda de choque, aura que suga vida, coroa de espelhos que corta tiros, raio de sol negro automático e o fio que para o tempo. Os cajados caem dos chefes; as espadas e as relíquias são feitas com os materiais deles.
+
+**Novo na 0.7.0**: as armas do catálogo ganharam estilos de uso: espadas, machados, martelos e foices com combo de 3 golpes desenhados e um finalizador por família; lanças com investida; escudos que desfazem tiros; facas que grudam e explodem, shurikens que ricocheteiam, frascos com nuvem; cajados que carregam um sigilo e lançam um feitiço do elemento da origem; tomos com runas em órbita, orbes que lançam raios, ossos que erguem espectros, maldições que estouram; arcos com chuva de flechas e armas de fogo que superaquecem. Acessórios dão poderes (anéis com estilhaços em órbita 3D, amuletos com aura, botas com rastro, asas com penas teleguiadas, escudos com onda de choque, emblemas que chamam o céu e berloques que salvam da morte), conjuntos de armadura trazem um guardião que atira, e as armas tocam os sons da sua origem.
+
+**Novo na 0.6.1**: depois da Parede de Carne o céu se rompe (uma ruptura animada em todos os biomas e fundos de chefe); cabeças da Hidra e da Chaga Bifronte com corpo próprio, e a Chaga se partindo em metades; Fiandeiros terrestres, Estrela Devoradora menor e de boca animada, Escaravelho só de areia, Eclipse Vivo atacando dos lados no céu, Serpente de Vidro mais agressiva; lança-chamas da Ferromandíbula, rastros da Rainha Micélia, Leviatã mais encorpado; uma fala em cada troca de fase de todos os chefes; chaves do Carcereiro sempre viradas para você; água radioativa no Pântano de Ferrugem; e correções (estruturas, Sonho Afogado, agulhas, Punho do Colosso).
+
+- **28 chefes** com fases, transições animadas, falas e lacaios: do Ferromandíbula ao Primeiro Fio, passando pelo Senhor da Lua Restaurado. Os cinco últimos (Estrela Devoradora, Fiandeiros, Juiz Sem Fio, Tecelã Sem Rosto e Primeiro Fio) vêm depois do Cultista e do Senhor da Lua.
+- **6.753 itens de catálogo** das 9 classes (armas com gatilho e efeito, armaduras, acessórios, poções, ferramentas, ganchos e mascotes) e **84 itens míticos**, três por chefe.
+- **Biomas**: Pântano de Ferrugem, Geodo Uivante, Cicatriz Celeste, Floresta Petrificada e, depois do Senhor da Lua, o Tear Vazio no alto do céu. **Dimensões**: Sonho Afogado e Forja Sem Sol.
+- **Minérios de chefe**: cada chefe vencido solta veios novos no mundo, e a picareta certa vem do chefe anterior.
+- **Estruturas** em todos os biomas e no céu.
+- **Modo Ruptura e Modo Impossível**: use a Agulha Partida ou a Agulha do Juramento num mundo Expert ou Mestre.
+- **Mundos Enorme e Colossal**: escolha em Configurações dos mods antes de criar um mundo Grande.
+- **Menu inicial animado** e os Livros do Remendeiro contando a história.
+- Músicas: instale também o pacote **Ruptura: Trilha Sonora**.
+
+Uso privado, não redistribuir.
